@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:26:27.621327+00:00",
+  "updated": "2026-12-01T03:36:04.231083+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -849,61 +849,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:5d050d7d8da03c00da",
-      "title": "Early Warning Disclosure by Matachewan Consolidated Mines, Limited and McChip Resources Inc. - The Globe and Mail",
-      "date": "2026-10-26",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOTNid3hBeEoxTWR2TlE3YzhuVi1rNWRMenZzTUItdmx0Z1BDVUg1cEkxSXpBUW5DR2t6MktFSUI4bTcwRUhidUF0cnp0aWpna0ZCLS1YbnJxUklQYjdYSTRNakg1YTR3aTYtOVFTQ056SXozWWxnWFBDcHpmeTNXWTd6N280OWFaSDRHdU1pTW40WFNMdmluVFRra3JYQWQ5V0psTi1uZFNLV0pmUkJWQnNQOC1hNHhpd0w5SHBJSmdMaWpGbEFzcEZrQnMzZEwxbFRMWGhlYzRFdVIyNXNxUHoyN1JUOWNQZnU1SVNJczRCemhlOEJJRi01SmpIOHkwcHZVb0M4NDNIZw",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Early Warning Disclosure by Matachewan Consolidated Mines, Limited and McChip Resources Inc.    The Globe and Mail "
-    },
-    {
-      "id": "lead:4831c4f0b9131ab47f",
-      "title": "Early Warning Disclosure by Matachewan Consolidated Mines, Limited and McChip Resources Inc. - The Manila Times",
-      "date": "2026-10-26",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdXl4T0U0Tm0yNS04bGd6S1NPN3JBdkZvUUp3cmNfdV9heXg1emZTN0RQcjE4eExVeG9rNWRITmFvRVpCOXhvUTBYSHFxU3IwQzNKbVRSYmNwZDF5Nm1IQktaY3BFM1B3djg2ZElqeWtZSU94N3c0M2JxR0w5azRRaHNYMTVpaHU4QWxQdDRnOU1zZ2hJaEpXbTdVMXFHa3IwM3dibWhRWm1RR21GS19pa2hrSldTM01kbzM1MWJPdXRQNlNCZUtpRTlFaXVYaTJWNjRJYUdqeVN2OTBodnoxZmxuN1RxeTRWVC1OSGpKdFhrXzNnWDVF0gH8AUFVX3lxTE5ScnRRQWlvb3ltOUxmX0xrQ29HMzhodG84Q3BSQjRwUGY0V1IxbUdvY2t3c0o0X2xMTkJxUmFGU2NXZDBJRVhES09kSGFlenVncGltajVycUwxLWhQUnBWVTg0dGNiTmN5WU5jVUxuWlNVT3hzc19VeUR6OEFDdjRvNmU0S2t0Z0lBa0w4a0FpamtFb1FoYkQyNUdDV2o3NVYwME15djRyLThMZ2hEbWFOOE1sdnRKYThBem5sWGs3aWVkNjZpcnVBVGFxeUxxeWZjcUhWN18xU1RfLWpMeUxhWU45NDlaWU4xeVE3NHJDQ0V4Nm9icW4xZUFCcg",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Early Warning Disclosure by Matachewan Consolidated Mines, Limited and McChip Resources Inc.    The Manila Times "
-    },
-    {
-      "id": "lead:403bc789c6dc13261a",
-      "title": "Labrador Gold Closes $5.76M Non-Brokered Private Placement - Yahoo! Finance Canada",
-      "date": "2026-10-26",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZVZZRzZSbmxFVTg3V1pOTnhCcTR6a2FDcWRqNzVVRlRZMkdMNUZScTNFbi1oQ3VtZnlORlUyUl94Z2ZtWVRIaXVEaW9vcl9wNWM2R0FjeTNwVEcyYlZnLVFGZ0s0SEkxdy1pSzlfanNLZzRMTjV2dHYtZ3N3T2p6SA",
-      "discoveredVia": "Google News discovery — \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Labrador Gold Closes $5.76M Non-Brokered Private Placement    Yahoo! Finance Canada "
-    },
-    {
-      "id": "lead:3fee9d68a86eb388e3",
-      "title": "Oct 26, 2026, 23:21 ET \n                          DEFENSE METALS ANNOUNCES SECOND AND FINAL TRANCHE CLOSING OF PRIVATE PLACEMENT\n                         \n                         Defense Metals Corp. (TSXV: DEFN) (OTCQB: DFMTF) (\"Defense Metals\" or the \"Compa",
-      "date": "2026-10-26",
-      "url": "https://www.newswire.ca/news-releases/defense-metals-announces-second-and-final-tranche-closing-of-private-placement-886834066.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:0785d25f5f3c92a4f5",
-      "title": "Early Warning Disclosure by Matachewan Consolidated Mines, Limited and McChip Resources Inc. - Yahoo! Finance Canada",
-      "date": "2026-10-26",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkRhWFFHd3RpX2FqZkFkOGVwWk1Ba1ZkSGF6bGx5VmZMcXdTVktxVFdkOG82el9XWnk0dFJqbGlHUmRvS3dyelpyVXhpRENTMjFnN21MYkRnVHdIQVBvRkVJUUJ3QnlHMVdVcVN5M2lQbmY2bHZWeVdMN3E5U0R2SlA3YmxYWWV0R0NmNl8yVWxvZ182bzZ3UXVTYWhXUQ",
-      "discoveredVia": "Google News discovery — \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Early Warning Disclosure by Matachewan Consolidated Mines, Limited and McChip Resources Inc.    Yahoo! Finance Canada "
     }
   ],
   "usFilings": [],
@@ -950,7 +895,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 7,
+      "items": 5,
       "relevant": 1
     },
     {
@@ -968,19 +913,19 @@
     {
       "name": "News search: \"Altius\" \"acquired shares\" when:30d",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "relevant": 0
     },
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 1,
-      "relevant": 1
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "relevant": 0
     },
     {
@@ -1012,9 +957,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 82,
+    "leadCount": 77,
     "usFilingCount": 0,
-    "needsReview": 82
+    "needsReview": 77
   },
   "officialSources": [
     {
