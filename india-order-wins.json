@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T13:23:36.886512+00:00",
+  "updated": "2026-12-01T04:02:46.186628+00:00",
   "market": "India",
   "thresholdCr": 100,
   "policy": "Only documented awards qualify as verified. Exchange RSS order metadata may carry a reported value but must be checked against the attachment. Media headlines and non-final bids/LOIs never trigger alerts. Refresh delay and feed availability apply.",
@@ -29,7 +29,34 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": false
+    },
+    {
+      "id": "order:608f17b3ee7ffd17581cae",
+      "company": "Dynamic Services Order Win: ₹41.38 Lakh Lead Acid Cell Contract",
+      "symbol": null,
+      "title": "Dynamic Services Order Win: ₹41.38 Lakh Lead Acid Cell Contract - Business Upturn",
+      "summary": "Dynamic Services Order Win: ₹41.38 Lakh Lead Acid Cell Contract Business Upturn",
+      "customer": null,
+      "contractType": "Not independently classified",
+      "announcedAt": "2026-11-30T09:34:40+00:00",
+      "announcementDate": "2026-11-30",
+      "valueCr": 0.41,
+      "valueMinCr": 0.41,
+      "valueMaxCr": 0.41,
+      "currency": "INR",
+      "valueStatus": "Exchange feed text; original attachment not yet reviewed",
+      "source": "Google News — order awards",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTlFKOGFHUXRUR25lSFhDbV9YWnp2dGtHc1EtbHFBOGZnZ2Y5Z3U0SjB6dklWZUtwZUNDbVd1SFg2am1ZQ19zMk1GRGpoRlJnbm9zM0xrXzRvZVpXZUxMVzhDbnpsMUxNU05UMGJ3TDBKZmprR1BHWk1WRGdQRS01bmRndTVQMkhuOFNvUXpnbjF5X0NyMFZqWlVGTWlxbzNCRzVkb2Nrb2RKZ3hSQ09lYk1KTTBFbzlSc2Q5T1NqdUUzeFh6cjB3NWg3NkZweDJmekxocEI2cDFyV2FLTmk0UGdGa3dqX1hJRVlwS1ljR3dVbWk3X0JJ",
+      "sourceClass": "media-discovery",
+      "verified": false,
+      "status": "Media lead — verify with exchange filing",
+      "isFinal": true,
+      "significance": "Not independently assessed",
+      "alertEligible": false,
+      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
+      "firstSeenAt": "2026-12-01T04:02:46.186628+00:00"
     },
     {
       "id": "order:527d72d2f07bd412ece6cd",
@@ -55,7 +82,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:01e316ffd5fe0b1ab5f1a3",
@@ -109,7 +137,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T19:09:00.251989+00:00",
-      "notSeenInLatestScan": false
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:c677c78b5dca1d5ec363c8",
@@ -136,7 +164,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T19:09:00.251989+00:00",
-      "notSeenInLatestScan": true
+      "notSeenInLatestScan": false
     },
     {
       "id": "order:557f2bca6c222f514a7a7f",
@@ -164,6 +192,32 @@
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T11:37:29.951274+00:00",
       "notSeenInLatestScan": true
+    },
+    {
+      "id": "order:0951ca5b21bf36963699a3",
+      "company": "L&T Secures Order Worth Up to INR 2,500 Cr for Battery Storage Project in Gujarat",
+      "symbol": null,
+      "title": "L&T Secures Order Worth Up to INR 2,500 Cr for Battery Storage Project in Gujarat - Entrepreneur India",
+      "summary": "L&T Secures Order Worth Up to INR 2,500 Cr for Battery Storage Project in Gujarat Entrepreneur India",
+      "customer": null,
+      "contractType": "Not independently classified",
+      "announcedAt": "2026-11-27T13:27:15+00:00",
+      "announcementDate": "2026-11-27",
+      "valueCr": 2500.0,
+      "valueMinCr": 2500.0,
+      "valueMaxCr": 2500.0,
+      "currency": "INR",
+      "valueStatus": "Exchange feed text; original attachment not yet reviewed",
+      "source": "Google News — contract awards",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYzg2eGdicGlnSjFnckNnYzJhbnIzdE1FVHRBblBBZkN6clJVa05fR3dBbC1MS3RVOWZCQlFkUlc0Q1c5Z0w2dnRvRUFFMFR1WmFGTDQ3NXN4cFRkZ09lZmhOTHl2UWtNYjlBaWNnXy15MVdjclRwamxMM2M0cExXX1VlczBlZGZqUXRFZ3RLVkRXYmxibnRQVVhDdmk1dkpBWTBiWGRwdmVIUzhIRGxxZDRpQkhvRm8yR0FoWDhETjMzS1p2S25KTERYSWQ",
+      "sourceClass": "media-discovery",
+      "verified": false,
+      "status": "Media lead — verify with exchange filing",
+      "isFinal": true,
+      "significance": "Not independently assessed",
+      "alertEligible": false,
+      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
+      "firstSeenAt": "2026-12-01T04:02:46.186628+00:00"
     },
     {
       "id": "order:57be17e4e7277fdcfab749",
@@ -244,7 +298,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T19:09:00.251989+00:00",
-      "notSeenInLatestScan": false
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:69696db56254e221d79fe7",
@@ -271,7 +325,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-27T12:01:49.826358+00:00",
-      "notSeenInLatestScan": false
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:0eadbdaf9b73923cea6072",
@@ -1350,7 +1404,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:fda5ef36751ab4274a6ec6",
@@ -1457,7 +1512,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:fb60be66b459e2b6cb653f",
@@ -1537,7 +1593,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:fa06438e399f219ed588a6",
@@ -1833,7 +1890,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:f3a0d826e186b17198f1ef",
@@ -2885,7 +2943,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:decf21de23507a8b076444",
@@ -2911,7 +2970,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:dd929c3abb5f86e2cbe3db",
@@ -2964,7 +3024,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:dc7da85fc9eddce839a6d1",
@@ -4097,7 +4158,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:c3f62634c53f37a307aec3",
@@ -4258,7 +4320,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:be315f27f084708481f6e3",
@@ -4635,7 +4698,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:b9571b80ea9a2d6f01bfc7",
@@ -4958,7 +5022,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:b428df20990fcc0d070399",
@@ -5767,7 +5832,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:9ef0aa0b99d5b39ec027a7",
@@ -5875,60 +5941,6 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-13T18:29:07.305890+00:00",
-      "notSeenInLatestScan": true
-    },
-    {
-      "id": "order:9dd63f4d0c9870ee0652ff",
-      "company": "Balmer Lawrie & Company Limited",
-      "symbol": null,
-      "title": "Balmer Lawrie & Company Limited",
-      "summary": "Pursuant to Regulation 30(7) and Point 8 of Schedule III Part A Para B of Listing Regulations read with SEBI Master Circular bearing reference no. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 issued on 11th July, 2023, last updated on 30th January, 2026 and in furtherance to earlier Intimations dated 18th August, 2026 and 6th October, 2026 filed by the ",
-      "customer": null,
-      "contractType": "Not independently classified",
-      "announcedAt": null,
-      "announcementDate": null,
-      "valueCr": null,
-      "valueMinCr": null,
-      "valueMaxCr": null,
-      "currency": null,
-      "valueStatus": "Not disclosed in feed",
-      "source": "NSE corporate announcements RSS",
-      "sourceUrl": "https://nsearchives.nseindia.com/corporate/BALMLAWRIE_26112026162854_SignedReg30GSTUpdate.pdf",
-      "sourceClass": "official-exchange",
-      "verified": false,
-      "status": "Exchange order announcement — attachment needs review",
-      "isFinal": true,
-      "significance": "Not independently assessed",
-      "alertEligible": false,
-      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-26T12:16:35.034861+00:00",
-      "notSeenInLatestScan": true
-    },
-    {
-      "id": "order:9d682f29d59ff8b2bf22a6",
-      "company": "Dev Information Technology Limited",
-      "symbol": null,
-      "title": "Dev Information Technology Limited",
-      "summary": "Dev Information Technology Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
-      "customer": null,
-      "contractType": "Not independently classified",
-      "announcedAt": null,
-      "announcementDate": null,
-      "valueCr": null,
-      "valueMinCr": null,
-      "valueMaxCr": null,
-      "currency": null,
-      "valueStatus": "Not disclosed in feed",
-      "source": "NSE corporate announcements RSS",
-      "sourceUrl": "https://nsearchives.nseindia.com/corporate/DEVIT_12112026122941_Intimation_Guj_Rail_metro.pdf",
-      "sourceClass": "official-exchange",
-      "verified": false,
-      "status": "Exchange order announcement — attachment needs review",
-      "isFinal": true,
-      "significance": "Not independently assessed",
-      "alertEligible": false,
-      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-12T10:55:27.801223+00:00",
       "notSeenInLatestScan": true
     }
   ],
@@ -6312,7 +6324,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:fda5ef36751ab4274a6ec6",
@@ -6419,7 +6432,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:fb60be66b459e2b6cb653f",
@@ -6499,7 +6513,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:fa06438e399f219ed588a6",
@@ -6795,7 +6810,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:f3a0d826e186b17198f1ef",
@@ -7847,7 +7863,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:decf21de23507a8b076444",
@@ -7873,7 +7890,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:dd929c3abb5f86e2cbe3db",
@@ -7926,7 +7944,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:dc7da85fc9eddce839a6d1",
@@ -9059,7 +9078,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:c3f62634c53f37a307aec3",
@@ -9220,7 +9240,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:be315f27f084708481f6e3",
@@ -9597,7 +9618,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:b9571b80ea9a2d6f01bfc7",
@@ -9920,7 +9942,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:b428df20990fcc0d070399",
@@ -10729,7 +10752,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:9ef0aa0b99d5b39ec027a7",
@@ -10838,60 +10862,6 @@
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-13T18:29:07.305890+00:00",
       "notSeenInLatestScan": true
-    },
-    {
-      "id": "order:9dd63f4d0c9870ee0652ff",
-      "company": "Balmer Lawrie & Company Limited",
-      "symbol": null,
-      "title": "Balmer Lawrie & Company Limited",
-      "summary": "Pursuant to Regulation 30(7) and Point 8 of Schedule III Part A Para B of Listing Regulations read with SEBI Master Circular bearing reference no. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 issued on 11th July, 2023, last updated on 30th January, 2026 and in furtherance to earlier Intimations dated 18th August, 2026 and 6th October, 2026 filed by the ",
-      "customer": null,
-      "contractType": "Not independently classified",
-      "announcedAt": null,
-      "announcementDate": null,
-      "valueCr": null,
-      "valueMinCr": null,
-      "valueMaxCr": null,
-      "currency": null,
-      "valueStatus": "Not disclosed in feed",
-      "source": "NSE corporate announcements RSS",
-      "sourceUrl": "https://nsearchives.nseindia.com/corporate/BALMLAWRIE_26112026162854_SignedReg30GSTUpdate.pdf",
-      "sourceClass": "official-exchange",
-      "verified": false,
-      "status": "Exchange order announcement — attachment needs review",
-      "isFinal": true,
-      "significance": "Not independently assessed",
-      "alertEligible": false,
-      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-26T12:16:35.034861+00:00",
-      "notSeenInLatestScan": true
-    },
-    {
-      "id": "order:9d682f29d59ff8b2bf22a6",
-      "company": "Dev Information Technology Limited",
-      "symbol": null,
-      "title": "Dev Information Technology Limited",
-      "summary": "Dev Information Technology Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
-      "customer": null,
-      "contractType": "Not independently classified",
-      "announcedAt": null,
-      "announcementDate": null,
-      "valueCr": null,
-      "valueMinCr": null,
-      "valueMaxCr": null,
-      "currency": null,
-      "valueStatus": "Not disclosed in feed",
-      "source": "NSE corporate announcements RSS",
-      "sourceUrl": "https://nsearchives.nseindia.com/corporate/DEVIT_12112026122941_Intimation_Guj_Rail_metro.pdf",
-      "sourceClass": "official-exchange",
-      "verified": false,
-      "status": "Exchange order announcement — attachment needs review",
-      "isFinal": true,
-      "significance": "Not independently assessed",
-      "alertEligible": false,
-      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-12T10:55:27.801223+00:00",
-      "notSeenInLatestScan": true
     }
   ],
   "researchLeads": [
@@ -10919,7 +10889,34 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": false
+    },
+    {
+      "id": "order:608f17b3ee7ffd17581cae",
+      "company": "Dynamic Services Order Win: ₹41.38 Lakh Lead Acid Cell Contract",
+      "symbol": null,
+      "title": "Dynamic Services Order Win: ₹41.38 Lakh Lead Acid Cell Contract - Business Upturn",
+      "summary": "Dynamic Services Order Win: ₹41.38 Lakh Lead Acid Cell Contract Business Upturn",
+      "customer": null,
+      "contractType": "Not independently classified",
+      "announcedAt": "2026-11-30T09:34:40+00:00",
+      "announcementDate": "2026-11-30",
+      "valueCr": 0.41,
+      "valueMinCr": 0.41,
+      "valueMaxCr": 0.41,
+      "currency": "INR",
+      "valueStatus": "Exchange feed text; original attachment not yet reviewed",
+      "source": "Google News — order awards",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTlFKOGFHUXRUR25lSFhDbV9YWnp2dGtHc1EtbHFBOGZnZ2Y5Z3U0SjB6dklWZUtwZUNDbVd1SFg2am1ZQ19zMk1GRGpoRlJnbm9zM0xrXzRvZVpXZUxMVzhDbnpsMUxNU05UMGJ3TDBKZmprR1BHWk1WRGdQRS01bmRndTVQMkhuOFNvUXpnbjF5X0NyMFZqWlVGTWlxbzNCRzVkb2Nrb2RKZ3hSQ09lYk1KTTBFbzlSc2Q5T1NqdUUzeFh6cjB3NWg3NkZweDJmekxocEI2cDFyV2FLTmk0UGdGa3dqX1hJRVlwS1ljR3dVbWk3X0JJ",
+      "sourceClass": "media-discovery",
+      "verified": false,
+      "status": "Media lead — verify with exchange filing",
+      "isFinal": true,
+      "significance": "Not independently assessed",
+      "alertEligible": false,
+      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
+      "firstSeenAt": "2026-12-01T04:02:46.186628+00:00"
     },
     {
       "id": "order:527d72d2f07bd412ece6cd",
@@ -10945,7 +10942,8 @@
       "significance": "Not independently assessed",
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
-      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00"
+      "firstSeenAt": "2026-11-30T13:23:36.886512+00:00",
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:01e316ffd5fe0b1ab5f1a3",
@@ -10999,7 +10997,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T19:09:00.251989+00:00",
-      "notSeenInLatestScan": false
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:c677c78b5dca1d5ec363c8",
@@ -11026,7 +11024,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T19:09:00.251989+00:00",
-      "notSeenInLatestScan": true
+      "notSeenInLatestScan": false
     },
     {
       "id": "order:557f2bca6c222f514a7a7f",
@@ -11054,6 +11052,32 @@
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T11:37:29.951274+00:00",
       "notSeenInLatestScan": true
+    },
+    {
+      "id": "order:0951ca5b21bf36963699a3",
+      "company": "L&T Secures Order Worth Up to INR 2,500 Cr for Battery Storage Project in Gujarat",
+      "symbol": null,
+      "title": "L&T Secures Order Worth Up to INR 2,500 Cr for Battery Storage Project in Gujarat - Entrepreneur India",
+      "summary": "L&T Secures Order Worth Up to INR 2,500 Cr for Battery Storage Project in Gujarat Entrepreneur India",
+      "customer": null,
+      "contractType": "Not independently classified",
+      "announcedAt": "2026-11-27T13:27:15+00:00",
+      "announcementDate": "2026-11-27",
+      "valueCr": 2500.0,
+      "valueMinCr": 2500.0,
+      "valueMaxCr": 2500.0,
+      "currency": "INR",
+      "valueStatus": "Exchange feed text; original attachment not yet reviewed",
+      "source": "Google News — contract awards",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYzg2eGdicGlnSjFnckNnYzJhbnIzdE1FVHRBblBBZkN6clJVa05fR3dBbC1MS3RVOWZCQlFkUlc0Q1c5Z0w2dnRvRUFFMFR1WmFGTDQ3NXN4cFRkZ09lZmhOTHl2UWtNYjlBaWNnXy15MVdjclRwamxMM2M0cExXX1VlczBlZGZqUXRFZ3RLVkRXYmxibnRQVVhDdmk1dkpBWTBiWGRwdmVIUzhIRGxxZDRpQkhvRm8yR0FoWDhETjMzS1p2S25KTERYSWQ",
+      "sourceClass": "media-discovery",
+      "verified": false,
+      "status": "Media lead — verify with exchange filing",
+      "isFinal": true,
+      "significance": "Not independently assessed",
+      "alertEligible": false,
+      "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
+      "firstSeenAt": "2026-12-01T04:02:46.186628+00:00"
     },
     {
       "id": "order:57be17e4e7277fdcfab749",
@@ -11134,7 +11158,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-28T19:09:00.251989+00:00",
-      "notSeenInLatestScan": false
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:69696db56254e221d79fe7",
@@ -11161,7 +11185,7 @@
       "alertEligible": false,
       "notes": "Source text must be checked against original PDF before treating value as confirmed; this record is NOT a manually verified award.",
       "firstSeenAt": "2026-11-27T12:01:49.826358+00:00",
-      "notSeenInLatestScan": false
+      "notSeenInLatestScan": true
     },
     {
       "id": "order:0eadbdaf9b73923cea6072",
@@ -12114,22 +12138,22 @@
       "name": "NSE corporate announcements RSS",
       "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
       "ok": true,
-      "items": 1102,
-      "orderMentions": 23
+      "items": 201,
+      "orderMentions": 0
     },
     {
       "name": "NSE announcements alternate",
       "url": "https://archives.nseindia.com/content/RSS/Online_announcements.xml",
       "ok": true,
-      "items": 22,
+      "items": 201,
       "orderMentions": 0
     },
     {
       "name": "BSE corporate announcements RSS",
       "url": "https://www.bseindia.com/data/xml/announcements.xml",
       "ok": true,
-      "items": 10280,
-      "orderMentions": 5
+      "items": 2268,
+      "orderMentions": 0
     },
     {
       "name": "News search: order awards",
@@ -12142,8 +12166,8 @@
       "name": "News search: contract awards",
       "url": "https://news.google.com/rss/search?q=%28%22contract+awarded%22+OR+%22letter+of+award%22+OR+%22order+worth%22%29+BSE+when%3A4d&hl=en-IN&gl=IN&ceid=IN%3Aen",
       "ok": true,
-      "items": 30,
-      "orderMentions": 7
+      "items": 28,
+      "orderMentions": 6
     },
     {
       "name": "News search: company filings",
@@ -12156,8 +12180,8 @@
   "status": {
     "orders": 220,
     "verified": 2,
-    "exchangeNotices": 173,
-    "researchLeads": 45,
+    "exchangeNotices": 171,
+    "researchLeads": 47,
     "significantAlerts": 9,
     "sourcesAvailable": 6,
     "sourcesChecked": 6,
