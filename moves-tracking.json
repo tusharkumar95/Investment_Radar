@@ -2,6 +2,72 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-01:India:ZETWERK",
+      "day": "2026-12-01",
+      "market": "India",
+      "symbol": "ZETWERK",
+      "company": "Zetwerk Manufacturing B L",
+      "buyers": 4,
+      "investors": [
+        "AMERICAN FUNDS INSURANCE SERIES GLOBAL SMALL CAPITALIZATION FUND",
+        "CAPITAL GROUP ASIAN HORIZON FUND (LUX)",
+        "LOMBARD ODIER ASSET MANAGEMENT (SWITZERLAND) SA B/O SYNERGIE ACTIONS PACIFIQUE",
+        "SMALLCAP WORLD FUND INC"
+      ],
+      "value": 2499981250.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 188.5,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T19:41:52.920190+00:00",
+      "firstBuyerCount": 4,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-01:India:RATNAVEER",
+      "day": "2026-12-01",
+      "market": "India",
+      "symbol": "RATNAVEER",
+      "company": "Ratnaveer Precision Eng L",
+      "buyers": 2,
+      "investors": [
+        "SIDDHISURI FINVEST PRIVATE LIMITED",
+        "THAKKAR NILESHKUMAR FARSHURAM HUF"
+      ],
+      "value": 241762500.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 399.995,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T19:41:52.920190+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-01:India:CORONA",
+      "day": "2026-12-01",
+      "market": "India",
+      "symbol": "CORONA",
+      "company": "CORONA Remedies Limited",
+      "buyers": 6,
+      "investors": [
+        "AXIS MUTUAL FUND",
+        "FIRST SENTIER INVESTORS ICVC - SI INDIAN SUBCONTINENT ALL CAP FUND",
+        "INVESCO MUTUAL FUND",
+        "MAHINDRA MANULIFE MUTUAL FUND",
+        "UNION MUTUAL FUND",
+        "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND"
+      ],
+      "value": 5124148385.97,
+      "currency": "INR",
+      "disclosedAvgPrice": 2216.47,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T19:41:52.920190+00:00",
+      "firstBuyerCount": 6,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-11-30:India:WATRANA",
       "day": "2026-11-30",
       "market": "India",
@@ -1970,9 +2036,15 @@
     "India:PIIND": {
       "2026-11-30": 1629.0,
       "2026-12-01": 1670.0
+    },
+    "India:CORONA": {
+      "2026-12-01": 2168.5
+    },
+    "India:ZETWERK": {
+      "2026-12-01": 188.0
     }
   },
-  "updatedAt": "2026-12-01T10:03:33.518828+00:00",
+  "updatedAt": "2026-12-01T19:41:52.920190+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -2013,9 +2085,11 @@
     "India:ITCHOTELS": "ITCHOTELS.NS",
     "India:MARSONS": "MARSONS.NS",
     "India:MOMSBELIEF": "MOMSBELIEF.NS",
-    "India:PIIND": "PIIND.NS"
+    "India:PIIND": "PIIND.NS",
+    "India:CORONA": "CORONA.NS",
+    "India:ZETWERK": "ZETWERK.NS"
   },
-  "quotesUpdatedAt": "2026-12-01T10:03:48.179788+00:00",
+  "quotesUpdatedAt": "2026-12-01T19:42:00.264491+00:00",
   "quoteFailures": [
     "India:ENCOMPAS",
     "India:EVENTIONS",
