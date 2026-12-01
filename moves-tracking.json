@@ -2,6 +2,134 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-11-30:India:WATRANA",
+      "day": "2026-11-30",
+      "market": "India",
+      "symbol": "WATRANA",
+      "company": "Watrana Rentals Limited",
+      "buyers": 2,
+      "investors": [
+        "ABUNDANTIA CAPITAL VCC - ABUNDANTIA CAPITAL III",
+        "SANJAY POPATLAL JAIN"
+      ],
+      "value": 95785140.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 245.635,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T02:47:23.450877+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-11-30:India:PIIND",
+      "day": "2026-11-30",
+      "market": "India",
+      "symbol": "PIIND",
+      "company": "PI Industries Ltd",
+      "buyers": 2,
+      "investors": [
+        "INTEGRATED CORE STRATEGIES (ASIA) PTE. LTD.",
+        "SOCIETE GENERALE"
+      ],
+      "value": 4965120882.81,
+      "currency": "INR",
+      "disclosedAvgPrice": 1629.045,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T02:47:23.450877+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-11-30:India:MOMSBELIEF",
+      "day": "2026-11-30",
+      "market": "India",
+      "symbol": "MOMSBELIEF",
+      "company": "Rays of Belief Limited",
+      "buyers": 3,
+      "investors": [
+        "KAMAL KUMAR DUGAR & CO (PROP) KAMAL KUM",
+        "KAMAL KUMAR DUGAR HUF",
+        "PROGNOSIS SECURITIES PVT. LTD"
+      ],
+      "value": 73242150.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 291.0267,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T02:47:23.450877+00:00",
+      "firstBuyerCount": 3,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-11-30:India:MARSONS",
+      "day": "2026-11-30",
+      "market": "India",
+      "symbol": "MARSONS",
+      "company": "Marsons Limited",
+      "buyers": 2,
+      "investors": [
+        "MADANLAL LIMITED",
+        "MKJ ENTERPRISES LTD."
+      ],
+      "value": 294125000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 154.795,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T02:47:23.450877+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-11-30:India:ITCHOTELS",
+      "day": "2026-11-30",
+      "market": "India",
+      "symbol": "ITCHOTELS",
+      "company": "ITC Hotels Limited",
+      "buyers": 29,
+      "investors": [
+        "ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED",
+        "ADITYA BIRLA SUN LIFE MUTUAL FUND",
+        "AXIS MUTUAL FUND",
+        "BAJAJ FINSERV MUTUAL FUND",
+        "BANDHAN MUTUAL FUND",
+        "BARODA BNP PARIBAS MUTUAL FUND",
+        "BNP PARIBAS FINANCIAL MARKETS",
+        "CARNELIAN BHARAT AMRITKAAL FUND",
+        "DSP INDIA ABSOLUTE RETURN FUND",
+        "EDELWEISS MUTUAL FUND",
+        "FRANKLIN TEMPLETON MUTUAL FUND",
+        "GOVERNMENT OF SINGAPORE",
+        "ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED",
+        "ICICI PRUDENTIAL MUTUAL FUND",
+        "KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED",
+        "KOTAK MAHINDRA MUTUAL FUND",
+        "MAHINDRA MUTUAL FUND",
+        "MAX LIFE INSURANCE COMPANY LIMITED",
+        "MIRAE ASSET MUTUAL FUND",
+        "MORGAN STANLEY ASIA SINGAPORE PTE",
+        "MOTILAL OSWAL ASSET MANAGEMENT COMPANY LIMITED",
+        "MOTILAL OSWAL MUTUAL FUND",
+        "NORGES BANK ON ACCOUNT OF THE GOVERNMENT PENSION FUND GLOBAL",
+        "RAMS EQUITIES PORTFOLIO FUND",
+        "SBI MUTUAL FUND",
+        "SOCIETE GENERALE",
+        "SUNDARAM MUTUAL FUND",
+        "TATA MUTUAL FUND",
+        "TT ASIA-PACIFIC EQUITY FUND"
+      ],
+      "value": 23670504689.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 181.0,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-01T02:47:23.450877+00:00",
+      "firstBuyerCount": 29,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-11-27:India:WATRANA",
       "day": "2026-11-27",
       "market": "India",
@@ -1243,7 +1371,8 @@
       "2026-11-23": 825.5,
       "2026-11-25": 797.85,
       "2026-11-26": 803.25,
-      "2026-11-27": 803.0
+      "2026-11-27": 803.0,
+      "2026-11-30": 811.55
     },
     "India:INDOTECH": {
       "2026-10-26": 2573.3,
@@ -1294,7 +1423,8 @@
       "2026-11-23": 403.3,
       "2026-11-25": 404.55,
       "2026-11-26": 405.0,
-      "2026-11-27": 398.3
+      "2026-11-27": 398.3,
+      "2026-11-30": 388.1
     },
     "India:SAGILITY": {
       "2026-10-30": 42.08,
@@ -1315,7 +1445,8 @@
       "2026-11-23": 46.09,
       "2026-11-25": 45.87,
       "2026-11-26": 46.6,
-      "2026-11-27": 46.61
+      "2026-11-27": 46.61,
+      "2026-11-30": 45.75
     },
     "India:SHIVAUM": {
       "2026-10-27": 540.1,
@@ -1360,7 +1491,8 @@
       "2026-11-23": 176.97,
       "2026-11-25": 177.07,
       "2026-11-26": 182.93,
-      "2026-11-27": 180.0
+      "2026-11-27": 180.0,
+      "2026-11-30": 178.54
     },
     "India:TONBO": {
       "2026-10-30": 1304.4,
@@ -1386,7 +1518,8 @@
       "2026-11-23": 1404.0,
       "2026-11-25": 1327.0,
       "2026-11-26": 1379.0,
-      "2026-11-27": 1353.8
+      "2026-11-27": 1353.8,
+      "2026-11-30": 1416.3
     },
     "India:VNL": {
       "2026-10-30": 104.13,
@@ -1410,7 +1543,8 @@
       "2026-11-23": 113.69,
       "2026-11-25": 111.73,
       "2026-11-26": 111.18,
-      "2026-11-27": 112.85
+      "2026-11-27": 112.85,
+      "2026-11-30": 112.54
     },
     "India:EDELALTS": {
       "2026-11-02": 1727.8,
@@ -1430,7 +1564,8 @@
       "2026-11-23": 1822.2,
       "2026-11-25": 1785.1,
       "2026-11-26": 1921.5,
-      "2026-11-27": 1943.3
+      "2026-11-27": 1943.3,
+      "2026-11-30": 1887.0
     },
     "India:MOBIKWIK": {
       "2026-11-02": 225.85,
@@ -1508,7 +1643,8 @@
       "2026-11-23": 437.35,
       "2026-11-25": 422.25,
       "2026-11-26": 420.75,
-      "2026-11-27": 426.2
+      "2026-11-27": 426.2,
+      "2026-11-30": 425.1
     },
     "India:AJMERA": {
       "2026-11-04": 139.75,
@@ -1579,7 +1715,8 @@
       "2026-11-23": 84.7,
       "2026-11-25": 81.56,
       "2026-11-26": 82.13,
-      "2026-11-27": 81.17
+      "2026-11-27": 81.17,
+      "2026-11-30": 80.94
     },
     "India:ALIVUS": {
       "2026-11-06": 1480.6,
@@ -1595,7 +1732,8 @@
       "2026-11-23": 1410.3,
       "2026-11-25": 1436.0,
       "2026-11-26": 1418.1,
-      "2026-11-27": 1413.0
+      "2026-11-27": 1413.0,
+      "2026-11-30": 1434.6
     },
     "India:V2RETAIL": {
       "2026-11-06": 173.5,
@@ -1611,7 +1749,8 @@
       "2026-11-23": 151.61,
       "2026-11-25": 150.12,
       "2026-11-26": 142.26,
-      "2026-11-27": 145.72
+      "2026-11-27": 145.72,
+      "2026-11-30": 145.05
     },
     "India:CPPLUS": {
       "2026-11-11": 4212.7998,
@@ -1639,7 +1778,8 @@
       "2026-11-23": 24.87,
       "2026-11-25": 25.78,
       "2026-11-26": 26.11,
-      "2026-11-27": 26.26
+      "2026-11-27": 26.26,
+      "2026-11-30": 26.83
     },
     "India:CONTROLPR": {
       "2026-11-12": 623.4,
@@ -1664,7 +1804,8 @@
       "2026-11-23": 253.11,
       "2026-11-25": 252.34,
       "2026-11-26": 251.3,
-      "2026-11-27": 258.44
+      "2026-11-27": 258.44,
+      "2026-11-30": 261.81
     },
     "India:STYLEBAAZA": {
       "2026-11-16": 511.7,
@@ -1695,7 +1836,8 @@
       "2026-11-23": 216.46,
       "2026-11-25": 217.48,
       "2026-11-26": 220.01,
-      "2026-11-27": 222.41
+      "2026-11-27": 222.41,
+      "2026-11-30": 224.44
     },
     "India:HAPPYFORGE": {
       "2026-11-17": 1875.1,
@@ -1705,7 +1847,8 @@
       "2026-11-23": 1769.0,
       "2026-11-25": 1780.7,
       "2026-11-26": 1790.1,
-      "2026-11-27": 1794.7
+      "2026-11-27": 1794.7,
+      "2026-11-30": 1876.3
     },
     "India:AZAD": {
       "2026-11-18": 2318.8999,
@@ -1714,7 +1857,8 @@
       "2026-11-23": 2289.7,
       "2026-11-25": 2355.7,
       "2026-11-26": 2326.3999,
-      "2026-11-27": 2405.6001
+      "2026-11-27": 2405.6001,
+      "2026-11-30": 2439.6001
     },
     "India:VINEETLAB": {
       "2026-11-18": 38.39,
@@ -1736,12 +1880,14 @@
       "2026-11-23": 714.5,
       "2026-11-25": 720.55,
       "2026-11-26": 716.8,
-      "2026-11-27": 718.35
+      "2026-11-27": 718.35,
+      "2026-11-30": 734.15
     },
     "India:MEDANTA": {
       "2026-11-25": 1528.5,
       "2026-11-26": 1511.5,
-      "2026-11-27": 1473.7
+      "2026-11-27": 1473.7,
+      "2026-11-30": 1436.9
     },
     "India:AMAGI": {
       "2026-11-26": 582.8,
@@ -1756,9 +1902,21 @@
     },
     "India:ITALIANE": {
       "2026-11-27": 21.0
+    },
+    "India:ITCHOTELS": {
+      "2026-11-30": 196.23
+    },
+    "India:MARSONS": {
+      "2026-11-30": 152.09
+    },
+    "India:MOMSBELIEF": {
+      "2026-11-30": 314.99
+    },
+    "India:PIIND": {
+      "2026-11-30": 1629.0
     }
   },
-  "updatedAt": "2026-11-28T10:42:13.857742+00:00",
+  "updatedAt": "2026-12-01T02:47:23.450877+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -1795,9 +1953,13 @@
     "India:AMAGI": "AMAGI.NS",
     "India:SCHAEFFLER": "SCHAEFFLER.NS",
     "India:IGIL": "IGIL.NS",
-    "India:ITALIANE": "ITALIANE.NS"
+    "India:ITALIANE": "ITALIANE.NS",
+    "India:ITCHOTELS": "ITCHOTELS.NS",
+    "India:MARSONS": "MARSONS.NS",
+    "India:MOMSBELIEF": "MOMSBELIEF.NS",
+    "India:PIIND": "PIIND.NS"
   },
-  "quotesUpdatedAt": "2026-11-28T10:42:31.089331+00:00",
+  "quotesUpdatedAt": "2026-12-01T02:47:37.827038+00:00",
   "quoteFailures": [
     "India:ENCOMPAS",
     "India:EVENTIONS",
