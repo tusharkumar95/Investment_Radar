@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-01T04:02:46.109121+00:00",
+  "updated": "2026-12-01T22:29:46.909397+00:00",
   "source": "NSE official bulk and block trade disclosure records already archived in Investment Radar",
   "sourceLink": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
   "scope": "NSE reported bulk/block participant names only; not all trades, not quarterly holdings",
   "coverage": {
     "earliest": "2026-10-06",
-    "latest": "2026-11-30",
-    "trades": 1256,
-    "investors": 698
+    "latest": "2026-12-01",
+    "trades": 1294,
+    "investors": 711
   },
   "featured": [
     {
@@ -894,16 +894,48 @@
       "id": "investor:ab3b1127ec46fae6",
       "name": "INVESCO MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 2,
-      "observedBuyDays": 2,
+      "observedTransactions": 4,
+      "observedBuyDays": 3,
       "observedSellDays": 0,
-      "buyValueCr": 273.27,
+      "buyValueCr": 473.27,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 273.27,
-      "latestDisclosure": "2026-11-18",
-      "uniqueCompanies": 2,
+      "netDisclosedValueCr": 473.27,
+      "latestDisclosure": "2026-12-01",
+      "uniqueCompanies": 3,
       "repeatBuyCompanies": [],
       "tradeRecords": [
+        {
+          "date": "2026-12-01",
+          "name": "INVESCO MUTUAL FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 451161,
+          "sellQty": 0,
+          "buyValueINR": 999984821.67,
+          "sellValueINR": 0,
+          "netShares": 451161,
+          "netValueINR": 999984821.67,
+          "avgBuyPrice": 2216.47,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "e950c668b93e9c6f27"
+        },
+        {
+          "date": "2026-12-01",
+          "name": "INVESCO MUTUAL FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 451161,
+          "sellQty": 0,
+          "buyValueINR": 999984821.67,
+          "sellValueINR": 0,
+          "netShares": 451161,
+          "netValueINR": 999984821.67,
+          "avgBuyPrice": 2216.47,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "3fffa64fbc46e8c1c6"
+        },
         {
           "date": "2026-11-18",
           "name": "INVESCO MUTUAL FUND",
@@ -939,6 +971,15 @@
       ],
       "companies": [
         {
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyValueCr": 200.0,
+          "sellValueCr": 0.0,
+          "netShares": 902322,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
           "symbol": "NEOGEN",
           "company": "Neogen Chemicals Limited",
           "buyValueCr": 139.0,
@@ -960,7 +1001,7 @@
       "observations": {
         "repeatPurchases": false,
         "buyAndSellObserved": false,
-        "multipleCompanies": false,
+        "multipleCompanies": true,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy.",
@@ -1209,16 +1250,48 @@
       "id": "investor:0c90daf6e41dd5e2",
       "name": "SMALLCAP WORLD FUND INC",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 3,
-      "observedBuyDays": 1,
+      "observedTransactions": 5,
+      "observedBuyDays": 2,
       "observedSellDays": 2,
-      "buyValueCr": 339.36,
+      "buyValueCr": 827.95,
       "sellValueCr": 770.61,
-      "netDisclosedValueCr": -431.25,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 3,
+      "netDisclosedValueCr": 57.34,
+      "latestDisclosure": "2026-12-01",
+      "uniqueCompanies": 4,
       "repeatBuyCompanies": [],
       "tradeRecords": [
+        {
+          "date": "2026-12-01",
+          "name": "SMALLCAP WORLD FUND INC",
+          "symbol": "ZETWERK",
+          "company": "Zetwerk Manufacturing B L",
+          "buyQty": 12959855,
+          "sellQty": 0,
+          "buyValueINR": 2442932667.5,
+          "sellValueINR": 0,
+          "netShares": 12959855,
+          "netValueINR": 2442932667.5,
+          "avgBuyPrice": 188.5,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "e6a18f293689db2dbb"
+        },
+        {
+          "date": "2026-12-01",
+          "name": "SMALLCAP WORLD FUND INC",
+          "symbol": "ZETWERK",
+          "company": "Zetwerk Manufacturing B L",
+          "buyQty": 12959855,
+          "sellQty": 0,
+          "buyValueINR": 2442932667.5,
+          "sellValueINR": 0,
+          "netShares": 12959855,
+          "netValueINR": 2442932667.5,
+          "avgBuyPrice": 188.5,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "15bf583d9c0cc4c8f4"
+        },
         {
           "date": "2026-11-26",
           "name": "SMALLCAP WORLD FUND INC",
@@ -1269,6 +1342,15 @@
         }
       ],
       "companies": [
+        {
+          "symbol": "ZETWERK",
+          "company": "Zetwerk Manufacturing B L",
+          "buyValueCr": 488.59,
+          "sellValueCr": 0.0,
+          "netShares": 25919710,
+          "buyDays": 1,
+          "sellDays": 0
+        },
         {
           "symbol": "LOTUSDEV",
           "company": "Sri Lotus Devlprs N Rty L",
@@ -1756,16 +1838,32 @@
       "id": "investor:fdba9827590e864d",
       "name": "SOCIETE GENERALE",
       "type": "Named investor / company",
-      "observedTransactions": 10,
-      "observedBuyDays": 9,
+      "observedTransactions": 11,
+      "observedBuyDays": 10,
       "observedSellDays": 1,
-      "buyValueCr": 2001.07,
+      "buyValueCr": 2026.92,
       "sellValueCr": 481.92,
-      "netDisclosedValueCr": 1519.15,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 9,
+      "netDisclosedValueCr": 1545.0,
+      "latestDisclosure": "2026-12-01",
+      "uniqueCompanies": 10,
       "repeatBuyCompanies": [],
       "tradeRecords": [
+        {
+          "date": "2026-12-01",
+          "name": "SOCIETE GENERALE",
+          "symbol": "TEMPSENS",
+          "company": "Tempsens Inst (India) Ltd",
+          "buyQty": 473694,
+          "sellQty": 0,
+          "buyValueINR": 258490078.86,
+          "sellValueINR": 0,
+          "netShares": 473694,
+          "netValueINR": 258490078.86,
+          "avgBuyPrice": 545.69,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "bd3fe5982986a4d1fe"
+        },
         {
           "date": "2026-11-30",
           "name": "SOCIETE GENERALE",
@@ -1997,6 +2095,15 @@
           "buyValueCr": 46.46,
           "sellValueCr": 0.0,
           "netShares": 2566680,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "TEMPSENS",
+          "company": "Tempsens Inst (India) Ltd",
+          "buyValueCr": 25.85,
+          "sellValueCr": 0.0,
+          "netShares": 473694,
           "buyDays": 1,
           "sellDays": 0
         },
@@ -2719,6 +2826,122 @@
         "repeatPurchases": false,
         "buyAndSellObserved": false,
         "multipleCompanies": false,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:e5c5f05d8ee4f092",
+      "name": "AXIS MUTUAL FUND",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 4,
+      "observedBuyDays": 3,
+      "observedSellDays": 0,
+      "buyValueCr": 612.74,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 612.74,
+      "latestDisclosure": "2026-12-01",
+      "uniqueCompanies": 3,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-01",
+          "name": "AXIS MUTUAL FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 1220043,
+          "sellQty": 0,
+          "buyValueINR": 2704188708.21,
+          "sellValueINR": 0,
+          "netShares": 1220043,
+          "netValueINR": 2704188708.21,
+          "avgBuyPrice": 2216.47,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "f4c015d48d67e07512"
+        },
+        {
+          "date": "2026-12-01",
+          "name": "AXIS MUTUAL FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 1220043,
+          "sellQty": 0,
+          "buyValueINR": 2704188708.21,
+          "sellValueINR": 0,
+          "netShares": 1220043,
+          "netValueINR": 2704188708.21,
+          "avgBuyPrice": 2216.47,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "a3c5291133e0de04d9"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "AXIS MUTUAL FUND",
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyQty": 1381216,
+          "sellQty": 0,
+          "buyValueINR": 250000096.0,
+          "sellValueINR": 0,
+          "netShares": 1381216,
+          "netValueINR": 250000096.0,
+          "avgBuyPrice": 181.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "526f32aece9b91446a"
+        },
+        {
+          "date": "2026-11-17",
+          "name": "AXIS MUTUAL FUND",
+          "symbol": "HAPPYFORGE",
+          "company": "Happy Forgings Limited",
+          "buyQty": 254200,
+          "sellQty": 0,
+          "buyValueINR": 468999000.0,
+          "sellValueINR": 0,
+          "netShares": 254200,
+          "netValueINR": 468999000.0,
+          "avgBuyPrice": 1845.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "d24630d0237127521f"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyValueCr": 540.84,
+          "sellValueCr": 0.0,
+          "netShares": 2440086,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "HAPPYFORGE",
+          "company": "Happy Forgings Limited",
+          "buyValueCr": 46.9,
+          "sellValueCr": 0.0,
+          "netShares": 254200,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyValueCr": 25.0,
+          "sellValueCr": 0.0,
+          "netShares": 1381216,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": true,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -4870,98 +5093,39 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:b6984a718691fe77",
-      "name": "HDFC STANDARD LIFE INSURANCE CO LTD",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 2,
-      "observedBuyDays": 2,
-      "observedSellDays": 0,
-      "buyValueCr": 147.76,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 147.76,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 2,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-26",
-          "name": "HDFC STANDARD LIFE INSURANCE CO LTD",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 260000,
-          "sellQty": 0,
-          "buyValueINR": 908180000.0,
-          "sellValueINR": 0,
-          "netShares": 260000,
-          "netValueINR": 908180000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "12bbcf80778242a35c"
-        },
-        {
-          "date": "2026-11-17",
-          "name": "HDFC STANDARD LIFE INSURANCE CO LTD",
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyQty": 2600000,
-          "sellQty": 0,
-          "buyValueINR": 569400000.0,
-          "sellValueINR": 0,
-          "netShares": 2600000,
-          "netValueINR": 569400000.0,
-          "avgBuyPrice": 219.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "29be94191a79acd90e"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 90.82,
-          "sellValueCr": 0.0,
-          "netShares": 260000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyValueCr": 56.94,
-          "sellValueCr": 0.0,
-          "netShares": 2600000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
       "id": "investor:14c9b58fbd296aff",
       "name": "HRTI PRIVATE LIMITED",
       "type": "Named investor / company",
-      "observedTransactions": 21,
-      "observedBuyDays": 21,
-      "observedSellDays": 21,
-      "buyValueCr": 754.81,
-      "sellValueCr": 609.11,
-      "netDisclosedValueCr": 145.7,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 17,
+      "observedTransactions": 22,
+      "observedBuyDays": 22,
+      "observedSellDays": 22,
+      "buyValueCr": 770.56,
+      "sellValueCr": 621.73,
+      "netDisclosedValueCr": 148.83,
+      "latestDisclosure": "2026-12-01",
+      "uniqueCompanies": 18,
       "repeatBuyCompanies": [
         "BLSPOLY",
         "RATNAVEER",
         "PCJEWELLER"
       ],
       "tradeRecords": [
+        {
+          "date": "2026-12-01",
+          "name": "HRTI PRIVATE LIMITED",
+          "symbol": "SYNCOMF",
+          "company": "Syncom Formu (I) Ltd",
+          "buyQty": 5893909,
+          "sellQty": 4693469,
+          "buyValueINR": 157485248.48,
+          "sellValueINR": 126207381.41,
+          "netShares": 1200440,
+          "netValueINR": 31277867.07,
+          "avgBuyPrice": 26.72,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "d0b24c0be2008af8ad"
+        },
         {
           "date": "2026-11-30",
           "name": "HRTI PRIVATE LIMITED",
@@ -5400,6 +5564,15 @@
           "sellDays": 1
         },
         {
+          "symbol": "SYNCOMF",
+          "company": "Syncom Formu (I) Ltd",
+          "buyValueCr": 15.75,
+          "sellValueCr": 12.62,
+          "netShares": 1200440,
+          "buyDays": 1,
+          "sellDays": 1
+        },
+        {
           "symbol": "MOBIKWIK",
           "company": "One Mobikwik Systems Ltd",
           "buyValueCr": 13.5,
@@ -5458,6 +5631,81 @@
         "repeatPurchases": true,
         "buyAndSellObserved": true,
         "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:b6984a718691fe77",
+      "name": "HDFC STANDARD LIFE INSURANCE CO LTD",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 2,
+      "observedBuyDays": 2,
+      "observedSellDays": 0,
+      "buyValueCr": 147.76,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 147.76,
+      "latestDisclosure": "2026-11-26",
+      "uniqueCompanies": 2,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-11-26",
+          "name": "HDFC STANDARD LIFE INSURANCE CO LTD",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 260000,
+          "sellQty": 0,
+          "buyValueINR": 908180000.0,
+          "sellValueINR": 0,
+          "netShares": 260000,
+          "netValueINR": 908180000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "12bbcf80778242a35c"
+        },
+        {
+          "date": "2026-11-17",
+          "name": "HDFC STANDARD LIFE INSURANCE CO LTD",
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyQty": 2600000,
+          "sellQty": 0,
+          "buyValueINR": 569400000.0,
+          "sellValueINR": 0,
+          "netShares": 2600000,
+          "netValueINR": 569400000.0,
+          "avgBuyPrice": 219.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "29be94191a79acd90e"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 90.82,
+          "sellValueCr": 0.0,
+          "netShares": 260000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyValueCr": 56.94,
+          "sellValueCr": 0.0,
+          "netShares": 2600000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -5833,6 +6081,106 @@
         "repeatPurchases": false,
         "buyAndSellObserved": false,
         "multipleCompanies": false,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:dd4d117e1ef023b6",
+      "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 3,
+      "observedBuyDays": 3,
+      "observedSellDays": 0,
+      "buyValueCr": 116.34,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 116.34,
+      "latestDisclosure": "2026-12-01",
+      "uniqueCompanies": 3,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-01",
+          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 149608,
+          "sellQty": 0,
+          "buyValueINR": 331601643.76,
+          "sellValueINR": 0,
+          "netShares": 149608,
+          "netValueINR": 331601643.76,
+          "avgBuyPrice": 2216.47,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "feac36b21546b05916"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 72000,
+          "sellQty": 0,
+          "buyValueINR": 251496000.0,
+          "sellValueINR": 0,
+          "netShares": 72000,
+          "netValueINR": 251496000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "81ed54dc21034e5d10"
+        },
+        {
+          "date": "2026-11-17",
+          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyQty": 2650000,
+          "sellQty": 0,
+          "buyValueINR": 580350000.0,
+          "sellValueINR": 0,
+          "netShares": 2650000,
+          "netValueINR": 580350000.0,
+          "avgBuyPrice": 219.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "598dbe73111e119df9"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyValueCr": 58.03,
+          "sellValueCr": 0.0,
+          "netShares": 2650000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyValueCr": 33.16,
+          "sellValueCr": 0.0,
+          "netShares": 149608,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 25.15,
+          "sellValueCr": 0.0,
+          "netShares": 72000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": true,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -6322,81 +6670,6 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:dd4d117e1ef023b6",
-      "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 2,
-      "observedBuyDays": 2,
-      "observedSellDays": 0,
-      "buyValueCr": 83.18,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 83.18,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 2,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-26",
-          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 72000,
-          "sellQty": 0,
-          "buyValueINR": 251496000.0,
-          "sellValueINR": 0,
-          "netShares": 72000,
-          "netValueINR": 251496000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "81ed54dc21034e5d10"
-        },
-        {
-          "date": "2026-11-17",
-          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyQty": 2650000,
-          "sellQty": 0,
-          "buyValueINR": 580350000.0,
-          "sellValueINR": 0,
-          "netShares": 2650000,
-          "netValueINR": 580350000.0,
-          "avgBuyPrice": 219.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "598dbe73111e119df9"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyValueCr": 58.03,
-          "sellValueCr": 0.0,
-          "netShares": 2650000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 25.15,
-          "sellValueCr": 0.0,
-          "netShares": 72000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
       "id": "investor:999ddcac956c63cb",
       "name": "VARIABLE INSURANCE PRODUCTS FUND II CONTRAFUND PORTFOLIO",
       "type": "Institution / fund / investment entity (name-based)",
@@ -6542,221 +6815,6 @@
         "repeatPurchases": false,
         "buyAndSellObserved": false,
         "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:2a55212dc62c1a46",
-      "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-      "type": "Named investor / company",
-      "observedTransactions": 10,
-      "observedBuyDays": 7,
-      "observedSellDays": 3,
-      "buyValueCr": 112.86,
-      "sellValueCr": 35.87,
-      "netDisclosedValueCr": 76.99,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 3,
-      "repeatBuyCompanies": [
-        "MVKAGRO",
-        "ONIXSOLAR"
-      ],
-      "tradeRecords": [
-        {
-          "date": "2026-11-30",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "MVKAGRO",
-          "company": "M.V.K. Agro Food Prod Ltd",
-          "buyQty": 1580100,
-          "sellQty": 0,
-          "buyValueINR": 297485427.0,
-          "sellValueINR": 0,
-          "netShares": 1580100,
-          "netValueINR": 297485427.0,
-          "avgBuyPrice": 188.27,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "e1fe97fdd7819e5b1f"
-        },
-        {
-          "date": "2026-11-25",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "ONIXSOLAR",
-          "company": "Onix Solar Energy Ltd.",
-          "buyQty": 252026,
-          "sellQty": 0,
-          "buyValueINR": 64634587.96,
-          "sellValueINR": 0,
-          "netShares": 252026,
-          "netValueINR": 64634587.96,
-          "avgBuyPrice": 256.46,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "ae5a679c2a104ba4d0"
-        },
-        {
-          "date": "2026-11-18",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "AQYLON",
-          "company": "Aqylon Nexus Limited",
-          "buyQty": 0,
-          "sellQty": 1442398,
-          "buyValueINR": 0,
-          "sellValueINR": 16602000.98,
-          "netShares": -1442398,
-          "netValueINR": -16602000.98,
-          "avgBuyPrice": 0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "0afc7abba6a0c19e46"
-        },
-        {
-          "date": "2026-11-17",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "MVKAGRO",
-          "company": "M.V.K. Agro Food Prod Ltd",
-          "buyQty": 0,
-          "sellQty": 984000,
-          "buyValueINR": 0,
-          "sellValueINR": 177956400.0,
-          "netShares": -984000,
-          "netValueINR": -177956400.0,
-          "avgBuyPrice": 0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "1d3735619443d17779"
-        },
-        {
-          "date": "2026-10-16",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "MVKAGRO",
-          "company": "M.V.K. Agro Food Prod Ltd",
-          "buyQty": 346200,
-          "sellQty": 0,
-          "buyValueINR": 88782990.0,
-          "sellValueINR": 0,
-          "netShares": 346200,
-          "netValueINR": 88782990.0,
-          "avgBuyPrice": 256.45,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "4f69e55c2378715b83"
-        },
-        {
-          "date": "2026-10-15",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "ONIXSOLAR",
-          "company": "Onix Solar Energy Ltd.",
-          "buyQty": 220021,
-          "sellQty": 0,
-          "buyValueINR": 82952317.42,
-          "sellValueINR": 0,
-          "netShares": 220021,
-          "netValueINR": 82952317.42,
-          "avgBuyPrice": 377.02,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "c6a4919a4a1d6a1f"
-        },
-        {
-          "date": "2026-10-15",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "ONIXSOLAR",
-          "company": "Onix Solar Energy Ltd.",
-          "buyQty": 220021,
-          "sellQty": 0,
-          "buyValueINR": 82952317.42,
-          "sellValueINR": 0,
-          "netShares": 220021,
-          "netValueINR": 82952317.42,
-          "avgBuyPrice": 377.02,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "cd17b69a07dc1f2216"
-        },
-        {
-          "date": "2026-10-15",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "MVKAGRO",
-          "company": "M.V.K. Agro Food Prod Ltd",
-          "buyQty": 79500,
-          "sellQty": 670200,
-          "buyValueINR": 20006175.0,
-          "sellValueINR": 164158788.0,
-          "netShares": -590700,
-          "netValueINR": -144152613.0,
-          "avgBuyPrice": 0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "77dd09bd6df75186c6"
-        },
-        {
-          "date": "2026-10-13",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "ONIXSOLAR",
-          "company": "Onix Solar Energy Ltd.",
-          "buyQty": 871264,
-          "sellQty": 0,
-          "buyValueINR": 326767563.2,
-          "sellValueINR": 0,
-          "netShares": 871264,
-          "netValueINR": 326767563.2,
-          "avgBuyPrice": 375.05,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "d2a095fed214639a"
-        },
-        {
-          "date": "2026-10-13",
-          "name": "ABHISHEK ASHVINBHAI KAMDAR HUF",
-          "symbol": "AQYLON",
-          "company": "Aqylon Nexus Limited",
-          "buyQty": 11000000,
-          "sellQty": 0,
-          "buyValueINR": 165000000.0,
-          "sellValueINR": 0,
-          "netShares": 11000000,
-          "netValueINR": 165000000.0,
-          "avgBuyPrice": 15.0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "f02547787690c636"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "ONIXSOLAR",
-          "company": "Onix Solar Energy Ltd.",
-          "buyValueCr": 55.73,
-          "sellValueCr": 0.0,
-          "netShares": 1563332,
-          "buyDays": 3,
-          "sellDays": 0
-        },
-        {
-          "symbol": "MVKAGRO",
-          "company": "M.V.K. Agro Food Prod Ltd",
-          "buyValueCr": 40.63,
-          "sellValueCr": 34.21,
-          "netShares": 351600,
-          "buyDays": 3,
-          "sellDays": 2
-        },
-        {
-          "symbol": "AQYLON",
-          "company": "Aqylon Nexus Limited",
-          "buyValueCr": 16.5,
-          "sellValueCr": 1.66,
-          "netShares": 9557602,
-          "buyDays": 1,
-          "sellDays": 1
-        }
-      ],
-      "observations": {
-        "repeatPurchases": true,
-        "buyAndSellObserved": true,
-        "multipleCompanies": true,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
