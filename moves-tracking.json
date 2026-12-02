@@ -2,6 +2,121 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-02:India:VEEGALAND",
+      "day": "2026-12-02",
+      "market": "India",
+      "symbol": "VEEGALAND",
+      "company": "Veegaland Developers Ltd",
+      "buyers": 2,
+      "investors": [
+        "EQUISM CAPITAL PRIVATE LIMITED",
+        "KARISHMA DILIP BHATIA"
+      ],
+      "value": 102055779.76,
+      "currency": "INR",
+      "disclosedAvgPrice": 171.1,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-02T16:56:19.087425+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-02:India:SHREESIDHI",
+      "day": "2026-12-02",
+      "market": "India",
+      "symbol": "SHREESIDHI",
+      "company": "Shree Siddhivinayak G I L",
+      "buyers": 2,
+      "investors": [
+        "K Y ENTERPRISE",
+        "MAVERICK SHARE BROKERS PRIVATE LIMITED"
+      ],
+      "value": 97995000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 141.0,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-02T16:56:19.087425+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-02:India:PAYTM",
+      "day": "2026-12-02",
+      "market": "India",
+      "symbol": "PAYTM",
+      "company": "One 97 Communications Ltd",
+      "buyers": 19,
+      "investors": [
+        "ABU DHABI INVESTMENT AUTHORITY",
+        "ADVANCED SERIES TRUST AST PRUDENTIAL GROWTH ALLOCATION PORTFOLIO",
+        "ALLIANZ GLOBAL INVESTORS FUND-ALLIANZ ASIAN MULTI INCOME PLUS",
+        "BNP PARIBAS FINANCIAL MARKETS - ODI",
+        "FLORIDA RETIREMENT SYSTEM",
+        "GOLDMAN SACHS BANK EUROPE SE",
+        "GOLDMAN SACHS INVESTMENTS MAURITIUS I LIMITED",
+        "GOVERNMENT PENSION FUND GLOBAL",
+        "HSBC INSTITUTIONAL TRUST SERVICES (ASIA) LIMITED AS TRUSTEE OF RCM CHOICE FUND RCM ASIAN FUND",
+        "ICICI PRUDENTIAL MUTUAL FUND",
+        "KOTAK MAHINDRA MUTUAL FUND",
+        "MANULIFE PROVIDENT FUNDS UNIT TRUST SERIES-MANULIFE PACIFIC ASIA EQY FUND",
+        "MORGAN STANLEY ASIA SINGAPORE PTE - ODI",
+        "MY ASIAN OPPORTUNITIES MASTER FUND L.P.",
+        "PRU WORLD FD INC. PGIM JENNISON EMERGING MARKETS EQUITY OPPORTUNITIES FUND",
+        "REGAL INVESTMENT FUND",
+        "SOCIETE GENERALE - ODI",
+        "TATA MUTUAL FUND",
+        "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND"
+      ],
+      "value": 22331012241.6,
+      "currency": "INR",
+      "disclosedAvgPrice": 1761.6,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-02T16:56:19.087425+00:00",
+      "firstBuyerCount": 19,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-02:India:MEESHO",
+      "day": "2026-12-02",
+      "market": "India",
+      "symbol": "MEESHO",
+      "company": "Meesho Limited",
+      "buyers": 20,
+      "investors": [
+        "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+        "BARODA BNP PARIBAS MUTUAL FUND",
+        "BNP PARIBAS FINANCIAL MARKETS",
+        "EDELWEISS MUTUAL FUND",
+        "GHISALLO MASTER FUND LP",
+        "GOLDMAN SACHS BANK EUROPE SE",
+        "GOVERNMENT OF SINGAPORE",
+        "HDFC MUTUAL FUND",
+        "INVESCO MUTUAL FUND",
+        "KOTAK MAHINDRA MUTUAL FUND",
+        "MIRAE ASSET MUTUAL FUND",
+        "MONETARY AUTHORITY OF SINGAPORE",
+        "MORGAN STANLEY ASIA SINGAPORE PTE",
+        "MOTILAL OSWAL MUTUAL FUND",
+        "NORGES BANK ON ACCOUNT OF THE GOVERNMENT PENSION FUND GLOBAL",
+        "SOCIETE GENERALE",
+        "SUSQUEHANNA PACIFIC PTY LTD",
+        "TEXAS MUNICIPAL RETIREMENT SYSTEM",
+        "WILLIAM BLAIR EMERGING MARKETS EX CHINA GROWTH COLLECTIVE INVESTMENT FUND",
+        "WILLIAM BLAIR EMERGING MARKETS EX CHINA GROWTH FUND"
+      ],
+      "value": 18816000000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 256.0,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-02T16:56:19.087425+00:00",
+      "firstBuyerCount": 20,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-01:India:ZETWERK",
       "day": "2026-12-01",
       "market": "India",
@@ -2084,9 +2199,15 @@
     "India:ZETWERK": {
       "2026-12-01": 188.0,
       "2026-12-02": 189.03
+    },
+    "India:PAYTM": {
+      "2026-12-02": 1747.0
+    },
+    "India:VEEGALAND": {
+      "2026-12-02": 166.13
     }
   },
-  "updatedAt": "2026-12-02T12:36:51.805640+00:00",
+  "updatedAt": "2026-12-02T16:56:19.087425+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -2129,9 +2250,11 @@
     "India:MOMSBELIEF": "MOMSBELIEF.NS",
     "India:PIIND": "PIIND.NS",
     "India:CORONA": "CORONA.NS",
-    "India:ZETWERK": "ZETWERK.NS"
+    "India:ZETWERK": "ZETWERK.NS",
+    "India:PAYTM": "PAYTM.NS",
+    "India:VEEGALAND": "VEEGALAND.NS"
   },
-  "quotesUpdatedAt": "2026-12-02T12:37:04.953398+00:00",
+  "quotesUpdatedAt": "2026-12-02T16:56:29.497164+00:00",
   "quoteFailures": [
     "India:ENCOMPAS",
     "India:EVENTIONS",
@@ -2141,6 +2264,7 @@
     "India:LAMOSAIC",
     "India:MAXENGS",
     "India:RKFAL",
+    "India:SHREESIDHI",
     "India:VALUE360",
     "India:VPFL",
     "India:WATRANA"
