@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T14:22:58.957763+00:00",
+  "updated": "2026-12-02T17:57:27.862809+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -860,7 +860,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 4,
+      "items": 5,
       "relevant": 0
     },
     {
@@ -914,7 +914,7 @@
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "relevant": 0
     },
     {

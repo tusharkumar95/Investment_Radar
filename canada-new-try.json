@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T14:23:05.875288+00:00",
+  "updated": "2026-12-02T17:57:38.619084+00:00",
   "day": "2026-12-02",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -441,13 +441,13 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 4.06
         }
       ],
-      "lastPrice": 3.95,
-      "lastPriceDate": "2026-12-01",
-      "priceChangePct": -26.72,
+      "lastPrice": 4.06,
+      "lastPriceDate": "2026-12-02",
+      "priceChangePct": -24.68,
       "quoteStatus": "Available"
     },
     {
@@ -485,13 +485,13 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 3.48
         }
       ],
-      "lastPrice": 3.44,
-      "lastPriceDate": "2026-12-01",
-      "priceChangePct": -14.21,
+      "lastPrice": 3.48,
+      "lastPriceDate": "2026-12-02",
+      "priceChangePct": -13.22,
       "quoteStatus": "Available"
     },
     {
@@ -529,13 +529,13 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 4.45
         }
       ],
-      "lastPrice": 4.3,
-      "lastPriceDate": "2026-12-01",
-      "priceChangePct": -4.66,
+      "lastPrice": 4.45,
+      "lastPriceDate": "2026-12-02",
+      "priceChangePct": -1.33,
       "quoteStatus": "Available"
     },
     {
@@ -749,13 +749,13 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 0.55
         }
       ],
-      "lastPrice": 0.53,
-      "lastPriceDate": "2026-12-01",
-      "priceChangePct": -52.68,
+      "lastPrice": 0.55,
+      "lastPriceDate": "2026-12-02",
+      "priceChangePct": -50.89,
       "quoteStatus": "Available"
     },
     {
@@ -1899,7 +1899,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 4,
+      "items": 5,
       "relevant": 0
     },
     {
@@ -1953,7 +1953,7 @@
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "relevant": 0
     },
     {
