@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-01T19:41:52.920190+00:00",
+  "updated": "2026-12-02T11:01:21.039087+00:00",
   "retentionDays": 7,
   "dates": [
     "2026-12-01",
@@ -1528,7 +1528,16 @@
       ],
       "canada": [],
       "canadaReported": [],
-      "canadaLeads": [],
+      "canadaLeads": [
+        {
+          "id": "lead:2026-12-01:0",
+          "day": "2026-12-01",
+          "headline": "Early Warning Report - PJX Resources Inc. - Investing News Network",
+          "source": "Investing News Network",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRXVpMERJSTQ4VmtneHpKV0Q5VDdUVmhwcTc3ajJhc0I3NUE1dUx0SG1ObWswQnNXampXd3g1cWdod3p1eFpIM2x3TUxwZm9ZeG9NRXpyMzl6YlhnZXM5NWNFRFl2a3ltQXpTZW5MU3FRa0U?oc=5",
+          "verification": "Unverified — open original filing before acting"
+        }
+      ],
       "alerts": [
         {
           "id": "2026-12-01:India:ZETWERK",
@@ -7028,7 +7037,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-11-27:0",
+          "id": "lead:2026-11-27:1",
           "day": "2026-11-27",
           "headline": "Pioneer AI Foundry Announces Early Warning Report - IT Business Net",
           "source": "IT Business Net",
@@ -12572,10 +12581,10 @@
       "url": "https://marketclerk.com/api/v1/insiders.json?country=CA&days=90&limit=200",
       "count": 0,
       "error": null,
-      "asOf": "2026-12-01T19:41:51.941Z"
+      "asOf": "2026-12-02T11:01:20.213Z"
     },
     "canadaReportedAttribution": "https://marketclerk.com",
-    "canadaDiscoveryUpdated": "2026-12-01T19:41:51.485008+00:00",
+    "canadaDiscoveryUpdated": "2026-12-02T11:01:19.744305+00:00",
     "lastSevenDays": "Includes disclosure days in the previous seven calendar days, not just the current refresh"
   }
 }

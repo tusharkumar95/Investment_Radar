@@ -1,9 +1,18 @@
 {
-  "updated": "2026-12-01T19:41:51.513181+00:00",
-  "candidateCount": 15,
-  "needsReview": 15,
+  "updated": "2026-12-02T11:01:19.776449+00:00",
+  "candidateCount": 16,
+  "needsReview": 16,
   "possibleDuplicates": 0,
   "records": [
+    {
+      "headline": "Early Warning Report - PJX Resources Inc. - Investing News Network",
+      "published": "Tue, 01 Dec 2026 22:39:43 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRXVpMERJSTQ4VmtneHpKV0Q5VDdUVmhwcTc3ajJhc0I3NUE1dUx0SG1ObWswQnNXampXd3g1cWdod3p1eFpIM2x3TUxwZm9ZeG9NRXpyMzl6YlhnZXM5NWNFRFl2a3ltQXpTZW5MU3FRa0U?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
     {
       "headline": "Pioneer AI Foundry Announces Early Warning Report - IT Business Net",
       "published": "Fri, 27 Nov 2026 03:02:54 GMT",

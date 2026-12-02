@@ -1,55 +1,30 @@
 {
-  "testedAt": "2026-12-01T19:41:51.484478+00:00",
+  "testedAt": "2026-12-02T11:01:19.743706+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
-      "ok": true,
-      "count": 6,
-      "items": [
-        {
-          "title": "Eric Sprott Announces Changes to His Holdings in Galleon Gold Corp. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmtnX2ZtLXZVNDB4eGtfSGtfbGRTV3dPRE9fVnJCdlhtREdFRy0wQmc5NGRERXJBX1RxMnJWUFVfaEpRRmRaZmNReFFDdkxMbFVla3dsdk5DU3FYUG04c0IyZGxtNHpUc3lzNWQ5MVMzMVFob2lYcDNCTEVQSGpYZUQ2WFFUNVRGWlM5Rk1wVjZ5dmFOdy1BbUdRamhaVWxfcklEVGxiS3Z5NWh4RFdqbnNKUkcxeG5LSEF5WVVpUnpPZ3Q5cU9LQ3dGdTktWGE4WWZNY2tzR2RGaTJHWGZWOQ?oc=5",
-          "published": "Mon, 30 Nov 2026 14:45:07 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Jamieson Wellness Inc. Announces Closing of Acquisition by Kirin Holdings Company, Limited - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT0ZORTROWHotOVNqNU9HRU1XRHoyZ0Yxc080Y3JQZ3FJRnpYTzI0OG1TNXZYSElrYXlDTnZNem50c3o5YjkyZ0otSFlPS2pnTDlvYXhwcnJEWWxNQ1VIaE5rM1E0cG0xY1ZsaEpTa19nTkZ5aDU5bWdKMVl6N1lZVVg0U1AwYzd3MDBXemJIOU9xQW03cXVTbDBFSWtHSFd2N0NtbzZNelhVUWxVdzBIN0hWSm1SSFBZbDEtTFRFQnRvRkZkTlhiQkYxZnVxOTB3VVdBaXdrZkRxSngxc0UzSHpVcw?oc=5",
-          "published": "Fri, 27 Nov 2026 14:27:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "B.C. Mining Junior Soars 54% as Mining Investor Takes 10% Stake - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSTdveTFvMUtqbU5hclFDTnlhV1NlQVVwdWRJeFZjelprelpXdVdxamJ4U0wtVEc2STJ1R2Z5ZVNsemF1bDVUOElUMHlTTWZjeVZCV3A1ZWowSXpqQ2xqMVJtNWlUbGpSLUp2VHVGN0RhVFZrWU1waU5JdDhZSG5ZcVVMWjcxWnNjaWJVcFpiY2ZQbTJRenZoa0RlNTY5WUFFTWZaRHExVzJhMHVMMlA2YjVNdnJnak1QQ2lDaGEtdVBMUXJ4ZkxMcEEtMHdFQ2t5VWhRQnJ2MFZLNVFw?oc=5",
-          "published": "Thu, 26 Nov 2026 04:47:47 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Quantum eMotion Closes Plurilock Acquisition, Adding Commercial Scale and a Customer Base Across Canada, the U.S. and NATO - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZ1lIZU9FYS1SdTlEa0J6NEc1U0M4WXgtakxIYlRsZGFhazZnNHhaa1ZjRU83bG55MW9mYjFBWnBWVV9qYmE4cVFoWDJEOHo1bGYxbFJGeFdhaFF0QnIyZ2RrSUhkdUFrLVZmMVc2azNsaVJPRGhzTlNocGFhbjlKX3IycEUzYkN2eTVpXzNkMHRYcVB3S0J0clN0SmpjQklZRy11b2tQanJTRklJUkktN3N5RWpvN2VYbDRtT2U0Vnh3dDQ4YUpfRmZkbWU4bzZzY0t4UEhoU19KLU9pZWlZRGJfMWZmNnZlT0FidTdOS3NldlRsRzctQTV0NGwxc3BJLWVGZzExdHB0R2tLOTVR?oc=5",
-          "published": "Tue, 24 Nov 2026 21:45:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "With 99.58% of votes cast in favor, Quantum eMotion (QNC) closes its cash-and-stock deal for Plurilock. - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUxSRDMtQXc2U1U4RDRQYXUtVmFHUlhvOFAxVW1wakhVNnRKZE13N2k1QnZQTFBXSFlPaUR5algwX29pQUlLcTFkQXZIcWxyVmpDNG9yTWhMLWlJc2VVbVU5MEo1MGR1TFdYb3lWajNOY0VtVUV0NHhxRmtjZ2NHZEJfRG1MeUJ2ZmsyU3p5bkJyOHJNbXZyaGg2N00wTGprR2ViRlpDMl8wLUZtVGdsMkdVdGtMb2s?oc=5",
-          "published": "Fri, 27 Nov 2026 11:03:53 GMT",
-          "source": "Stock Titan"
-        },
-        {
-          "title": "Pioneer AI Foundry Announces Early Warning Report - IT Business Net",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWt6akRDSjFha3poOEtGLS1NNEROc3BDNGRKV1dJQmFyUlBRcW1Sb0pjTVVzTzhMM0JYSFgyR1VSSTFjVE40T0F0aW95S2F3eWdlX3hJTld1c09MZHB3dnpmWHhCZGpNM3pSN3hjWVBoNzFsUnk5aE9mamI5ZnpFYnpTaXpYNjBsb2prSA?oc=5",
-          "published": "Fri, 27 Nov 2026 03:02:54 GMT",
-          "source": "IT Business Net"
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 0,
-      "items": []
+      "count": 2,
+      "items": [
+        {
+          "title": "Alan Brimacombe Announces Acquisition of Common Shares of Valkea Resources Corp. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm9wTHhKT0NrTU9Zc3JMZ1NZeHZlak4xR1FlZ0xYb0NvZkN1M2dQNXpEV0ZoendCci1ObTcwZ1hyMDNzMzdZZmZmaUQ5RFZ4R3Y2SmRScWo5SzN4dE9yWHgzRThnaHFMT3Q2MmZzMlBKUjFleWgwWm5WTW9FNm9ZMmMxdlpzbXJoYWczWUx1LTc1SHFUakZRNUZ2X2o3MGRIU1dEUE5TdVpkRzJjYVJ4d3FZUEZvbWxoMEFfamZrWXZTTUNOcEpta2pHa29PZkNKa3Fiel9HRjdxZw?oc=5",
+          "published": "Wed, 02 Dec 2026 04:22:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "STRYK Brands Corp. Announces Completion of Reverse Takeover and Expected Start of Trading on the CSE Under the Symbol \"STRK\" - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQQ1g4Y3pDSktwQTQ1bFJZMjd0ZTlsZHJfejJKTlRVdXFzR0RLTjJlV1JHamFVZXctRktJZVBvRVlkZDZQLVhCRzlfYi1GcXdfcEpORjJYWFNwTFYwZWFzZ0hONmVQRTZqNkcxbUtUVkpLUGhVdVJMaVZlOHJzdjBvbVAwbmluZFAzbi1HY0lscWdyTWFleXVKTFB6Y0xYV1BEZlVKRm9WbnNabUpRZU5PSzlLdEE4ZDR4NXp3dU9QcFJKdnJOS3kyTk96WDlRNW1SVUowUUkxVmltQ1RjejIwcW5ZUXJKNXZIWDIwUl9fMlZDcklNRkNxT19Kel9JVnFBcUF2QXdxOVpZN0t4YkxmTk42Y21XVFJyQWdYSGZWMkIyT2tWVG1WSGxn?oc=5",
+          "published": "Tue, 01 Dec 2026 22:40:11 GMT",
+          "source": "The Globe and Mail"
+        }
+      ]
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
@@ -57,10 +32,10 @@
       "count": 2,
       "items": [
         {
-          "title": "Eric Sprott Announces Changes to His Holdings in Euro Manganese Inc. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE5Vd0lwMmhNa0JvaThzVWZMcE1JZnEtb3ktVVN0ZDhWSHU1VkF0MW5fZ2p2b0lJLUlib1UyUWlzelhUQTJOMkZUVi10Nll5dGstZUdEdHZfb21kbHZqRXM0MExpUm9RWm1PVWpjSER2NmhFcXdONnZ5TC1JNDdZeVpTZTdCclJnbVhBZkZKaFhlWExVN0c4LWZtMzZXUE55clBLbG5KUy1fREZaM3prR1VRTlE0OHRSeUowd0ZYNXNnWHlSeGg1ck9B?oc=5",
-          "published": "Mon, 30 Nov 2026 13:30:00 GMT",
-          "source": "TradingView"
+          "title": "Early Warning Report - PJX Resources Inc. - Investing News Network",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRXVpMERJSTQ4VmtneHpKV0Q5VDdUVmhwcTc3ajJhc0I3NUE1dUx0SG1ObWswQnNXampXd3g1cWdod3p1eFpIM2x3TUxwZm9ZeG9NRXpyMzl6YlhnZXM5NWNFRFl2a3ltQXpTZW5MU3FRa0U?oc=5",
+          "published": "Tue, 01 Dec 2026 22:39:43 GMT",
+          "source": "Investing News Network"
         },
         {
           "title": "Pioneer AI Foundry Announces Early Warning Report - IT Business Net",
