@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T11:01:21.039087+00:00",
+  "updated": "2026-12-02T12:36:51.805640+00:00",
   "retentionDays": 7,
   "dates": [
     "2026-12-01",
@@ -12581,10 +12581,10 @@
       "url": "https://marketclerk.com/api/v1/insiders.json?country=CA&days=90&limit=200",
       "count": 0,
       "error": null,
-      "asOf": "2026-12-02T11:01:20.213Z"
+      "asOf": "2026-12-02T12:36:50.758Z"
     },
     "canadaReportedAttribution": "https://marketclerk.com",
-    "canadaDiscoveryUpdated": "2026-12-02T11:01:19.744305+00:00",
+    "canadaDiscoveryUpdated": "2026-12-02T12:36:50.466040+00:00",
     "lastSevenDays": "Includes disclosure days in the previous seven calendar days, not just the current refresh"
   }
 }

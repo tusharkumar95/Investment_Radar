@@ -1,11 +1,49 @@
 {
-  "testedAt": "2026-12-02T11:01:19.743706+00:00",
+  "testedAt": "2026-12-02T12:36:50.465319+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 6,
+      "items": [
+        {
+          "title": "Eric Sprott Announces Changes to His Holdings in Galleon Gold Corp. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmtnX2ZtLXZVNDB4eGtfSGtfbGRTV3dPRE9fVnJCdlhtREdFRy0wQmc5NGRERXJBX1RxMnJWUFVfaEpRRmRaZmNReFFDdkxMbFVla3dsdk5DU3FYUG04c0IyZGxtNHpUc3lzNWQ5MVMzMVFob2lYcDNCTEVQSGpYZUQ2WFFUNVRGWlM5Rk1wVjZ5dmFOdy1BbUdRamhaVWxfcklEVGxiS3Z5NWh4RFdqbnNKUkcxeG5LSEF5WVVpUnpPZ3Q5cU9LQ3dGdTktWGE4WWZNY2tzR2RGaTJHWGZWOQ?oc=5",
+          "published": "Mon, 30 Nov 2026 14:45:07 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Jamieson Wellness Inc. Announces Closing of Acquisition by Kirin Holdings Company, Limited - Investing News Network",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEZYR3dRTkJsZmJQLWp0OU4yNE9NZDA5VjRMaGIwWl96SGEydm1NVjlTbEJzZHVSVFBBYm42U1g5LXdUVHpGTG9zbjQ1OFRNTGp1U203S0VfVzNjUnlBUUx0akRUbEFUbjlkQnR3MEJ0Q0NleXRvLTNkZ25wUVh4eVVmRlRQSTRMNl9BbzZhbkNoS3N0cm5Pc2U5cnlDU0hMVy0tc1A3U1RSZTV2Q3MzTHNKLU41UQ?oc=5",
+          "published": "Fri, 27 Nov 2026 17:38:51 GMT",
+          "source": "Investing News Network"
+        },
+        {
+          "title": "B.C. Mining Junior Soars 54% as Mining Investor Takes 10% Stake - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSTdveTFvMUtqbU5hclFDTnlhV1NlQVVwdWRJeFZjelprelpXdVdxamJ4U0wtVEc2STJ1R2Z5ZVNsemF1bDVUOElUMHlTTWZjeVZCV3A1ZWowSXpqQ2xqMVJtNWlUbGpSLUp2VHVGN0RhVFZrWU1waU5JdDhZSG5ZcVVMWjcxWnNjaWJVcFpiY2ZQbTJRenZoa0RlNTY5WUFFTWZaRHExVzJhMHVMMlA2YjVNdnJnak1QQ2lDaGEtdVBMUXJ4ZkxMcEEtMHdFQ2t5VWhRQnJ2MFZLNVFw?oc=5",
+          "published": "Thu, 26 Nov 2026 04:47:47 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "With 99.58% of votes cast in favor, Quantum eMotion (QNC) closes its cash-and-stock deal for Plurilock. - Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUxSRDMtQXc2U1U4RDRQYXUtVmFHUlhvOFAxVW1wakhVNnRKZE13N2k1QnZQTFBXSFlPaUR5algwX29pQUlLcTFkQXZIcWxyVmpDNG9yTWhMLWlJc2VVbVU5MEo1MGR1TFdYb3lWajNOY0VtVUV0NHhxRmtjZ2NHZEJfRG1MeUJ2ZmsyU3p5bkJyOHJNbXZyaGg2N00wTGprR2ViRlpDMl8wLUZtVGdsMkdVdGtMb2s?oc=5",
+          "published": "Fri, 27 Nov 2026 11:03:53 GMT",
+          "source": "Stock Titan"
+        },
+        {
+          "title": "Eric Sprott Acquires Additional Galleon Gold Shares - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KX19RRGhya0hDRlJRSXphT2N2QW15ck1qaVFVYjVKSDNjTDNqYURoMVMtQ2VFZFg3bnZZc01fMHd2MkNfZjA4bXBfT3pESFRxQkhQVlZlcjUxUDE5eU10dzdtSlhZVXhPVFRmZVdBVFU?oc=5",
+          "published": "Mon, 30 Nov 2026 14:15:59 GMT",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Pioneer AI Foundry Announces Early Warning Report - IT Business Net",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWt6akRDSjFha3poOEtGLS1NNEROc3BDNGRKV1dJQmFyUlBRcW1Sb0pjTVVzTzhMM0JYSFgyR1VSSTFjVE40T0F0aW95S2F3eWdlX3hJTld1c09MZHB3dnpmWHhCZGpNM3pSN3hjWVBoNzFsUnk5aE9mamI5ZnpFYnpTaXpYNjBsb2prSA?oc=5",
+          "published": "Fri, 27 Nov 2026 03:02:54 GMT",
+          "source": "IT Business Net"
+        }
+      ]
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
