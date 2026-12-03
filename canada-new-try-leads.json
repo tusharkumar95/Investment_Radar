@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T15:38:53.868246+00:00",
+  "updated": "2026-12-03T18:42:21.637949+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -875,13 +875,13 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 1,
-      "relevant": 0
+      "items": 2,
+      "relevant": 1
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "relevant": 0
     },
     {

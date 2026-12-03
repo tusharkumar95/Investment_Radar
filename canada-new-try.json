@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-03T15:39:00.579077+00:00",
+  "updated": "2026-12-03T18:42:28.429228+00:00",
   "day": "2026-12-03",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -445,9 +445,9 @@
           "price": 4.03
         }
       ],
-      "lastPrice": 4.22,
+      "lastPrice": 4.04,
       "lastPriceDate": "2026-12-03",
-      "priceChangePct": -21.71,
+      "priceChangePct": -25.05,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": 3.6
         }
       ],
-      "lastPrice": 3.64,
+      "lastPrice": 3.62,
       "lastPriceDate": "2026-12-03",
-      "priceChangePct": -9.23,
+      "priceChangePct": -9.73,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.45,
+      "lastPrice": 4.41,
       "lastPriceDate": "2026-12-03",
-      "priceChangePct": -1.33,
+      "priceChangePct": -2.22,
       "quoteStatus": "Available"
     },
     {
@@ -666,7 +666,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-02",
+      "lastPriceDate": "2026-12-03",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -710,7 +710,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-02",
+      "lastPriceDate": "2026-12-03",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -753,9 +753,9 @@
           "price": 0.55
         }
       ],
-      "lastPrice": 0.55,
-      "lastPriceDate": "2026-12-02",
-      "priceChangePct": -50.89,
+      "lastPrice": 0.51,
+      "lastPriceDate": "2026-12-03",
+      "priceChangePct": -54.46,
       "quoteStatus": "Available"
     },
     {
@@ -798,7 +798,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-02",
+      "lastPriceDate": "2026-12-03",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -842,7 +842,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-02",
+      "lastPriceDate": "2026-12-03",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -1914,13 +1914,13 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 1,
-      "relevant": 0
+      "items": 2,
+      "relevant": 1
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "relevant": 0
     },
     {
