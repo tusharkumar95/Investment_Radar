@@ -1,8 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T18:42:21.637949+00:00",
+  "updated": "2026-12-03T21:55:22.590943+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:df0c689ca6cf115cc2",
+      "title": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - PR Newswire Canada",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdHRxTnRPRHVVMWRxT083WGtPVnhnLTE1azhLay1pVnQxLVRqTi1xYmV1dC1EaDU2ZnhkNERUSXpVUW5oVm5tTGFBM0pRcy1nNjVMWXR5bXNVNmdpeVBVZ0l1eGlwZHFKbXVmeEpabEV2M0toMHdyVTJQN09oT2xfbkZ6OUd0LXNQbnlIb3h6b2FEcWZwcEh3SlA4bGUwRGNMb1UyX21RVkpKSTdBakw1bVNXdG5GY3Q3VjVhVWFIcnhxR1YzT2xCbGc1U08yTUZGMVBKWGotSDV0bkh0bHhUZFpIQUJ1QjFIcU9SekJ3YVdFWHJMZm9RVQ",
+      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC.    PR Newswire Canada "
+    },
     {
       "id": "lead:a02e9641c1c44f8bb2",
       "title": "Seymour Schulich Files Early Warning Reports - The Globe and Mail",
@@ -851,8 +862,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 3,
-      "relevant": 1
+      "items": 4,
+      "relevant": 2
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -881,7 +892,7 @@
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "relevant": 0
     },
     {
@@ -913,9 +924,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 73,
+    "leadCount": 74,
     "usFilingCount": 0,
-    "needsReview": 73
+    "needsReview": 74
   },
   "officialSources": [
     {
