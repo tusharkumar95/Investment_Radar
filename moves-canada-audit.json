@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-02T16:56:18.271284+00:00",
-  "candidateCount": 17,
-  "needsReview": 17,
+  "updated": "2026-12-03T00:48:50.192394+00:00",
+  "candidateCount": 20,
+  "needsReview": 20,
   "possibleDuplicates": 0,
   "records": [
+    {
+      "headline": "Orbit Garant Reports Goldflare Share Acquisitions and Corrective Early Warning Filing - TipRanks",
+      "published": "Wed, 02 Dec 2026 23:11:50 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX2dBVUQ0ZklyQm5XSDk1bm1DYlJ2LXFoVHo1WEdNeTRaM09fSkdnOGpaNksyZlV3N1NkdFUwME1IQjNNR201SWJ5bFozWUNGM0VrX0hRZzU1UmJLakVmejVhbmpoQlRjZ2xWajMyREo2S1VicU5hRC1Ua1N5SHIzdUlQdFE5WXdON3IzUjlfNXpYbHBLTDZJWjFmaThLbld0bjVuNzhwVk9lQ1lMZ2JWY3dpTVZMamFIbDJNaktBQWEyN21WTlpBM2hOOTFYZUNEY2NZ?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
+    {
+      "headline": "Orbit Garant Drilling Inc. Announces Acquisition of Securities of Goldflare Exploration Inc. and Filing of Corrective Early Warning Report - TradingView",
+      "published": "Wed, 02 Dec 2026 22:30:00 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd3VON0hQVEU3U0JRSF9kR0hqUmg0UUxLbE1MUGhVQlNJY0hEZW9scHNORFNIM2hCSmRzc2YySzJ2S3lSRF9fUWJHdFA5eDF0MmRPRWVCaExKMnNwcUpzNkRMUE9yVm91NjVsSkZ6YnFyUHVWa1k5a25VVDhwR1JnOFZvWnFLYXhBc0Yyd2lKNzN0dFNJLXJfRVVoTWRlMXhIZ1FBQXJZakdHbFJQRURqZWhRNndCTTV0MXNzSVg5MjUtQTY0Y2lKWXBvbEdMUTdPUFcyMHd6b3VpOGpyYjItaEUtaHdRY25ncUVZeTg3YUpCRV85RkZkNWlXN3lkME5HTG4yUGJLNHM1VFp3WmF5QVh0enVNYmw1MmE0Q3VDclN0R2c?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
     {
       "headline": "Pioneer AI Foundry Reports Early Warning Share Acquisition - TipRanks",
       "published": "Wed, 02 Dec 2026 16:37:54 GMT",
@@ -14,9 +32,18 @@
       "note": "Headline matching is only a review hint, not transaction verification."
     },
     {
-      "headline": "Pioneer AI Foundry Announces Early Warning Report - TMX Newsfile",
+      "headline": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
       "published": "Wed, 02 Dec 2026 16:00:00 GMT",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGRISVBVbi1oQjVqeWdWZ0lOQzhGTmszSGRlVVg2UXIxeWU0Rk1DR2NibzJxTFdNSXBqS3hVVUpHSlFzUUpsUmNMU3VqbkJISGpIVzI3b0JlVGJ4aWZ1b0ttUlNUUGxkcmJNWGtwb2VEa1dUVjc4SVZKeTk3Zk00RnFOYnh5dHd6X25GckNlRXBXMVVPQzV5WQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
+    {
+      "headline": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
+      "published": "Wed, 02 Dec 2026 13:49:00 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSV8zU2VjaGVJWXZZRGlpMnBjMWxSUVdQSXpOZzV4NFNGRWpJSW51NXptSXBkQ09XcjF4aWlWR3VTMzVRUGZIYWJkakJiZDFsWlpLTUFKMHdtdFdySWJrdW9HY2t3Rl90Q0sxTXkzWnlCR0pKREdEd1dsVDl1NXdQWkxTcFY2dXNGUlZQUWl4QQ?oc=5",
       "reviewStatus": "needs_original_source_review",
       "possibleMatches": [],
       "verified": false,

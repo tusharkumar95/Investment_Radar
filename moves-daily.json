@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T16:56:19.087425+00:00",
+  "updated": "2026-12-03T00:48:51.437903+00:00",
   "retentionDays": 7,
   "dates": [
     "2026-12-02",
@@ -3314,17 +3314,41 @@
         {
           "id": "lead:2026-12-02:0",
           "day": "2026-12-02",
+          "headline": "Orbit Garant Reports Goldflare Share Acquisitions and Corrective Early Warning Filing - TipRanks",
+          "source": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX2dBVUQ0ZklyQm5XSDk1bm1DYlJ2LXFoVHo1WEdNeTRaM09fSkdnOGpaNksyZlV3N1NkdFUwME1IQjNNR201SWJ5bFozWUNGM0VrX0hRZzU1UmJLakVmejVhbmpoQlRjZ2xWajMyREo2S1VicU5hRC1Ua1N5SHIzdUlQdFE5WXdON3IzUjlfNXpYbHBLTDZJWjFmaThLbld0bjVuNzhwVk9lQ1lMZ2JWY3dpTVZMamFIbDJNaktBQWEyN21WTlpBM2hOOTFYZUNEY2NZ?oc=5",
+          "verification": "Unverified — open original filing before acting"
+        },
+        {
+          "id": "lead:2026-12-02:1",
+          "day": "2026-12-02",
+          "headline": "Orbit Garant Drilling Inc. Announces Acquisition of Securities of Goldflare Exploration Inc. and Filing of Corrective Early Warning Report - TradingView",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd3VON0hQVEU3U0JRSF9kR0hqUmg0UUxLbE1MUGhVQlNJY0hEZW9scHNORFNIM2hCSmRzc2YySzJ2S3lSRF9fUWJHdFA5eDF0MmRPRWVCaExKMnNwcUpzNkRMUE9yVm91NjVsSkZ6YnFyUHVWa1k5a25VVDhwR1JnOFZvWnFLYXhBc0Yyd2lKNzN0dFNJLXJfRVVoTWRlMXhIZ1FBQXJZakdHbFJQRURqZWhRNndCTTV0MXNzSVg5MjUtQTY0Y2lKWXBvbEdMUTdPUFcyMHd6b3VpOGpyYjItaEUtaHdRY25ncUVZeTg3YUpCRV85RkZkNWlXN3lkME5HTG4yUGJLNHM1VFp3WmF5QVh0enVNYmw1MmE0Q3VDclN0R2c?oc=5",
+          "verification": "Unverified — open original filing before acting"
+        },
+        {
+          "id": "lead:2026-12-02:2",
+          "day": "2026-12-02",
           "headline": "Pioneer AI Foundry Reports Early Warning Share Acquisition - TipRanks",
           "source": "TipRanks",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalBTMVl3VWZnNVpRbWFUbnk2T05CdVhZOTQxWDJ2V1pZeHRHTTZBai1Fc21neUZSRlBKV2kyQXBRUW1NSjhVemVlU2FoemxKMjhlYUxQMzYxal83UFdBVEtnZWlmTWRSd045MGxFazRRSVJZUG4zbEdIVXEzV0c4dXVLbHIyNHAyU3dzdW9DeFVFMUpYMkNBay1IOElneHBiOHc0dkZMTERRcXROZ2c4?oc=5",
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:1",
+          "id": "lead:2026-12-02:3",
           "day": "2026-12-02",
-          "headline": "Pioneer AI Foundry Announces Early Warning Report - TMX Newsfile",
-          "source": "TMX Newsfile",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGRISVBVbi1oQjVqeWdWZ0lOQzhGTmszSGRlVVg2UXIxeWU0Rk1DR2NibzJxTFdNSXBqS3hVVUpHSlFzUUpsUmNMU3VqbkJISGpIVzI3b0JlVGJ4aWZ1b0ttUlNUUGxkcmJNWGtwb2VEa1dUVjc4SVZKeTk3Zk00RnFOYnh5dHd6X25GckNlRXBXMVVPQzV5WQ?oc=5",
+          "headline": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",
+          "verification": "Unverified — open original filing before acting"
+        },
+        {
+          "id": "lead:2026-12-02:4",
+          "day": "2026-12-02",
+          "headline": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSV8zU2VjaGVJWXZZRGlpMnBjMWxSUVdQSXpOZzV4NFNGRWpJSW51NXptSXBkQ09XcjF4aWlWR3VTMzVRUGZIYWJkakJiZDFsWlpLTUFKMHdtdFdySWJrdW9HY2t3Rl90Q0sxTXkzWnlCR0pKREdEd1dsVDl1NXdQWkxTcFY2dXNGUlZQUWl4QQ?oc=5",
           "verification": "Unverified — open original filing before acting"
         }
       ],
@@ -4954,7 +4978,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-01:2",
+          "id": "lead:2026-12-01:5",
           "day": "2026-12-01",
           "headline": "Early Warning Report - PJX Resources Inc. - Investing News Network",
           "source": "Investing News Network",
@@ -16099,10 +16123,10 @@
       "url": "https://marketclerk.com/api/v1/insiders.json?country=CA&days=90&limit=200",
       "count": 0,
       "error": null,
-      "asOf": "2026-12-02T16:56:18.499Z"
+      "asOf": "2026-12-03T00:48:50.450Z"
     },
     "canadaReportedAttribution": "https://marketclerk.com",
-    "canadaDiscoveryUpdated": "2026-12-02T16:56:18.241225+00:00",
+    "canadaDiscoveryUpdated": "2026-12-03T00:48:50.164072+00:00",
     "lastSevenDays": "Includes disclosure days in the previous seven calendar days, not just the current refresh"
   }
 }
