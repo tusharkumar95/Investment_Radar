@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T17:57:38.619084+00:00",
-  "day": "2026-12-02",
+  "updated": "2026-12-03T15:39:00.579077+00:00",
+  "day": "2026-12-03",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -442,12 +442,12 @@
         {
           "offset": 30,
           "day": "2026-12-02",
-          "price": 4.06
+          "price": 4.03
         }
       ],
-      "lastPrice": 4.06,
-      "lastPriceDate": "2026-12-02",
-      "priceChangePct": -24.68,
+      "lastPrice": 4.22,
+      "lastPriceDate": "2026-12-03",
+      "priceChangePct": -21.71,
       "quoteStatus": "Available"
     },
     {
@@ -486,12 +486,12 @@
         {
           "offset": 30,
           "day": "2026-12-02",
-          "price": 3.48
+          "price": 3.6
         }
       ],
-      "lastPrice": 3.48,
-      "lastPriceDate": "2026-12-02",
-      "priceChangePct": -13.22,
+      "lastPrice": 3.64,
+      "lastPriceDate": "2026-12-03",
+      "priceChangePct": -9.23,
       "quoteStatus": "Available"
     },
     {
@@ -530,11 +530,11 @@
         {
           "offset": 30,
           "day": "2026-12-02",
-          "price": 4.45
+          "price": 4.74
         }
       ],
       "lastPrice": 4.45,
-      "lastPriceDate": "2026-12-02",
+      "lastPriceDate": "2026-12-03",
       "priceChangePct": -1.33,
       "quoteStatus": "Available"
     },
@@ -617,12 +617,12 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 0.01
         }
       ],
       "lastPrice": 0.01,
-      "lastPriceDate": "2026-12-01",
+      "lastPriceDate": "2026-12-02",
       "priceChangePct": -88.89,
       "quoteStatus": "Available"
     },
@@ -661,12 +661,12 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 0.04
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-01",
+      "lastPriceDate": "2026-12-02",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -705,12 +705,12 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 0.04
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-01",
+      "lastPriceDate": "2026-12-02",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -793,12 +793,12 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 0.04
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-01",
+      "lastPriceDate": "2026-12-02",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -837,12 +837,12 @@
         },
         {
           "offset": 30,
-          "day": null,
-          "price": null
+          "day": "2026-12-02",
+          "price": 0.04
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-01",
+      "lastPriceDate": "2026-12-02",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -944,7 +944,7 @@
         "Lotus Creek Exploration Inc."
       ],
       "latestDisclosure": "2026-10-28",
-      "candidateArticles": 3,
+      "candidateArticles": 0,
       "status": "Verified transactions found"
     },
     {
@@ -1042,6 +1042,17 @@
     }
   ],
   "leads": [
+    {
+      "id": "lead:a02e9641c1c44f8bb2",
+      "title": "Seymour Schulich Files Early Warning Reports - The Globe and Mail",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2tDcnFlNlZlSEZxMUg4Y2ZPVkdNd1J3ZW4zV3hWWmlDOTM4NUd5UlVBU3NodkEzcEtNaW5rRGJCZXJtNVB1MGR2dGxHZUZjTlVCT0oxUktRSzcyX2U2ejhxNzRTYkIwcTNaNlVDVE1zanBYWUVoQzMzQl9KMVZha25CVTVkbEhXNWFKOHhEUmhQR0JtUWhtUFNMa09zVW0xaFNSMzZlRDZoOHoxNVpuUjREd1F0NWo0MWtuZUlFdU9LVDhabFRR",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Seymour Schulich Files Early Warning Reports    The Globe and Mail "
+    },
     {
       "id": "lead:b25a667e9529a61849",
       "title": "Major Shareholder Announcement",
@@ -1833,50 +1844,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Magnus Krogh Ankarstrand, member of the board of Borregaard ASA, has on 29 October 2026 purchased 500 shares in Borregaard ASA at a price of NOK 154.70 per share. Following this transaction, Magnus Krogh Ankarstrand owns 500 shares in Borregaard ASA. The shares are purchased at Oslo Stock Exchange."
-    },
-    {
-      "id": "lead:a6cf1c61a73d1b348c",
-      "title": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - Yahoo! Finance Canada",
-      "date": "2026-10-28",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUW1UaG9ld0FLRHZPOUtlUVYwLVFrczFJV3JUaEVlTUNVMmlzdDVuMUE2cHcycGJCNzBhV3BsczhaQ3NRY3BRMnkyZG9KYVpkejNZQjlPNTBBT1BnazAzenFIci1TUlJaeTVnSHczS0VFWVNPaW1pY3hJNUVWUGVCOFNPUFE3dnVwaXdn",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC.    Yahoo! Finance Canada "
-    },
-    {
-      "id": "lead:8baf724c172e6e758e",
-      "title": "Oct 28, 2026, 07:00 ET \n                        HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC.\n                       \n                       Hartree Partners, LP (\"Hartree\") announces that it ",
-      "date": "2026-10-28",
-      "url": "https://www.newswire.ca/news-releases/hartree-partners-lp-provides-early-warning-disclosure-with-respect-to-securities-of-lotus-creek-exploration-inc--831972190.html",
-      "discoveredVia": "Canada NewsWire / Acquisitions",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:4a666cc0b327e99c0f",
-      "title": "Oct 28, 2026, 14:00 ET \n                          ETRUSCUS ANNOUNCES $200,000 PRIVATE PLACEMENT\n                         \n                         Etruscus Resources Corp. (CSE: ETR) (OTC: ETRUF) (FSE: ERR) (the \"Company\" or \"Etruscus\") announces, subject to C",
-      "date": "2026-10-28",
-      "url": "https://www.newswire.ca/news-releases/etruscus-announces-200-000-private-placement-863870045.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:17aa71a24c03aa0480",
-      "title": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - Yahoo! Finance Canada",
-      "date": "2026-10-28",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUTJTM0NDQ1NGREh0akxVTlFaazBCb1U1anJCRThkVG1SYmE2ZmdZTGZoLUxBS2o2Rk13TDlNVE5yeFBBa0h0R3RtMWtBRkNlSkhzUXZ6enlQUjVqb1Q1d1RETGxkR2gwX2NkRXZTcDk1aEx5WGw2OEc3SjlrdDZNbFlrejV0ZldEeW40",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC.    Yahoo! Finance Canada "
     }
   ],
   "usFilings": [],
@@ -1899,8 +1866,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 5,
-      "relevant": 0
+      "items": 6,
+      "relevant": 1
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1923,7 +1890,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 4,
+      "items": 3,
       "relevant": 1
     },
     {
@@ -1947,13 +1914,13 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 2,
-      "relevant": 1
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "relevant": 0
     },
     {
@@ -2006,7 +1973,7 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 76,
+    "disclosureLeads": 73,
     "usFilingNotices": 0,
     "sourcesOnline": 10,
     "sourcesChecked": 18,
