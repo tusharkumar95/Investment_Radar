@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-03T00:48:50.163487+00:00",
+  "testedAt": "2026-12-03T15:10:47.050304+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -44,10 +44,10 @@
           "source": "TipRanks"
         },
         {
-          "title": "Eric Sprott Adds 30,096 Galleon Gold Shares Through Interest Settlement - gadget.qoo10.co.id",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0lQcTRoYlVRUW9BbWFUTE9zQTFKVUphNm1kbUl1UmZaRFhkLTNDNnNBV09GVVZBdUU5MjNYSWt4clVsbFQwQld5ZEZ0VkY2NllLM3NqRzB4VzFFNVR5M3J2U2tZbzdqMUlVRks0c3N2R1BmS2VDeUVJNzhvZ1FQRVpFUllLX2V6dzF0MFFadldDQlpJc24w?oc=5",
-          "published": "Mon, 30 Nov 2026 15:04:32 GMT",
-          "source": "gadget.qoo10.co.id"
+          "title": "Tether USDt price: Tether increases Elemental Royalty stake - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDR6M2RMcHdjU1kyZDM3SUJsTGEzNXBpOVJBMnVTRDJ3QzI5enQ2Ukc5Q1BvcUJVenRGaS1uT2ozVUhFc2VOOGZaQlA0T1BzcTg2d2x3S2VvWkU0ZW96VHM5dFdkTG5EYUt4cEx4VWtTeGpYR0VNTnJIaHpKVkduR3BFb3N4UFZVRHlzdFdZX1gySDM1SXlhQjdYdnNxTmFfOHVhT0hxb0Q0aVo5bHVNWlAwZ2dUQ1NaUWtXXw?oc=5",
+          "published": "Thu, 03 Dec 2026 06:04:46 GMT",
+          "source": "AD HOC NEWS"
         },
         {
           "title": "Pioneer AI Foundry Reports Early Warning Share Acquisition - TipRanks",
@@ -85,13 +85,25 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "items": [
         {
           "title": "Early Warning Report - PJX Resources Inc. - Investing News Network",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRXVpMERJSTQ4VmtneHpKV0Q5VDdUVmhwcTc3ajJhc0I3NUE1dUx0SG1ObWswQnNXampXd3g1cWdod3p1eFpIM2x3TUxwZm9ZeG9NRXpyMzl6YlhnZXM5NWNFRFl2a3ltQXpTZW5MU3FRa0U?oc=5",
           "published": "Tue, 01 Dec 2026 22:39:43 GMT",
           "source": "Investing News Network"
+        },
+        {
+          "title": "Eric Sprott Announces Changes to His Holdings in Euro Manganese Inc. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE5Vd0lwMmhNa0JvaThzVWZMcE1JZnEtb3ktVVN0ZDhWSHU1VkF0MW5fZ2p2b0lJLUlib1UyUWlzelhUQTJOMkZUVi10Nll5dGstZUdEdHZfb21kbHZqRXM0MExpUm9RWm1PVWpjSER2NmhFcXdONnZ5TC1JNDdZeVpTZTdCclJnbVhBZkZKaFhlWExVN0c4LWZtMzZXUE55clBLbG5KUy1fREZaM3prR1VRTlE0OHRSeUowd0ZYNXNnWHlSeGg1ck9B?oc=5",
+          "published": "Mon, 30 Nov 2026 13:30:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Alan Brimacombe Announces Acquisition of Common Shares of Valkea Resources Corp. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm9wTHhKT0NrTU9Zc3JMZ1NZeHZlak4xR1FlZ0xYb0NvZkN1M2dQNXpEV0ZoendCci1ObTcwZ1hyMDNzMzdZZmZmaUQ5RFZ4R3Y2SmRScWo5SzN4dE9yWHgzRThnaHFMT3Q2MmZzMlBKUjFleWgwWm5WTW9FNm9ZMmMxdlpzbXJoYWczWUx1LTc1SHFUakZRNUZ2X2o3MGRIU1dEUE5TdVpkRzJjYVJ4d3FZUEZvbWxoMEFfamZrWXZTTUNOcEpta2pHa29PZkNKa3Fiel9HRjdxZw?oc=5",
+          "published": "Wed, 02 Dec 2026 04:22:00 GMT",
+          "source": "TradingView"
         },
         {
           "title": "CMX Gold & Silver Corp Insider Ron Otsig Boosts Stake to 12.17% Following Warrant Exercise - Kalkine Media",
