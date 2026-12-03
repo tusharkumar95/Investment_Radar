@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-01T22:29:46.909397+00:00",
+  "updated": "2026-12-03T02:00:34.626529+00:00",
   "source": "NSE official bulk and block trade disclosure records already archived in Investment Radar",
   "sourceLink": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
   "scope": "NSE reported bulk/block participant names only; not all trades, not quarterly holdings",
   "coverage": {
     "earliest": "2026-10-06",
-    "latest": "2026-12-01",
-    "trades": 1294,
-    "investors": 711
+    "latest": "2026-12-02",
+    "trades": 1376,
+    "investors": 741
   },
   "featured": [
     {
@@ -159,18 +159,51 @@
       "id": "investor:a202d3e30bc4ea9c",
       "name": "HDFC MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 8,
-      "observedBuyDays": 6,
+      "observedTransactions": 10,
+      "observedBuyDays": 8,
       "observedSellDays": 1,
-      "buyValueCr": 1372.17,
+      "buyValueCr": 1449.04,
       "sellValueCr": 43.01,
-      "netDisclosedValueCr": 1329.16,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 6,
+      "netDisclosedValueCr": 1406.03,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 7,
       "repeatBuyCompanies": [
+        "MEESHO",
         "ALKEM"
       ],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "HDFC MUTUAL FUND",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 2350000,
+          "sellQty": 0,
+          "buyValueINR": 601600000.0,
+          "sellValueINR": 0,
+          "netShares": 2350000,
+          "netValueINR": 601600000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "f2c90a98e3cae72d8a"
+        },
+        {
+          "date": "2026-12-02",
+          "name": "HDFC MUTUAL FUND",
+          "symbol": "CMSINFO",
+          "company": "CMS Info Systems Limited",
+          "buyQty": 805134,
+          "sellQty": 0,
+          "buyValueINR": 167065305.0,
+          "sellValueINR": 0,
+          "netShares": 805134,
+          "netValueINR": 167065305.0,
+          "avgBuyPrice": 207.5,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "11d7c32dcd3d780aa8"
+        },
         {
           "date": "2026-11-26",
           "name": "HDFC MUTUAL FUND",
@@ -340,9 +373,18 @@
         {
           "symbol": "MEESHO",
           "company": "Meesho Limited",
-          "buyValueCr": 34.79,
+          "buyValueCr": 94.95,
           "sellValueCr": 0.0,
-          "netShares": 1410000,
+          "netShares": 3760000,
+          "buyDays": 2,
+          "sellDays": 0
+        },
+        {
+          "symbol": "CMSINFO",
+          "company": "CMS Info Systems Limited",
+          "buyValueCr": 16.71,
+          "sellValueCr": 0.0,
+          "netShares": 805134,
           "buyDays": 1,
           "sellDays": 0
         },
@@ -515,18 +557,34 @@
       "id": "investor:8ee67866bf7cfd70",
       "name": "ICICI PRUDENTIAL MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 5,
-      "observedBuyDays": 5,
+      "observedTransactions": 6,
+      "observedBuyDays": 6,
       "observedSellDays": 0,
-      "buyValueCr": 937.3,
+      "buyValueCr": 1037.18,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 937.3,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 4,
+      "netDisclosedValueCr": 1037.18,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 5,
       "repeatBuyCompanies": [
         "ALKEM"
       ],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "ICICI PRUDENTIAL MUTUAL FUND",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 567000,
+          "sellQty": 0,
+          "buyValueINR": 998827200.0,
+          "sellValueINR": 0,
+          "netShares": 567000,
+          "netValueINR": 998827200.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "544c3b4d9fe6f111ad"
+        },
         {
           "date": "2026-11-30",
           "name": "ICICI PRUDENTIAL MUTUAL FUND",
@@ -634,6 +692,15 @@
           "sellValueCr": 0.0,
           "netShares": 273285,
           "buyDays": 2,
+          "sellDays": 0
+        },
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 99.88,
+          "sellValueCr": 0.0,
+          "netShares": 567000,
+          "buyDays": 1,
           "sellDays": 0
         },
         {
@@ -894,16 +961,32 @@
       "id": "investor:ab3b1127ec46fae6",
       "name": "INVESCO MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 4,
-      "observedBuyDays": 3,
+      "observedTransactions": 5,
+      "observedBuyDays": 4,
       "observedSellDays": 0,
-      "buyValueCr": 473.27,
+      "buyValueCr": 573.36,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 473.27,
-      "latestDisclosure": "2026-12-01",
-      "uniqueCompanies": 3,
+      "netDisclosedValueCr": 573.36,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 4,
       "repeatBuyCompanies": [],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "INVESCO MUTUAL FUND",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 3910000,
+          "sellQty": 0,
+          "buyValueINR": 1000960000.0,
+          "sellValueINR": 0,
+          "netShares": 3910000,
+          "netValueINR": 1000960000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "d6ea134aa1c53f58dd"
+        },
         {
           "date": "2026-12-01",
           "name": "INVESCO MUTUAL FUND",
@@ -994,6 +1077,15 @@
           "buyValueCr": 134.27,
           "sellValueCr": 0.0,
           "netShares": 3607366,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 100.1,
+          "sellValueCr": 0.0,
+          "netShares": 3910000,
           "buyDays": 1,
           "sellDays": 0
         }
@@ -1250,16 +1342,32 @@
       "id": "investor:0c90daf6e41dd5e2",
       "name": "SMALLCAP WORLD FUND INC",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 5,
+      "observedTransactions": 6,
       "observedBuyDays": 2,
-      "observedSellDays": 2,
+      "observedSellDays": 3,
       "buyValueCr": 827.95,
-      "sellValueCr": 770.61,
-      "netDisclosedValueCr": 57.34,
-      "latestDisclosure": "2026-12-01",
+      "sellValueCr": 1057.48,
+      "netDisclosedValueCr": -229.53,
+      "latestDisclosure": "2026-12-02",
       "uniqueCompanies": 4,
       "repeatBuyCompanies": [],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "SMALLCAP WORLD FUND INC",
+          "symbol": "APLAPOLLO",
+          "company": "Apl Apollo Tubes Ltd",
+          "buyQty": 0,
+          "sellQty": 1770509,
+          "buyValueINR": 0,
+          "sellValueINR": 2868684912.34,
+          "netShares": -1770509,
+          "netValueINR": -2868684912.34,
+          "avgBuyPrice": 0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "3d292ef4354c580c5e"
+        },
         {
           "date": "2026-12-01",
           "name": "SMALLCAP WORLD FUND INC",
@@ -1361,20 +1469,20 @@
           "sellDays": 0
         },
         {
+          "symbol": "APLAPOLLO",
+          "company": "Apl Apollo Tubes Ltd",
+          "buyValueCr": 0.0,
+          "sellValueCr": 720.43,
+          "netShares": -4842446,
+          "buyDays": 0,
+          "sellDays": 2
+        },
+        {
           "symbol": "IIFL",
           "company": "IIFL Finance Limited",
           "buyValueCr": 0.0,
           "sellValueCr": 337.05,
           "netShares": -5615936,
-          "buyDays": 0,
-          "sellDays": 1
-        },
-        {
-          "symbol": "APLAPOLLO",
-          "company": "Apl Apollo Tubes Ltd",
-          "buyValueCr": 0.0,
-          "sellValueCr": 433.56,
-          "netShares": -3071937,
           "buyDays": 0,
           "sellDays": 1
         }
@@ -1394,16 +1502,34 @@
       "id": "investor:3bd3ea7127987d39",
       "name": "MORGAN STANLEY ASIA SINGAPORE PTE",
       "type": "Named investor / company",
-      "observedTransactions": 6,
-      "observedBuyDays": 6,
+      "observedTransactions": 7,
+      "observedBuyDays": 7,
       "observedSellDays": 0,
-      "buyValueCr": 657.54,
+      "buyValueCr": 762.06,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 657.54,
-      "latestDisclosure": "2026-11-30",
+      "netDisclosedValueCr": 762.06,
+      "latestDisclosure": "2026-12-02",
       "uniqueCompanies": 6,
-      "repeatBuyCompanies": [],
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "MORGAN STANLEY ASIA SINGAPORE PTE",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 4082500,
+          "sellQty": 0,
+          "buyValueINR": 1045120000.0,
+          "sellValueINR": 0,
+          "netShares": 4082500,
+          "netValueINR": 1045120000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "0207f5914d8da934a2"
+        },
         {
           "date": "2026-11-30",
           "name": "MORGAN STANLEY ASIA SINGAPORE PTE",
@@ -1505,10 +1631,10 @@
         {
           "symbol": "MEESHO",
           "company": "Meesho Limited",
-          "buyValueCr": 244.87,
+          "buyValueCr": 349.39,
           "sellValueCr": 0.0,
-          "netShares": 9924000,
-          "buyDays": 1,
+          "netShares": 14006500,
+          "buyDays": 2,
           "sellDays": 0
         },
         {
@@ -1558,9 +1684,62 @@
         }
       ],
       "observations": {
-        "repeatPurchases": false,
+        "repeatPurchases": true,
         "buyAndSellObserved": false,
         "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy.",
+      "displayName": "Morgan Stanley Asia",
+      "watchOnly": false,
+      "status": "Exchange-disclosed transactions observed"
+    },
+    {
+      "id": "investor:a7fd8fc56082fdcd",
+      "name": "MORGAN STANLEY ASIA SINGAPORE PTE - ODI",
+      "type": "Named investor / company",
+      "observedTransactions": 1,
+      "observedBuyDays": 1,
+      "observedSellDays": 0,
+      "buyValueCr": 46.51,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 46.51,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 1,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "MORGAN STANLEY ASIA SINGAPORE PTE - ODI",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 264000,
+          "sellQty": 0,
+          "buyValueINR": 465062400.0,
+          "sellValueINR": 0,
+          "netShares": 264000,
+          "netValueINR": 465062400.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "09d38727229195d050"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 46.51,
+          "sellValueCr": 0.0,
+          "netShares": 264000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy.",
@@ -1637,85 +1816,37 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:ab093631270237a7",
-      "name": "GRASIM INDUSTRIES LIMITED",
-      "type": "Named investor / company",
-      "observedTransactions": 2,
-      "observedBuyDays": 1,
-      "observedSellDays": 0,
-      "buyValueCr": 1598.15,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 1598.15,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 1,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-30",
-          "name": "GRASIM INDUSTRIES LIMITED",
-          "symbol": "ABCAPITAL",
-          "company": "Aditya Birla Capital Ltd.",
-          "buyQty": 19395000,
-          "sellQty": 0,
-          "buyValueINR": 7990740000.0,
-          "sellValueINR": 0,
-          "netShares": 19395000,
-          "netValueINR": 7990740000.0,
-          "avgBuyPrice": 412.0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "46a375f58ae0c90dc5"
-        },
-        {
-          "date": "2026-11-30",
-          "name": "GRASIM INDUSTRIES LIMITED",
-          "symbol": "ABCAPITAL",
-          "company": "Aditya Birla Capital Ltd.",
-          "buyQty": 19395000,
-          "sellQty": 0,
-          "buyValueINR": 7990740000.0,
-          "sellValueINR": 0,
-          "netShares": 19395000,
-          "netValueINR": 7990740000.0,
-          "avgBuyPrice": 412.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "218d639cea5fdb84e4"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "ABCAPITAL",
-          "company": "Aditya Birla Capital Ltd.",
-          "buyValueCr": 1598.15,
-          "sellValueCr": 0.0,
-          "netShares": 38790000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
       "id": "investor:d9d298b68e12f38f",
       "name": "MOTILAL OSWAL MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 5,
-      "observedBuyDays": 3,
+      "observedTransactions": 6,
+      "observedBuyDays": 4,
       "observedSellDays": 0,
-      "buyValueCr": 1577.53,
+      "buyValueCr": 1977.53,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 1577.53,
-      "latestDisclosure": "2026-11-30",
+      "netDisclosedValueCr": 1977.53,
+      "latestDisclosure": "2026-12-02",
       "uniqueCompanies": 3,
-      "repeatBuyCompanies": [],
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "MOTILAL OSWAL MUTUAL FUND",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 15625000,
+          "sellQty": 0,
+          "buyValueINR": 4000000000.0,
+          "sellValueINR": 0,
+          "netShares": 15625000,
+          "netValueINR": 4000000000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "df67e3cf9479678567"
+        },
         {
           "date": "2026-11-30",
           "name": "MOTILAL OSWAL MUTUAL FUND",
@@ -1819,15 +1950,15 @@
         {
           "symbol": "MEESHO",
           "company": "Meesho Limited",
-          "buyValueCr": 129.54,
+          "buyValueCr": 529.54,
           "sellValueCr": 0.0,
-          "netShares": 5250000,
-          "buyDays": 1,
+          "netShares": 20875000,
+          "buyDays": 2,
           "sellDays": 0
         }
       ],
       "observations": {
-        "repeatPurchases": false,
+        "repeatPurchases": true,
         "buyAndSellObserved": false,
         "multipleCompanies": true,
         "noObservedBuys": false
@@ -1838,16 +1969,34 @@
       "id": "investor:fdba9827590e864d",
       "name": "SOCIETE GENERALE",
       "type": "Named investor / company",
-      "observedTransactions": 11,
-      "observedBuyDays": 10,
+      "observedTransactions": 12,
+      "observedBuyDays": 11,
       "observedSellDays": 1,
-      "buyValueCr": 2026.92,
+      "buyValueCr": 2265.13,
       "sellValueCr": 481.92,
-      "netDisclosedValueCr": 1545.0,
-      "latestDisclosure": "2026-12-01",
+      "netDisclosedValueCr": 1783.21,
+      "latestDisclosure": "2026-12-02",
       "uniqueCompanies": 10,
-      "repeatBuyCompanies": [],
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "SOCIETE GENERALE",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 9305000,
+          "sellQty": 0,
+          "buyValueINR": 2382080000.0,
+          "sellValueINR": 0,
+          "netShares": 9305000,
+          "netValueINR": 2382080000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "1b783e867beeaa57b6"
+        },
         {
           "date": "2026-12-01",
           "name": "SOCIETE GENERALE",
@@ -2038,10 +2187,10 @@
         {
           "symbol": "MEESHO",
           "company": "Meesho Limited",
-          "buyValueCr": 364.65,
+          "buyValueCr": 602.86,
           "sellValueCr": 0.0,
-          "netShares": 14778000,
-          "buyDays": 1,
+          "netShares": 24083000,
+          "buyDays": 2,
           "sellDays": 0
         },
         {
@@ -2118,9 +2267,75 @@
         }
       ],
       "observations": {
-        "repeatPurchases": false,
+        "repeatPurchases": true,
         "buyAndSellObserved": true,
         "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:ab093631270237a7",
+      "name": "GRASIM INDUSTRIES LIMITED",
+      "type": "Named investor / company",
+      "observedTransactions": 2,
+      "observedBuyDays": 1,
+      "observedSellDays": 0,
+      "buyValueCr": 1598.15,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 1598.15,
+      "latestDisclosure": "2026-11-30",
+      "uniqueCompanies": 1,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-11-30",
+          "name": "GRASIM INDUSTRIES LIMITED",
+          "symbol": "ABCAPITAL",
+          "company": "Aditya Birla Capital Ltd.",
+          "buyQty": 19395000,
+          "sellQty": 0,
+          "buyValueINR": 7990740000.0,
+          "sellValueINR": 0,
+          "netShares": 19395000,
+          "netValueINR": 7990740000.0,
+          "avgBuyPrice": 412.0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "46a375f58ae0c90dc5"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "GRASIM INDUSTRIES LIMITED",
+          "symbol": "ABCAPITAL",
+          "company": "Aditya Birla Capital Ltd.",
+          "buyQty": 19395000,
+          "sellQty": 0,
+          "buyValueINR": 7990740000.0,
+          "sellValueINR": 0,
+          "netShares": 19395000,
+          "netValueINR": 7990740000.0,
+          "avgBuyPrice": 412.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "218d639cea5fdb84e4"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "ABCAPITAL",
+          "company": "Aditya Birla Capital Ltd.",
+          "buyValueCr": 1598.15,
+          "sellValueCr": 0.0,
+          "netShares": 38790000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -2424,50 +2639,75 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:2f3bf71d33b2d061",
-      "name": "GOLDMAN SACHS BANK EUROPE SE - ODI",
-      "type": "Financial institution (may intermediate trades)",
-      "observedTransactions": 1,
-      "observedBuyDays": 1,
-      "observedSellDays": 1,
-      "buyValueCr": 763.68,
-      "sellValueCr": 0.09,
-      "netDisclosedValueCr": 763.59,
-      "latestDisclosure": "2026-11-06",
-      "uniqueCompanies": 1,
+      "id": "investor:477e5d11e7847bbe",
+      "name": "SOCIETE GENERALE - ODI",
+      "type": "Named investor / company",
+      "observedTransactions": 2,
+      "observedBuyDays": 2,
+      "observedSellDays": 0,
+      "buyValueCr": 991.94,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 991.94,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 2,
       "repeatBuyCompanies": [],
       "tradeRecords": [
         {
-          "date": "2026-11-06",
-          "name": "GOLDMAN SACHS BANK EUROPE SE - ODI",
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyQty": 35518249,
-          "sellQty": 4380,
-          "buyValueINR": 7636778717.49,
-          "sellValueINR": 929041.8,
-          "netShares": 35513869,
-          "netValueINR": 7635849675.69,
-          "avgBuyPrice": 215.01,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "f3608f7006611e3dc3"
+          "date": "2026-12-02",
+          "name": "SOCIETE GENERALE - ODI",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 3089000,
+          "sellQty": 0,
+          "buyValueINR": 5441582400.0,
+          "sellValueINR": 0,
+          "netShares": 3089000,
+          "netValueINR": 5441582400.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "5cfc84715711720a7c"
+        },
+        {
+          "date": "2026-11-23",
+          "name": "SOCIETE GENERALE - ODI",
+          "symbol": "LENSKART",
+          "company": "Lenskart Solutions Ltd",
+          "buyQty": 6176351,
+          "sellQty": 0,
+          "buyValueINR": 4477854475.0,
+          "sellValueINR": 0,
+          "netShares": 6176351,
+          "netValueINR": 4477854475.0,
+          "avgBuyPrice": 725.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "6136414f6b64102a0b"
         }
       ],
       "companies": [
         {
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyValueCr": 763.68,
-          "sellValueCr": 0.09,
-          "netShares": 35513869,
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 544.16,
+          "sellValueCr": 0.0,
+          "netShares": 3089000,
           "buyDays": 1,
-          "sellDays": 1
+          "sellDays": 0
+        },
+        {
+          "symbol": "LENSKART",
+          "company": "Lenskart Solutions Ltd",
+          "buyValueCr": 447.79,
+          "sellValueCr": 0.0,
+          "netShares": 6176351,
+          "buyDays": 1,
+          "sellDays": 0
         }
       ],
       "observations": {
         "repeatPurchases": false,
-        "buyAndSellObserved": true,
+        "buyAndSellObserved": false,
         "multipleCompanies": false,
         "noObservedBuys": false
       },
@@ -2477,16 +2717,48 @@
       "id": "investor:5601a5588f04c711",
       "name": "KOTAK MAHINDRA MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 3,
-      "observedBuyDays": 3,
+      "observedTransactions": 5,
+      "observedBuyDays": 5,
       "observedSellDays": 0,
-      "buyValueCr": 706.61,
+      "buyValueCr": 881.55,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 706.61,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 3,
+      "netDisclosedValueCr": 881.55,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 5,
       "repeatBuyCompanies": [],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "KOTAK MAHINDRA MUTUAL FUND",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 851000,
+          "sellQty": 0,
+          "buyValueINR": 1499121600.0,
+          "sellValueINR": 0,
+          "netShares": 851000,
+          "netValueINR": 1499121600.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "321953a6b6361e92a1"
+        },
+        {
+          "date": "2026-12-02",
+          "name": "KOTAK MAHINDRA MUTUAL FUND",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 977500,
+          "sellQty": 0,
+          "buyValueINR": 250240000.0,
+          "sellValueINR": 0,
+          "netShares": 977500,
+          "netValueINR": 250240000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "b9d476f366079bfb47"
+        },
         {
           "date": "2026-11-30",
           "name": "KOTAK MAHINDRA MUTUAL FUND",
@@ -2556,6 +2828,24 @@
           "sellDays": 0
         },
         {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 149.91,
+          "sellValueCr": 0.0,
+          "netShares": 851000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 25.02,
+          "sellValueCr": 0.0,
+          "netShares": 977500,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
           "symbol": "ITCHOTELS",
           "company": "ITC Hotels Limited",
           "buyValueCr": 25.0,
@@ -2568,6 +2858,358 @@
       "observations": {
         "repeatPurchases": false,
         "buyAndSellObserved": false,
+        "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:76720a4caf638bf3",
+      "name": "GOVERNMENT OF SINGAPORE",
+      "type": "Named investor / company",
+      "observedTransactions": 4,
+      "observedBuyDays": 3,
+      "observedSellDays": 0,
+      "buyValueCr": 848.17,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 848.17,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 2,
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "GOVERNMENT OF SINGAPORE",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 13129310,
+          "sellQty": 0,
+          "buyValueINR": 3361103360.0,
+          "sellValueINR": 0,
+          "netShares": 13129310,
+          "netValueINR": 3361103360.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "87515552b7a33b82d3"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "GOVERNMENT OF SINGAPORE",
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyQty": 12661141,
+          "sellQty": 0,
+          "buyValueINR": 2291666521.0,
+          "sellValueINR": 0,
+          "netShares": 12661141,
+          "netValueINR": 2291666521.0,
+          "avgBuyPrice": 181.0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "ebd401edc661685a20"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "GOVERNMENT OF SINGAPORE",
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyQty": 12661141,
+          "sellQty": 0,
+          "buyValueINR": 2291666521.0,
+          "sellValueINR": 0,
+          "netShares": 12661141,
+          "netValueINR": 2291666521.0,
+          "avgBuyPrice": 181.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "308e8fe1be205979bd"
+        },
+        {
+          "date": "2026-11-13",
+          "name": "GOVERNMENT OF SINGAPORE",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 2177506,
+          "sellQty": 0,
+          "buyValueINR": 537299605.5,
+          "sellValueINR": 0,
+          "netShares": 2177506,
+          "netValueINR": 537299605.5,
+          "avgBuyPrice": 246.75,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "2cc78c0c202966b701"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyValueCr": 458.33,
+          "sellValueCr": 0.0,
+          "netShares": 25322282,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 389.84,
+          "sellValueCr": 0.0,
+          "netShares": 15306816,
+          "buyDays": 2,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": true,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:2f3bf71d33b2d061",
+      "name": "GOLDMAN SACHS BANK EUROPE SE - ODI",
+      "type": "Financial institution (may intermediate trades)",
+      "observedTransactions": 1,
+      "observedBuyDays": 1,
+      "observedSellDays": 1,
+      "buyValueCr": 763.68,
+      "sellValueCr": 0.09,
+      "netDisclosedValueCr": 763.59,
+      "latestDisclosure": "2026-11-06",
+      "uniqueCompanies": 1,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-11-06",
+          "name": "GOLDMAN SACHS BANK EUROPE SE - ODI",
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyQty": 35518249,
+          "sellQty": 4380,
+          "buyValueINR": 7636778717.49,
+          "sellValueINR": 929041.8,
+          "netShares": 35513869,
+          "netValueINR": 7635849675.69,
+          "avgBuyPrice": 215.01,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "f3608f7006611e3dc3"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyValueCr": 763.68,
+          "sellValueCr": 0.09,
+          "netShares": 35513869,
+          "buyDays": 1,
+          "sellDays": 1
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": true,
+        "multipleCompanies": false,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:572f1466d17bafa8",
+      "name": "GOLDMAN SACHS BANK EUROPE SE",
+      "type": "Financial institution (may intermediate trades)",
+      "observedTransactions": 7,
+      "observedBuyDays": 6,
+      "observedSellDays": 1,
+      "buyValueCr": 764.91,
+      "sellValueCr": 4.67,
+      "netDisclosedValueCr": 760.24,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 6,
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 1831000,
+          "sellQty": 0,
+          "buyValueINR": 3225489600.0,
+          "sellValueINR": 0,
+          "netShares": 1831000,
+          "netValueINR": 3225489600.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "d90ec5a1565ccb00a1"
+        },
+        {
+          "date": "2026-12-02",
+          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 4381000,
+          "sellQty": 0,
+          "buyValueINR": 1121536000.0,
+          "sellValueINR": 0,
+          "netShares": 4381000,
+          "netValueINR": 1121536000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "a042d488313ae7d3bc"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 72000,
+          "sellQty": 0,
+          "buyValueINR": 251496000.0,
+          "sellValueINR": 0,
+          "netShares": 72000,
+          "netValueINR": 251496000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "279f5ea306d2e4edd3"
+        },
+        {
+          "date": "2026-11-25",
+          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "symbol": "MEDANTA",
+          "company": "Global Health Limited",
+          "buyQty": 171233,
+          "sellQty": 0,
+          "buyValueINR": 250000180.0,
+          "sellValueINR": 0,
+          "netShares": 171233,
+          "netValueINR": 250000180.0,
+          "avgBuyPrice": 1460.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "c9d52ad0e51ed3d8b2"
+        },
+        {
+          "date": "2026-11-13",
+          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 3626000,
+          "sellQty": 0,
+          "buyValueINR": 894715500.0,
+          "sellValueINR": 0,
+          "netShares": 3626000,
+          "netValueINR": 894715500.0,
+          "avgBuyPrice": 246.75,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "dc6cc3cfee78fe2c0c"
+        },
+        {
+          "date": "2026-11-09",
+          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "symbol": "MKJEWELS",
+          "company": "MK Sons Fine Jewels Ltd",
+          "buyQty": 0,
+          "sellQty": 304300,
+          "buyValueINR": 0,
+          "sellValueINR": 46713093.0,
+          "netShares": -304300,
+          "netValueINR": -46713093.0,
+          "avgBuyPrice": 0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "655d1f91c19a3c9923"
+        },
+        {
+          "date": "2026-10-30",
+          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "symbol": "SWIGGY",
+          "company": "Swiggy Limited",
+          "buyQty": 10550000,
+          "sellQty": 0,
+          "buyValueINR": 1905857500.0,
+          "sellValueINR": 0,
+          "netShares": 10550000,
+          "netValueINR": 1905857500.0,
+          "avgBuyPrice": 180.65,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "8327b364f1f44c31df"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 322.55,
+          "sellValueCr": 0.0,
+          "netShares": 1831000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 201.63,
+          "sellValueCr": 0.0,
+          "netShares": 8007000,
+          "buyDays": 2,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SWIGGY",
+          "company": "Swiggy Limited",
+          "buyValueCr": 190.59,
+          "sellValueCr": 0.0,
+          "netShares": 10550000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 25.15,
+          "sellValueCr": 0.0,
+          "netShares": 72000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "MEDANTA",
+          "company": "Global Health Limited",
+          "buyValueCr": 25.0,
+          "sellValueCr": 0.0,
+          "netShares": 171233,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "MKJEWELS",
+          "company": "MK Sons Fine Jewels Ltd",
+          "buyValueCr": 0.0,
+          "sellValueCr": 4.67,
+          "netShares": -304300,
+          "buyDays": 0,
+          "sellDays": 1
+        }
+      ],
+      "observations": {
+        "repeatPurchases": true,
+        "buyAndSellObserved": true,
         "multipleCompanies": true,
         "noObservedBuys": false
       },
@@ -2947,6 +3589,81 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
+      "id": "investor:d480caad4d9b007f",
+      "name": "GOLDMAN SACHS INVESTMENTS MAURITIUS I LIMITED",
+      "type": "Named investor / company",
+      "observedTransactions": 2,
+      "observedBuyDays": 2,
+      "observedSellDays": 0,
+      "buyValueCr": 580.43,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 580.43,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 2,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "GOLDMAN SACHS INVESTMENTS MAURITIUS I LIMITED",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 753000,
+          "sellQty": 0,
+          "buyValueINR": 1326484800.0,
+          "sellValueINR": 0,
+          "netShares": 753000,
+          "netValueINR": 1326484800.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "8161bdbab7fa940238"
+        },
+        {
+          "date": "2026-11-23",
+          "name": "GOLDMAN SACHS INVESTMENTS MAURITIUS I LIMITED",
+          "symbol": "LENSKART",
+          "company": "Lenskart Solutions Ltd",
+          "buyQty": 6176351,
+          "sellQty": 0,
+          "buyValueINR": 4477854475.0,
+          "sellValueINR": 0,
+          "netShares": 6176351,
+          "netValueINR": 4477854475.0,
+          "avgBuyPrice": 725.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "9e7f63f18b7b6e26d0"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "LENSKART",
+          "company": "Lenskart Solutions Ltd",
+          "buyValueCr": 447.79,
+          "sellValueCr": 0.0,
+          "netShares": 6176351,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 132.65,
+          "sellValueCr": 0.0,
+          "netShares": 753000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
       "id": "investor:3417a57dc28b2e6a",
       "name": "ADITYA KUMAR HALWASIYA",
       "type": "Named investor / company",
@@ -3072,192 +3789,269 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:76720a4caf638bf3",
-      "name": "GOVERNMENT OF SINGAPORE",
-      "type": "Named investor / company",
+      "id": "investor:0d20fc61eb9f2d0a",
+      "name": "MIRAE ASSET MUTUAL FUND",
+      "type": "Institution / fund / investment entity (name-based)",
       "observedTransactions": 3,
-      "observedBuyDays": 2,
+      "observedBuyDays": 3,
       "observedSellDays": 0,
-      "buyValueCr": 512.06,
+      "buyValueCr": 459.46,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 512.06,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 2,
+      "netDisclosedValueCr": 459.46,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 3,
       "repeatBuyCompanies": [],
       "tradeRecords": [
         {
-          "date": "2026-11-30",
-          "name": "GOVERNMENT OF SINGAPORE",
-          "symbol": "ITCHOTELS",
-          "company": "ITC Hotels Limited",
-          "buyQty": 12661141,
+          "date": "2026-12-02",
+          "name": "MIRAE ASSET MUTUAL FUND",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 2350000,
           "sellQty": 0,
-          "buyValueINR": 2291666521.0,
+          "buyValueINR": 601600000.0,
           "sellValueINR": 0,
-          "netShares": 12661141,
-          "netValueINR": 2291666521.0,
-          "avgBuyPrice": 181.0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "ebd401edc661685a20"
+          "netShares": 2350000,
+          "netValueINR": 601600000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "38306404fdfae61ab7"
         },
         {
           "date": "2026-11-30",
-          "name": "GOVERNMENT OF SINGAPORE",
+          "name": "MIRAE ASSET MUTUAL FUND",
           "symbol": "ITCHOTELS",
           "company": "ITC Hotels Limited",
-          "buyQty": 12661141,
+          "buyQty": 2762430,
           "sellQty": 0,
-          "buyValueINR": 2291666521.0,
+          "buyValueINR": 499999830.0,
           "sellValueINR": 0,
-          "netShares": 12661141,
-          "netValueINR": 2291666521.0,
+          "netShares": 2762430,
+          "netValueINR": 499999830.0,
           "avgBuyPrice": 181.0,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "308e8fe1be205979bd"
+          "dealId": "3877bdd2bfa79bce27"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "MIRAE ASSET MUTUAL FUND",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 1000000,
+          "sellQty": 0,
+          "buyValueINR": 3493000000.0,
+          "sellValueINR": 0,
+          "netShares": 1000000,
+          "netValueINR": 3493000000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "4f2b32e2dcf0b5066e"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 349.3,
+          "sellValueCr": 0.0,
+          "netShares": 1000000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 60.16,
+          "sellValueCr": 0.0,
+          "netShares": 2350000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyValueCr": 50.0,
+          "sellValueCr": 0.0,
+          "netShares": 2762430,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:e412b66fef586588",
+      "name": "GHISALLO MASTER FUND LP",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 6,
+      "observedBuyDays": 6,
+      "observedSellDays": 0,
+      "buyValueCr": 457.13,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 457.13,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 5,
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "GHISALLO MASTER FUND LP",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 1800000,
+          "sellQty": 0,
+          "buyValueINR": 460800000.0,
+          "sellValueINR": 0,
+          "netShares": 1800000,
+          "netValueINR": 460800000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "0221b9694574122640"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "GHISALLO MASTER FUND LP",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 72000,
+          "sellQty": 0,
+          "buyValueINR": 251496000.0,
+          "sellValueINR": 0,
+          "netShares": 72000,
+          "netValueINR": 251496000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "a7dfa5dc6d0bfbdfac"
+        },
+        {
+          "date": "2026-11-17",
+          "name": "GHISALLO MASTER FUND LP",
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyQty": 2900000,
+          "sellQty": 0,
+          "buyValueINR": 635100000.0,
+          "sellValueINR": 0,
+          "netShares": 2900000,
+          "netValueINR": 635100000.0,
+          "avgBuyPrice": 219.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "19cd4aa989541c043a"
         },
         {
           "date": "2026-11-13",
-          "name": "GOVERNMENT OF SINGAPORE",
+          "name": "GHISALLO MASTER FUND LP",
           "symbol": "MEESHO",
           "company": "Meesho Limited",
-          "buyQty": 2177506,
+          "buyQty": 3435000,
           "sellQty": 0,
-          "buyValueINR": 537299605.5,
+          "buyValueINR": 847586250.0,
           "sellValueINR": 0,
-          "netShares": 2177506,
-          "netValueINR": 537299605.5,
+          "netShares": 3435000,
+          "netValueINR": 847586250.0,
           "avgBuyPrice": 246.75,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "2cc78c0c202966b701"
+          "dealId": "a03b27979d555ecf19"
+        },
+        {
+          "date": "2026-10-30",
+          "name": "GHISALLO MASTER FUND LP",
+          "symbol": "SWIGGY",
+          "company": "Swiggy Limited",
+          "buyQty": 2608392,
+          "sellQty": 0,
+          "buyValueINR": 471206014.8,
+          "sellValueINR": 0,
+          "netShares": 2608392,
+          "netValueINR": 471206014.8,
+          "avgBuyPrice": 180.65,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "da2ed75c67713fb51e"
+        },
+        {
+          "date": "2026-10-30",
+          "name": "GHISALLO MASTER FUND LP",
+          "symbol": "SAGILITY",
+          "company": "SAGILITY LIMITED",
+          "buyQty": 44564304,
+          "sellQty": 0,
+          "buyValueINR": 1905123996.0,
+          "sellValueINR": 0,
+          "netShares": 44564304,
+          "netValueINR": 1905123996.0,
+          "avgBuyPrice": 42.75,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "caf7a25fed5bd4528a"
         }
       ],
       "companies": [
         {
-          "symbol": "ITCHOTELS",
-          "company": "ITC Hotels Limited",
-          "buyValueCr": 458.33,
+          "symbol": "SAGILITY",
+          "company": "SAGILITY LIMITED",
+          "buyValueCr": 190.51,
           "sellValueCr": 0.0,
-          "netShares": 25322282,
+          "netShares": 44564304,
           "buyDays": 1,
           "sellDays": 0
         },
         {
           "symbol": "MEESHO",
           "company": "Meesho Limited",
-          "buyValueCr": 53.73,
+          "buyValueCr": 130.84,
           "sellValueCr": 0.0,
-          "netShares": 2177506,
+          "netShares": 5235000,
+          "buyDays": 2,
+          "sellDays": 0
+        },
+        {
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyValueCr": 63.51,
+          "sellValueCr": 0.0,
+          "netShares": 2900000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SWIGGY",
+          "company": "Swiggy Limited",
+          "buyValueCr": 47.12,
+          "sellValueCr": 0.0,
+          "netShares": 2608392,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 25.15,
+          "sellValueCr": 0.0,
+          "netShares": 72000,
           "buyDays": 1,
           "sellDays": 0
         }
       ],
       "observations": {
-        "repeatPurchases": false,
+        "repeatPurchases": true,
         "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:477e5d11e7847bbe",
-      "name": "SOCIETE GENERALE - ODI",
-      "type": "Named investor / company",
-      "observedTransactions": 1,
-      "observedBuyDays": 1,
-      "observedSellDays": 0,
-      "buyValueCr": 447.79,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 447.79,
-      "latestDisclosure": "2026-11-23",
-      "uniqueCompanies": 1,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-23",
-          "name": "SOCIETE GENERALE - ODI",
-          "symbol": "LENSKART",
-          "company": "Lenskart Solutions Ltd",
-          "buyQty": 6176351,
-          "sellQty": 0,
-          "buyValueINR": 4477854475.0,
-          "sellValueINR": 0,
-          "netShares": 6176351,
-          "netValueINR": 4477854475.0,
-          "avgBuyPrice": 725.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "6136414f6b64102a0b"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "LENSKART",
-          "company": "Lenskart Solutions Ltd",
-          "buyValueCr": 447.79,
-          "sellValueCr": 0.0,
-          "netShares": 6176351,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:d480caad4d9b007f",
-      "name": "GOLDMAN SACHS INVESTMENTS MAURITIUS I LIMITED",
-      "type": "Named investor / company",
-      "observedTransactions": 1,
-      "observedBuyDays": 1,
-      "observedSellDays": 0,
-      "buyValueCr": 447.79,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 447.79,
-      "latestDisclosure": "2026-11-23",
-      "uniqueCompanies": 1,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-23",
-          "name": "GOLDMAN SACHS INVESTMENTS MAURITIUS I LIMITED",
-          "symbol": "LENSKART",
-          "company": "Lenskart Solutions Ltd",
-          "buyQty": 6176351,
-          "sellQty": 0,
-          "buyValueINR": 4477854475.0,
-          "sellValueINR": 0,
-          "netShares": 6176351,
-          "netValueINR": 4477854475.0,
-          "avgBuyPrice": 725.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "9e7f63f18b7b6e26d0"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "LENSKART",
-          "company": "Lenskart Solutions Ltd",
-          "buyValueCr": 447.79,
-          "sellValueCr": 0.0,
-          "netShares": 6176351,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
+        "multipleCompanies": true,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -3363,156 +4157,6 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:e412b66fef586588",
-      "name": "GHISALLO MASTER FUND LP",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 5,
-      "observedBuyDays": 5,
-      "observedSellDays": 0,
-      "buyValueCr": 411.05,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 411.05,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 5,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-26",
-          "name": "GHISALLO MASTER FUND LP",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 72000,
-          "sellQty": 0,
-          "buyValueINR": 251496000.0,
-          "sellValueINR": 0,
-          "netShares": 72000,
-          "netValueINR": 251496000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "a7dfa5dc6d0bfbdfac"
-        },
-        {
-          "date": "2026-11-17",
-          "name": "GHISALLO MASTER FUND LP",
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyQty": 2900000,
-          "sellQty": 0,
-          "buyValueINR": 635100000.0,
-          "sellValueINR": 0,
-          "netShares": 2900000,
-          "netValueINR": 635100000.0,
-          "avgBuyPrice": 219.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "19cd4aa989541c043a"
-        },
-        {
-          "date": "2026-11-13",
-          "name": "GHISALLO MASTER FUND LP",
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyQty": 3435000,
-          "sellQty": 0,
-          "buyValueINR": 847586250.0,
-          "sellValueINR": 0,
-          "netShares": 3435000,
-          "netValueINR": 847586250.0,
-          "avgBuyPrice": 246.75,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "a03b27979d555ecf19"
-        },
-        {
-          "date": "2026-10-30",
-          "name": "GHISALLO MASTER FUND LP",
-          "symbol": "SWIGGY",
-          "company": "Swiggy Limited",
-          "buyQty": 2608392,
-          "sellQty": 0,
-          "buyValueINR": 471206014.8,
-          "sellValueINR": 0,
-          "netShares": 2608392,
-          "netValueINR": 471206014.8,
-          "avgBuyPrice": 180.65,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "da2ed75c67713fb51e"
-        },
-        {
-          "date": "2026-10-30",
-          "name": "GHISALLO MASTER FUND LP",
-          "symbol": "SAGILITY",
-          "company": "SAGILITY LIMITED",
-          "buyQty": 44564304,
-          "sellQty": 0,
-          "buyValueINR": 1905123996.0,
-          "sellValueINR": 0,
-          "netShares": 44564304,
-          "netValueINR": 1905123996.0,
-          "avgBuyPrice": 42.75,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "caf7a25fed5bd4528a"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "SAGILITY",
-          "company": "SAGILITY LIMITED",
-          "buyValueCr": 190.51,
-          "sellValueCr": 0.0,
-          "netShares": 44564304,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyValueCr": 84.76,
-          "sellValueCr": 0.0,
-          "netShares": 3435000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyValueCr": 63.51,
-          "sellValueCr": 0.0,
-          "netShares": 2900000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SWIGGY",
-          "company": "Swiggy Limited",
-          "buyValueCr": 47.12,
-          "sellValueCr": 0.0,
-          "netShares": 2608392,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 25.15,
-          "sellValueCr": 0.0,
-          "netShares": 72000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": true,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
       "id": "investor:91aae3096c726cca",
       "name": "SANTOSH KUMAR AGRAWAL",
       "type": "Named investor / company",
@@ -3579,94 +4223,37 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:0d20fc61eb9f2d0a",
-      "name": "MIRAE ASSET MUTUAL FUND",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 2,
-      "observedBuyDays": 2,
-      "observedSellDays": 0,
-      "buyValueCr": 399.3,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 399.3,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 2,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-30",
-          "name": "MIRAE ASSET MUTUAL FUND",
-          "symbol": "ITCHOTELS",
-          "company": "ITC Hotels Limited",
-          "buyQty": 2762430,
-          "sellQty": 0,
-          "buyValueINR": 499999830.0,
-          "sellValueINR": 0,
-          "netShares": 2762430,
-          "netValueINR": 499999830.0,
-          "avgBuyPrice": 181.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "3877bdd2bfa79bce27"
-        },
-        {
-          "date": "2026-11-26",
-          "name": "MIRAE ASSET MUTUAL FUND",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 1000000,
-          "sellQty": 0,
-          "buyValueINR": 3493000000.0,
-          "sellValueINR": 0,
-          "netShares": 1000000,
-          "netValueINR": 3493000000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "4f2b32e2dcf0b5066e"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 349.3,
-          "sellValueCr": 0.0,
-          "netShares": 1000000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "ITCHOTELS",
-          "company": "ITC Hotels Limited",
-          "buyValueCr": 50.0,
-          "sellValueCr": 0.0,
-          "netShares": 2762430,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
       "id": "investor:46a20b77f5c3fb8d",
       "name": "NORGES BANK ON ACCOUNT OF THE GOVERNMENT PENSION FUND GLOBAL",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 7,
-      "observedBuyDays": 7,
+      "observedTransactions": 8,
+      "observedBuyDays": 8,
       "observedSellDays": 0,
-      "buyValueCr": 347.6,
+      "buyValueCr": 372.62,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 347.6,
-      "latestDisclosure": "2026-11-30",
+      "netDisclosedValueCr": 372.62,
+      "latestDisclosure": "2026-12-02",
       "uniqueCompanies": 7,
-      "repeatBuyCompanies": [],
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "NORGES BANK ON ACCOUNT OF THE GOVERNMENT PENSION FUND GLOBAL",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 977500,
+          "sellQty": 0,
+          "buyValueINR": 250240000.0,
+          "sellValueINR": 0,
+          "netShares": 977500,
+          "netValueINR": 250240000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "87d689825c6f669421"
+        },
         {
           "date": "2026-11-30",
           "name": "NORGES BANK ON ACCOUNT OF THE GOVERNMENT PENSION FUND GLOBAL",
@@ -3800,6 +4387,15 @@
           "sellDays": 0
         },
         {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 50.07,
+          "sellValueCr": 0.0,
+          "netShares": 1992500,
+          "buyDays": 2,
+          "sellDays": 0
+        },
+        {
           "symbol": "GROWW",
           "company": "Billionbrains Garage Vn L",
           "buyValueCr": 25.18,
@@ -3827,15 +4423,6 @@
           "sellDays": 0
         },
         {
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyValueCr": 25.05,
-          "sellValueCr": 0.0,
-          "netShares": 1015000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
           "symbol": "ITCHOTELS",
           "company": "ITC Hotels Limited",
           "buyValueCr": 25.0,
@@ -3846,7 +4433,7 @@
         }
       ],
       "observations": {
-        "repeatPurchases": false,
+        "repeatPurchases": true,
         "buyAndSellObserved": false,
         "multipleCompanies": true,
         "noObservedBuys": false
@@ -3854,150 +4441,143 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:572f1466d17bafa8",
-      "name": "GOLDMAN SACHS BANK EUROPE SE",
-      "type": "Financial institution (may intermediate trades)",
+      "id": "investor:dadf152ff30d71e6",
+      "name": "EDELWEISS MUTUAL FUND",
+      "type": "Institution / fund / investment entity (name-based)",
       "observedTransactions": 5,
-      "observedBuyDays": 4,
-      "observedSellDays": 1,
-      "buyValueCr": 330.21,
-      "sellValueCr": 4.67,
-      "netDisclosedValueCr": 325.54,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 5,
-      "repeatBuyCompanies": [],
+      "observedBuyDays": 5,
+      "observedSellDays": 0,
+      "buyValueCr": 339.73,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 339.73,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 4,
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
       "tradeRecords": [
         {
+          "date": "2026-12-02",
+          "name": "EDELWEISS MUTUAL FUND",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 2339500,
+          "sellQty": 0,
+          "buyValueINR": 598912000.0,
+          "sellValueINR": 0,
+          "netShares": 2339500,
+          "netValueINR": 598912000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "f1fec9c1803f192d56"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "EDELWEISS MUTUAL FUND",
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyQty": 6906077,
+          "sellQty": 0,
+          "buyValueINR": 1249999937.0,
+          "sellValueINR": 0,
+          "netShares": 6906077,
+          "netValueINR": 1249999937.0,
+          "avgBuyPrice": 181.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "fccd06dafdc008ed59"
+        },
+        {
           "date": "2026-11-26",
-          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "name": "EDELWEISS MUTUAL FUND",
           "symbol": "SCHAEFFLER",
           "company": "Schaeffler India Ltd",
-          "buyQty": 72000,
+          "buyQty": 300000,
           "sellQty": 0,
-          "buyValueINR": 251496000.0,
+          "buyValueINR": 1047900000.0,
           "sellValueINR": 0,
-          "netShares": 72000,
-          "netValueINR": 251496000.0,
+          "netShares": 300000,
+          "netValueINR": 1047900000.0,
           "avgBuyPrice": 3493.0,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "279f5ea306d2e4edd3"
+          "dealId": "84b04e4b91faa20529"
         },
         {
-          "date": "2026-11-25",
-          "name": "GOLDMAN SACHS BANK EUROPE SE",
-          "symbol": "MEDANTA",
-          "company": "Global Health Limited",
-          "buyQty": 171233,
+          "date": "2026-11-17",
+          "name": "EDELWEISS MUTUAL FUND",
+          "symbol": "HAPPYFORGE",
+          "company": "Happy Forgings Limited",
+          "buyQty": 135502,
           "sellQty": 0,
-          "buyValueINR": 250000180.0,
+          "buyValueINR": 250001190.0,
           "sellValueINR": 0,
-          "netShares": 171233,
-          "netValueINR": 250000180.0,
-          "avgBuyPrice": 1460.0,
+          "netShares": 135502,
+          "netValueINR": 250001190.0,
+          "avgBuyPrice": 1845.0,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "c9d52ad0e51ed3d8b2"
+          "dealId": "1eb1f18d0c7598e452"
         },
         {
           "date": "2026-11-13",
-          "name": "GOLDMAN SACHS BANK EUROPE SE",
+          "name": "EDELWEISS MUTUAL FUND",
           "symbol": "MEESHO",
           "company": "Meesho Limited",
-          "buyQty": 3626000,
+          "buyQty": 1015000,
           "sellQty": 0,
-          "buyValueINR": 894715500.0,
+          "buyValueINR": 250451250.0,
           "sellValueINR": 0,
-          "netShares": 3626000,
-          "netValueINR": 894715500.0,
+          "netShares": 1015000,
+          "netValueINR": 250451250.0,
           "avgBuyPrice": 246.75,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "dc6cc3cfee78fe2c0c"
-        },
-        {
-          "date": "2026-11-09",
-          "name": "GOLDMAN SACHS BANK EUROPE SE",
-          "symbol": "MKJEWELS",
-          "company": "MK Sons Fine Jewels Ltd",
-          "buyQty": 0,
-          "sellQty": 304300,
-          "buyValueINR": 0,
-          "sellValueINR": 46713093.0,
-          "netShares": -304300,
-          "netValueINR": -46713093.0,
-          "avgBuyPrice": 0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "655d1f91c19a3c9923"
-        },
-        {
-          "date": "2026-10-30",
-          "name": "GOLDMAN SACHS BANK EUROPE SE",
-          "symbol": "SWIGGY",
-          "company": "Swiggy Limited",
-          "buyQty": 10550000,
-          "sellQty": 0,
-          "buyValueINR": 1905857500.0,
-          "sellValueINR": 0,
-          "netShares": 10550000,
-          "netValueINR": 1905857500.0,
-          "avgBuyPrice": 180.65,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "8327b364f1f44c31df"
+          "dealId": "4460b605e00cc55e10"
         }
       ],
       "companies": [
         {
-          "symbol": "SWIGGY",
-          "company": "Swiggy Limited",
-          "buyValueCr": 190.59,
+          "symbol": "ITCHOTELS",
+          "company": "ITC Hotels Limited",
+          "buyValueCr": 125.0,
           "sellValueCr": 0.0,
-          "netShares": 10550000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyValueCr": 89.47,
-          "sellValueCr": 0.0,
-          "netShares": 3626000,
+          "netShares": 6906077,
           "buyDays": 1,
           "sellDays": 0
         },
         {
           "symbol": "SCHAEFFLER",
           "company": "Schaeffler India Ltd",
-          "buyValueCr": 25.15,
+          "buyValueCr": 104.79,
           "sellValueCr": 0.0,
-          "netShares": 72000,
+          "netShares": 300000,
           "buyDays": 1,
           "sellDays": 0
         },
         {
-          "symbol": "MEDANTA",
-          "company": "Global Health Limited",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 84.94,
+          "sellValueCr": 0.0,
+          "netShares": 3354500,
+          "buyDays": 2,
+          "sellDays": 0
+        },
+        {
+          "symbol": "HAPPYFORGE",
+          "company": "Happy Forgings Limited",
           "buyValueCr": 25.0,
           "sellValueCr": 0.0,
-          "netShares": 171233,
+          "netShares": 135502,
           "buyDays": 1,
           "sellDays": 0
-        },
-        {
-          "symbol": "MKJEWELS",
-          "company": "MK Sons Fine Jewels Ltd",
-          "buyValueCr": 0.0,
-          "sellValueCr": 4.67,
-          "netShares": -304300,
-          "buyDays": 0,
-          "sellDays": 1
         }
       ],
       "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": true,
+        "repeatPurchases": true,
+        "buyAndSellObserved": false,
         "multipleCompanies": true,
         "noObservedBuys": false
       },
@@ -4220,118 +4800,118 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:dadf152ff30d71e6",
-      "name": "EDELWEISS MUTUAL FUND",
+      "id": "investor:7c7136aafe57596d",
+      "name": "TATA MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
       "observedTransactions": 4,
       "observedBuyDays": 4,
       "observedSellDays": 0,
-      "buyValueCr": 279.84,
+      "buyValueCr": 264.93,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 279.84,
-      "latestDisclosure": "2026-11-30",
+      "netDisclosedValueCr": 264.93,
+      "latestDisclosure": "2026-12-02",
       "uniqueCompanies": 4,
       "repeatBuyCompanies": [],
       "tradeRecords": [
         {
+          "date": "2026-12-02",
+          "name": "TATA MUTUAL FUND",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 567000,
+          "sellQty": 0,
+          "buyValueINR": 998827200.0,
+          "sellValueINR": 0,
+          "netShares": 567000,
+          "netValueINR": 998827200.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "2626d027c2daada247"
+        },
+        {
           "date": "2026-11-30",
-          "name": "EDELWEISS MUTUAL FUND",
+          "name": "TATA MUTUAL FUND",
           "symbol": "ITCHOTELS",
           "company": "ITC Hotels Limited",
-          "buyQty": 6906077,
+          "buyQty": 3867403,
           "sellQty": 0,
-          "buyValueINR": 1249999937.0,
+          "buyValueINR": 699999943.0,
           "sellValueINR": 0,
-          "netShares": 6906077,
-          "netValueINR": 1249999937.0,
+          "netShares": 3867403,
+          "netValueINR": 699999943.0,
           "avgBuyPrice": 181.0,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "fccd06dafdc008ed59"
+          "dealId": "7c94ab7d6c5dffd9ce"
         },
         {
           "date": "2026-11-26",
-          "name": "EDELWEISS MUTUAL FUND",
+          "name": "TATA MUTUAL FUND",
           "symbol": "SCHAEFFLER",
           "company": "Schaeffler India Ltd",
-          "buyQty": 300000,
+          "buyQty": 200000,
           "sellQty": 0,
-          "buyValueINR": 1047900000.0,
+          "buyValueINR": 698600000.0,
           "sellValueINR": 0,
-          "netShares": 300000,
-          "netValueINR": 1047900000.0,
+          "netShares": 200000,
+          "netValueINR": 698600000.0,
           "avgBuyPrice": 3493.0,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "84b04e4b91faa20529"
+          "dealId": "8ec11db39f12b5671e"
         },
         {
           "date": "2026-11-17",
-          "name": "EDELWEISS MUTUAL FUND",
-          "symbol": "HAPPYFORGE",
-          "company": "Happy Forgings Limited",
-          "buyQty": 135502,
+          "name": "TATA MUTUAL FUND",
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyQty": 1150000,
           "sellQty": 0,
-          "buyValueINR": 250001190.0,
+          "buyValueINR": 251850000.0,
           "sellValueINR": 0,
-          "netShares": 135502,
-          "netValueINR": 250001190.0,
-          "avgBuyPrice": 1845.0,
+          "netShares": 1150000,
+          "netValueINR": 251850000.0,
+          "avgBuyPrice": 219.0,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "1eb1f18d0c7598e452"
-        },
-        {
-          "date": "2026-11-13",
-          "name": "EDELWEISS MUTUAL FUND",
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyQty": 1015000,
-          "sellQty": 0,
-          "buyValueINR": 250451250.0,
-          "sellValueINR": 0,
-          "netShares": 1015000,
-          "netValueINR": 250451250.0,
-          "avgBuyPrice": 246.75,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "4460b605e00cc55e10"
+          "dealId": "8759f84e6f2a260e97"
         }
       ],
       "companies": [
         {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 99.88,
+          "sellValueCr": 0.0,
+          "netShares": 567000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
           "symbol": "ITCHOTELS",
           "company": "ITC Hotels Limited",
-          "buyValueCr": 125.0,
+          "buyValueCr": 70.0,
           "sellValueCr": 0.0,
-          "netShares": 6906077,
+          "netShares": 3867403,
           "buyDays": 1,
           "sellDays": 0
         },
         {
           "symbol": "SCHAEFFLER",
           "company": "Schaeffler India Ltd",
-          "buyValueCr": 104.79,
+          "buyValueCr": 69.86,
           "sellValueCr": 0.0,
-          "netShares": 300000,
+          "netShares": 200000,
           "buyDays": 1,
           "sellDays": 0
         },
         {
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyValueCr": 25.05,
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyValueCr": 25.18,
           "sellValueCr": 0.0,
-          "netShares": 1015000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "HAPPYFORGE",
-          "company": "Happy Forgings Limited",
-          "buyValueCr": 25.0,
-          "sellValueCr": 0.0,
-          "netShares": 135502,
+          "netShares": 1150000,
           "buyDays": 1,
           "sellDays": 0
         }
@@ -4486,6 +5066,131 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
+      "id": "investor:dd4d117e1ef023b6",
+      "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 4,
+      "observedBuyDays": 4,
+      "observedSellDays": 0,
+      "buyValueCr": 235.53,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 235.53,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 4,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 676551,
+          "sellQty": 0,
+          "buyValueINR": 1191812241.6,
+          "sellValueINR": 0,
+          "netShares": 676551,
+          "netValueINR": 1191812241.6,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "0298162594379b36b9"
+        },
+        {
+          "date": "2026-12-01",
+          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 149608,
+          "sellQty": 0,
+          "buyValueINR": 331601643.76,
+          "sellValueINR": 0,
+          "netShares": 149608,
+          "netValueINR": 331601643.76,
+          "avgBuyPrice": 2216.47,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "feac36b21546b05916"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 72000,
+          "sellQty": 0,
+          "buyValueINR": 251496000.0,
+          "sellValueINR": 0,
+          "netShares": 72000,
+          "netValueINR": 251496000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "81ed54dc21034e5d10"
+        },
+        {
+          "date": "2026-11-17",
+          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyQty": 2650000,
+          "sellQty": 0,
+          "buyValueINR": 580350000.0,
+          "sellValueINR": 0,
+          "netShares": 2650000,
+          "netValueINR": 580350000.0,
+          "avgBuyPrice": 219.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "598dbe73111e119df9"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 119.18,
+          "sellValueCr": 0.0,
+          "netShares": 676551,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "GROWW",
+          "company": "Billionbrains Garage Vn L",
+          "buyValueCr": 58.03,
+          "sellValueCr": 0.0,
+          "netShares": 2650000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyValueCr": 33.16,
+          "sellValueCr": 0.0,
+          "netShares": 149608,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 25.15,
+          "sellValueCr": 0.0,
+          "netShares": 72000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
       "id": "investor:d78b11caf1a9780d",
       "name": "WHITEOAK CAPITAL MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
@@ -4581,6 +5286,56 @@
         "repeatPurchases": false,
         "buyAndSellObserved": false,
         "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:0dd69737f0d9826e",
+      "name": "BNP PARIBAS FINANCIAL MARKETS - ODI",
+      "type": "Financial institution (may intermediate trades)",
+      "observedTransactions": 1,
+      "observedBuyDays": 1,
+      "observedSellDays": 0,
+      "buyValueCr": 223.37,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 223.37,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 1,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "BNP PARIBAS FINANCIAL MARKETS - ODI",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 1268000,
+          "sellQty": 0,
+          "buyValueINR": 2233708800.0,
+          "sellValueINR": 0,
+          "netShares": 1268000,
+          "netValueINR": 2233708800.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "d5a802d0fdd18d0d23"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 223.37,
+          "sellValueCr": 0.0,
+          "netShares": 1268000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -4993,93 +5748,43 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:7c7136aafe57596d",
-      "name": "TATA MUTUAL FUND",
+      "id": "investor:6e3a4a733f5583fa",
+      "name": "MY ASIAN OPPORTUNITIES MASTER FUND L.P.",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 3,
-      "observedBuyDays": 3,
+      "observedTransactions": 1,
+      "observedBuyDays": 1,
       "observedSellDays": 0,
-      "buyValueCr": 165.04,
+      "buyValueCr": 184.09,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 165.04,
-      "latestDisclosure": "2026-11-30",
-      "uniqueCompanies": 3,
+      "netDisclosedValueCr": 184.09,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 1,
       "repeatBuyCompanies": [],
       "tradeRecords": [
         {
-          "date": "2026-11-30",
-          "name": "TATA MUTUAL FUND",
-          "symbol": "ITCHOTELS",
-          "company": "ITC Hotels Limited",
-          "buyQty": 3867403,
+          "date": "2026-12-02",
+          "name": "MY ASIAN OPPORTUNITIES MASTER FUND L.P.",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 1045000,
           "sellQty": 0,
-          "buyValueINR": 699999943.0,
+          "buyValueINR": 1840872000.0,
           "sellValueINR": 0,
-          "netShares": 3867403,
-          "netValueINR": 699999943.0,
-          "avgBuyPrice": 181.0,
+          "netShares": 1045000,
+          "netValueINR": 1840872000.0,
+          "avgBuyPrice": 1761.6,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "7c94ab7d6c5dffd9ce"
-        },
-        {
-          "date": "2026-11-26",
-          "name": "TATA MUTUAL FUND",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 200000,
-          "sellQty": 0,
-          "buyValueINR": 698600000.0,
-          "sellValueINR": 0,
-          "netShares": 200000,
-          "netValueINR": 698600000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "8ec11db39f12b5671e"
-        },
-        {
-          "date": "2026-11-17",
-          "name": "TATA MUTUAL FUND",
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyQty": 1150000,
-          "sellQty": 0,
-          "buyValueINR": 251850000.0,
-          "sellValueINR": 0,
-          "netShares": 1150000,
-          "netValueINR": 251850000.0,
-          "avgBuyPrice": 219.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "8759f84e6f2a260e97"
+          "dealId": "35320fcfa3701cb2f6"
         }
       ],
       "companies": [
         {
-          "symbol": "ITCHOTELS",
-          "company": "ITC Hotels Limited",
-          "buyValueCr": 70.0,
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 184.09,
           "sellValueCr": 0.0,
-          "netShares": 3867403,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 69.86,
-          "sellValueCr": 0.0,
-          "netShares": 200000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyValueCr": 25.18,
-          "sellValueCr": 0.0,
-          "netShares": 1150000,
+          "netShares": 1045000,
           "buyDays": 1,
           "sellDays": 0
         }
@@ -5087,7 +5792,7 @@
       "observations": {
         "repeatPurchases": false,
         "buyAndSellObserved": false,
-        "multipleCompanies": true,
+        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -5096,20 +5801,53 @@
       "id": "investor:14c9b58fbd296aff",
       "name": "HRTI PRIVATE LIMITED",
       "type": "Named investor / company",
-      "observedTransactions": 22,
-      "observedBuyDays": 22,
-      "observedSellDays": 22,
-      "buyValueCr": 770.56,
-      "sellValueCr": 621.73,
-      "netDisclosedValueCr": 148.83,
-      "latestDisclosure": "2026-12-01",
-      "uniqueCompanies": 18,
+      "observedTransactions": 24,
+      "observedBuyDays": 24,
+      "observedSellDays": 24,
+      "buyValueCr": 795.43,
+      "sellValueCr": 634.8,
+      "netDisclosedValueCr": 160.63,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 19,
       "repeatBuyCompanies": [
+        "TECHNOCRAF",
         "BLSPOLY",
         "RATNAVEER",
         "PCJEWELLER"
       ],
       "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "HRTI PRIVATE LIMITED",
+          "symbol": "TECHNOCRAF",
+          "company": "Technocraft Ventures Ltd",
+          "buyQty": 254854,
+          "sellQty": 85296,
+          "buyValueINR": 139846035.42,
+          "sellValueINR": 46749884.64,
+          "netShares": 169558,
+          "netValueINR": 93096150.78,
+          "avgBuyPrice": 548.73,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "abe1d8a459bc2eb064"
+        },
+        {
+          "date": "2026-12-02",
+          "name": "HRTI PRIVATE LIMITED",
+          "symbol": "SHALPAINTS",
+          "company": "Shalimar Paints Ltd",
+          "buyQty": 922426,
+          "sellQty": 708596,
+          "buyValueINR": 108901613.56,
+          "sellValueINR": 83947368.12,
+          "netShares": 213830,
+          "netValueINR": 24954245.44,
+          "avgBuyPrice": 118.06,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "1e91b606595bbf4061"
+        },
         {
           "date": "2026-12-01",
           "name": "HRTI PRIVATE LIMITED",
@@ -5510,6 +6248,15 @@
           "sellDays": 1
         },
         {
+          "symbol": "TECHNOCRAF",
+          "company": "Technocraft Ventures Ltd",
+          "buyValueCr": 35.85,
+          "sellValueCr": 15.79,
+          "netShares": 365022,
+          "buyDays": 2,
+          "sellDays": 2
+        },
+        {
           "symbol": "V2RETAIL",
           "company": "V2 Retail Limited",
           "buyValueCr": 34.84,
@@ -5546,15 +6293,6 @@
           "sellDays": 1
         },
         {
-          "symbol": "TECHNOCRAF",
-          "company": "Technocraft Ventures Ltd",
-          "buyValueCr": 21.87,
-          "sellValueCr": 11.11,
-          "netShares": 195464,
-          "buyDays": 1,
-          "sellDays": 1
-        },
-        {
           "symbol": "TFCILTD",
           "company": "Tourism Finance Corp",
           "buyValueCr": 20.25,
@@ -5578,6 +6316,15 @@
           "buyValueCr": 13.5,
           "sellValueCr": 10.5,
           "netShares": 133281,
+          "buyDays": 1,
+          "sellDays": 1
+        },
+        {
+          "symbol": "SHALPAINTS",
+          "company": "Shalimar Paints Ltd",
+          "buyValueCr": 10.89,
+          "sellValueCr": 8.39,
+          "netShares": 213830,
           "buyDays": 1,
           "sellDays": 1
         },
@@ -5631,6 +6378,99 @@
         "repeatPurchases": true,
         "buyAndSellObserved": true,
         "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:69b8ea360e1249c7",
+      "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 3,
+      "observedBuyDays": 3,
+      "observedSellDays": 0,
+      "buyValueCr": 154.8,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 154.8,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 2,
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 2339500,
+          "sellQty": 0,
+          "buyValueINR": 598912000.0,
+          "sellValueINR": 0,
+          "netShares": 2339500,
+          "netValueINR": 598912000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "4cccb8a536bcff665a"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 200000,
+          "sellQty": 0,
+          "buyValueINR": 698600000.0,
+          "sellValueINR": 0,
+          "netShares": 200000,
+          "netValueINR": 698600000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "f8a0b990e47544dc3f"
+        },
+        {
+          "date": "2026-11-13",
+          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 1015000,
+          "sellQty": 0,
+          "buyValueINR": 250451250.0,
+          "sellValueINR": 0,
+          "netShares": 1015000,
+          "netValueINR": 250451250.0,
+          "avgBuyPrice": 246.75,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "10f5989fb88060cce7"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 84.94,
+          "sellValueCr": 0.0,
+          "netShares": 3354500,
+          "buyDays": 2,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 69.86,
+          "sellValueCr": 0.0,
+          "netShares": 200000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": true,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -6086,93 +6926,59 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:dd4d117e1ef023b6",
-      "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
+      "id": "investor:9ee7bd9546f46a31",
+      "name": "THINK INDIA OPPORTUNITIES MASTER FUND LP",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 3,
-      "observedBuyDays": 3,
+      "observedTransactions": 2,
+      "observedBuyDays": 1,
       "observedSellDays": 0,
-      "buyValueCr": 116.34,
+      "buyValueCr": 103.0,
       "sellValueCr": 0.0,
-      "netDisclosedValueCr": 116.34,
-      "latestDisclosure": "2026-12-01",
-      "uniqueCompanies": 3,
+      "netDisclosedValueCr": 103.0,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 1,
       "repeatBuyCompanies": [],
       "tradeRecords": [
         {
-          "date": "2026-12-01",
-          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
-          "symbol": "CORONA",
-          "company": "CORONA Remedies Limited",
-          "buyQty": 149608,
+          "date": "2026-12-02",
+          "name": "THINK INDIA OPPORTUNITIES MASTER FUND LP",
+          "symbol": "BLACKBUCK",
+          "company": "BLACKBUCK LIMITED",
+          "buyQty": 1000000,
           "sellQty": 0,
-          "buyValueINR": 331601643.76,
+          "buyValueINR": 515000000.0,
           "sellValueINR": 0,
-          "netShares": 149608,
-          "netValueINR": 331601643.76,
-          "avgBuyPrice": 2216.47,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "feac36b21546b05916"
+          "netShares": 1000000,
+          "netValueINR": 515000000.0,
+          "avgBuyPrice": 515.0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "70a6b05e7fc3e76cac"
         },
         {
-          "date": "2026-11-26",
-          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 72000,
+          "date": "2026-12-02",
+          "name": "THINK INDIA OPPORTUNITIES MASTER FUND LP",
+          "symbol": "BLACKBUCK",
+          "company": "BLACKBUCK LIMITED",
+          "buyQty": 1000000,
           "sellQty": 0,
-          "buyValueINR": 251496000.0,
+          "buyValueINR": 515000000.0,
           "sellValueINR": 0,
-          "netShares": 72000,
-          "netValueINR": 251496000.0,
-          "avgBuyPrice": 3493.0,
+          "netShares": 1000000,
+          "netValueINR": 515000000.0,
+          "avgBuyPrice": 515.0,
           "source": "NSE Block Deals",
           "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "81ed54dc21034e5d10"
-        },
-        {
-          "date": "2026-11-17",
-          "name": "VIRIDIAN ASIA OPPORTUNITIES MASTER FUND",
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyQty": 2650000,
-          "sellQty": 0,
-          "buyValueINR": 580350000.0,
-          "sellValueINR": 0,
-          "netShares": 2650000,
-          "netValueINR": 580350000.0,
-          "avgBuyPrice": 219.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "598dbe73111e119df9"
+          "dealId": "b52a45a614cb21e30f"
         }
       ],
       "companies": [
         {
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyValueCr": 58.03,
+          "symbol": "BLACKBUCK",
+          "company": "BLACKBUCK LIMITED",
+          "buyValueCr": 103.0,
           "sellValueCr": 0.0,
-          "netShares": 2650000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "CORONA",
-          "company": "CORONA Remedies Limited",
-          "buyValueCr": 33.16,
-          "sellValueCr": 0.0,
-          "netShares": 149608,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 25.15,
-          "sellValueCr": 0.0,
-          "netShares": 72000,
+          "netShares": 2000000,
           "buyDays": 1,
           "sellDays": 0
         }
@@ -6180,7 +6986,7 @@
       "observations": {
         "repeatPurchases": false,
         "buyAndSellObserved": false,
-        "multipleCompanies": true,
+        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -6527,81 +7333,6 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:69b8ea360e1249c7",
-      "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 2,
-      "observedBuyDays": 2,
-      "observedSellDays": 0,
-      "buyValueCr": 94.91,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 94.91,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 2,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-26",
-          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 200000,
-          "sellQty": 0,
-          "buyValueINR": 698600000.0,
-          "sellValueINR": 0,
-          "netShares": 200000,
-          "netValueINR": 698600000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "f8a0b990e47544dc3f"
-        },
-        {
-          "date": "2026-11-13",
-          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyQty": 1015000,
-          "sellQty": 0,
-          "buyValueINR": 250451250.0,
-          "sellValueINR": 0,
-          "netShares": 1015000,
-          "netValueINR": 250451250.0,
-          "avgBuyPrice": 246.75,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "10f5989fb88060cce7"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 69.86,
-          "sellValueCr": 0.0,
-          "netShares": 200000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyValueCr": 25.05,
-          "sellValueCr": 0.0,
-          "netShares": 1015000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
       "id": "investor:2ed9b965626fd706",
       "name": "MONET SECURITIES PRIVATE LTD",
       "type": "Financial institution (may intermediate trades)",
@@ -6663,156 +7394,6 @@
       ],
       "observations": {
         "repeatPurchases": true,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:999ddcac956c63cb",
-      "name": "VARIABLE INSURANCE PRODUCTS FUND II CONTRAFUND PORTFOLIO",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 1,
-      "observedBuyDays": 1,
-      "observedSellDays": 0,
-      "buyValueCr": 81.75,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 81.75,
-      "latestDisclosure": "2026-11-17",
-      "uniqueCompanies": 1,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-17",
-          "name": "VARIABLE INSURANCE PRODUCTS FUND II CONTRAFUND PORTFOLIO",
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyQty": 3732900,
-          "sellQty": 0,
-          "buyValueINR": 817505100.0,
-          "sellValueINR": 0,
-          "netShares": 3732900,
-          "netValueINR": 817505100.0,
-          "avgBuyPrice": 219.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "4f0dd747c1a6891822"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "GROWW",
-          "company": "Billionbrains Garage Vn L",
-          "buyValueCr": 81.75,
-          "sellValueCr": 0.0,
-          "netShares": 3732900,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:806cb8df53e34f16",
-      "name": "VALUEQUEST INDIA INFLEXION FUND",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 1,
-      "observedBuyDays": 1,
-      "observedSellDays": 0,
-      "buyValueCr": 80.01,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 80.01,
-      "latestDisclosure": "2026-11-18",
-      "uniqueCompanies": 1,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-18",
-          "name": "VALUEQUEST INDIA INFLEXION FUND",
-          "symbol": "AZAD",
-          "company": "Azad Engineering Limited",
-          "buyQty": 350000,
-          "sellQty": 0,
-          "buyValueINR": 800100000.0,
-          "sellValueINR": 0,
-          "netShares": 350000,
-          "netValueINR": 800100000.0,
-          "avgBuyPrice": 2286.0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "374433e2c252ff982b"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "AZAD",
-          "company": "Azad Engineering Limited",
-          "buyValueCr": 80.01,
-          "sellValueCr": 0.0,
-          "netShares": 350000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:b95aee87e56c9ab6",
-      "name": "VQ FASTERCAP FUND",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 1,
-      "observedBuyDays": 1,
-      "observedSellDays": 0,
-      "buyValueCr": 79.32,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 79.32,
-      "latestDisclosure": "2026-11-18",
-      "uniqueCompanies": 1,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-18",
-          "name": "VQ FASTERCAP FUND",
-          "symbol": "AZAD",
-          "company": "Azad Engineering Limited",
-          "buyQty": 347000,
-          "sellQty": 0,
-          "buyValueINR": 793242000.0,
-          "sellValueINR": 0,
-          "netShares": 347000,
-          "netValueINR": 793242000.0,
-          "avgBuyPrice": 2286.0,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "776bb2d7d23b895690"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "AZAD",
-          "company": "Azad Engineering Limited",
-          "buyValueCr": 79.32,
-          "sellValueCr": 0.0,
-          "netShares": 347000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
         "buyAndSellObserved": false,
         "multipleCompanies": false,
         "noObservedBuys": false
