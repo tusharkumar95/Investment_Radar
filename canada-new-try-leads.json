@@ -1,8 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T11:23:23.697205+00:00",
+  "updated": "2026-12-04T21:22:56.541215+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:aac75cb9416d660d3f",
+      "title": "Coast Copper Closes Non-Brokered Financing of $1.655M - PR Newswire Canada",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPblBmNV9jMDJjVkg0SUxENEJYUnh2Ukd0TkZlQkNtdHI3RFZGVUVGbU5sQXJnSnhhOEdWVGV3VmlFNlNrdlFhMGRIajRIb2ZtZXRUQVg3QVJtZ29DcjJmakF3UkRDYlBrdy1KVkxNZEVNdnZDNllaVC1pZEdqajBySGpIYjFkNHU5SnpFQ09VR21mWVg1YW9IekMzYmVTRVZicF9kQlZUYUo",
+      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Coast Copper Closes Non-Brokered Financing of $1.655M    PR Newswire Canada "
+    },
     {
       "id": "lead:df0c689ca6cf115cc2",
       "title": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - PR Newswire Canada",
@@ -840,8 +851,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 5,
-      "relevant": 2
+      "items": 6,
+      "relevant": 3
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -869,8 +880,9 @@
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 2,
+      "relevant": 0
     },
     {
       "name": "Canada NewsWire / Acquisitions",
@@ -900,10 +912,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 9,
-    "leadCount": 72,
+    "available": 10,
+    "leadCount": 73,
     "usFilingCount": 0,
-    "needsReview": 72
+    "needsReview": 73
   },
   "officialSources": [
     {
