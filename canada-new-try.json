@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-04T21:23:04.320628+00:00",
+  "updated": "2026-12-04T23:45:11.685892+00:00",
   "day": "2026-12-04",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -1890,7 +1890,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 6,
+      "items": 5,
       "relevant": 3
     },
     {
@@ -1908,7 +1908,7 @@
     {
       "name": "News search: \"Altius\" \"acquired shares\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "relevant": 0
     },
     {
