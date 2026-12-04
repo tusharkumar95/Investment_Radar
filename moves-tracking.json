@@ -2,6 +2,33 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-04:India:AIRPRO",
+      "day": "2026-12-04",
+      "market": "India",
+      "symbol": "AIRPRO",
+      "company": "Airpro Technology India L",
+      "buyers": 9,
+      "investors": [
+        "ABHISHEK GARG",
+        "AVANEESH TRADING PRIVATE LIMITED",
+        "INDEED ADVISORY PRIVATE LIMITED",
+        "JAY JAGANNATH STEEL AND POWER LIMITED",
+        "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+        "NAVRATANMAL JEETMAL GANNA",
+        "RATIRAJ TIBREWAL",
+        "SHRIGAURI BUILDTECH PRIVATE LIMITED",
+        "TENET BIO PHARMA PRIVATE LIMITED"
+      ],
+      "value": 198187896.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 99.8478,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-04T21:02:52.037934+00:00",
+      "firstBuyerCount": 9,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-03:India:SURAKSHA",
       "day": "2026-12-03",
       "market": "India",
@@ -2365,7 +2392,7 @@
       "2026-12-04": 292.85
     }
   },
-  "updatedAt": "2026-12-04T10:44:09.499739+00:00",
+  "updatedAt": "2026-12-04T21:02:52.037934+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -2413,8 +2440,9 @@
     "India:VEEGALAND": "VEEGALAND.NS",
     "India:SURAKSHA": "SURAKSHA.NS"
   },
-  "quotesUpdatedAt": "2026-12-04T10:44:27.875740+00:00",
+  "quotesUpdatedAt": "2026-12-04T21:03:02.516890+00:00",
   "quoteFailures": [
+    "India:AIRPRO",
     "India:ENCOMPAS",
     "India:EVENTIONS",
     "India:GREENASIA",
