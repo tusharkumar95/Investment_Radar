@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T02:00:34.626529+00:00",
+  "updated": "2026-12-04T04:07:28.317408+00:00",
   "source": "NSE official bulk and block trade disclosure records already archived in Investment Radar",
   "sourceLink": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
   "scope": "NSE reported bulk/block participant names only; not all trades, not quarterly holdings",
   "coverage": {
     "earliest": "2026-10-06",
-    "latest": "2026-12-02",
-    "trades": 1376,
-    "investors": 741
+    "latest": "2026-12-03",
+    "trades": 1416,
+    "investors": 762
   },
   "featured": [
     {
@@ -5698,6 +5698,106 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
+      "id": "investor:4b417f6b0cd6fe28",
+      "name": "ABU DHABI INVESTMENT AUTHORITY",
+      "type": "Named investor / company",
+      "observedTransactions": 3,
+      "observedBuyDays": 3,
+      "observedSellDays": 0,
+      "buyValueCr": 189.3,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 189.3,
+      "latestDisclosure": "2026-12-03",
+      "uniqueCompanies": 3,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-03",
+          "name": "ABU DHABI INVESTMENT AUTHORITY",
+          "symbol": "IKS",
+          "company": "Inventurus Knowledge So L",
+          "buyQty": 700000,
+          "sellQty": 0,
+          "buyValueINR": 1139600000.0,
+          "sellValueINR": 0,
+          "netShares": 700000,
+          "netValueINR": 1139600000.0,
+          "avgBuyPrice": 1628.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "aa73d7dc661c715a91"
+        },
+        {
+          "date": "2026-12-02",
+          "name": "ABU DHABI INVESTMENT AUTHORITY",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 235000,
+          "sellQty": 0,
+          "buyValueINR": 413976000.0,
+          "sellValueINR": 0,
+          "netShares": 235000,
+          "netValueINR": 413976000.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "213847ea70adfede5e"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "ABU DHABI INVESTMENT AUTHORITY",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 97162,
+          "sellQty": 0,
+          "buyValueINR": 339386866.0,
+          "sellValueINR": 0,
+          "netShares": 97162,
+          "netValueINR": 339386866.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "29d77cceeadc8f2236"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "IKS",
+          "company": "Inventurus Knowledge So L",
+          "buyValueCr": 113.96,
+          "sellValueCr": 0.0,
+          "netShares": 700000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 41.4,
+          "sellValueCr": 0.0,
+          "netShares": 235000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 33.94,
+          "sellValueCr": 0.0,
+          "netShares": 97162,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
       "id": "investor:93c17e2e45f43dd7",
       "name": "FIDELITY INVESTMENT TRUST FIDELITY SERIES EMERGING MARKETS FUND",
       "type": "Institution / fund / investment entity (name-based)",
@@ -5798,24 +5898,167 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
+      "id": "investor:69b8ea360e1249c7",
+      "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 3,
+      "observedBuyDays": 3,
+      "observedSellDays": 0,
+      "buyValueCr": 154.8,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 154.8,
+      "latestDisclosure": "2026-12-02",
+      "uniqueCompanies": 2,
+      "repeatBuyCompanies": [
+        "MEESHO"
+      ],
+      "tradeRecords": [
+        {
+          "date": "2026-12-02",
+          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 2339500,
+          "sellQty": 0,
+          "buyValueINR": 598912000.0,
+          "sellValueINR": 0,
+          "netShares": 2339500,
+          "netValueINR": 598912000.0,
+          "avgBuyPrice": 256.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "4cccb8a536bcff665a"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 200000,
+          "sellQty": 0,
+          "buyValueINR": 698600000.0,
+          "sellValueINR": 0,
+          "netShares": 200000,
+          "netValueINR": 698600000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "f8a0b990e47544dc3f"
+        },
+        {
+          "date": "2026-11-13",
+          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyQty": 1015000,
+          "sellQty": 0,
+          "buyValueINR": 250451250.0,
+          "sellValueINR": 0,
+          "netShares": 1015000,
+          "netValueINR": 250451250.0,
+          "avgBuyPrice": 246.75,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "10f5989fb88060cce7"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "MEESHO",
+          "company": "Meesho Limited",
+          "buyValueCr": 84.94,
+          "sellValueCr": 0.0,
+          "netShares": 3354500,
+          "buyDays": 2,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 69.86,
+          "sellValueCr": 0.0,
+          "netShares": 200000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": true,
+        "buyAndSellObserved": false,
+        "multipleCompanies": false,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
       "id": "investor:14c9b58fbd296aff",
       "name": "HRTI PRIVATE LIMITED",
       "type": "Named investor / company",
-      "observedTransactions": 24,
-      "observedBuyDays": 24,
-      "observedSellDays": 24,
-      "buyValueCr": 795.43,
-      "sellValueCr": 634.8,
-      "netDisclosedValueCr": 160.63,
-      "latestDisclosure": "2026-12-02",
-      "uniqueCompanies": 19,
+      "observedTransactions": 27,
+      "observedBuyDays": 27,
+      "observedSellDays": 27,
+      "buyValueCr": 842.3,
+      "sellValueCr": 694.0,
+      "netDisclosedValueCr": 148.3,
+      "latestDisclosure": "2026-12-03",
+      "uniqueCompanies": 20,
       "repeatBuyCompanies": [
+        "SHUKRAMED",
+        "SHALPAINTS",
         "TECHNOCRAF",
         "BLSPOLY",
         "RATNAVEER",
         "PCJEWELLER"
       ],
       "tradeRecords": [
+        {
+          "date": "2026-12-03",
+          "name": "HRTI PRIVATE LIMITED",
+          "symbol": "SHUKRAMED",
+          "company": "Shukra Medtech Limited",
+          "buyQty": 1905195,
+          "sellQty": 3585922,
+          "buyValueINR": 158721795.45,
+          "sellValueINR": 298671443.38,
+          "netShares": -1680727,
+          "netValueINR": -139949647.93,
+          "avgBuyPrice": 0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "b1d5c30c30947cd165"
+        },
+        {
+          "date": "2026-12-03",
+          "name": "HRTI PRIVATE LIMITED",
+          "symbol": "SHALPAINTS",
+          "company": "Shalimar Paints Ltd",
+          "buyQty": 668138,
+          "sellQty": 1040944,
+          "buyValueINR": 80403726.92,
+          "sellValueINR": 125777263.52,
+          "netShares": -372806,
+          "netValueINR": -45373536.6,
+          "avgBuyPrice": 0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "d17bb76925183cc2b1"
+        },
+        {
+          "date": "2026-12-03",
+          "name": "HRTI PRIVATE LIMITED",
+          "symbol": "KITEX",
+          "company": "Kitex Garments Ltd",
+          "buyQty": 1277720,
+          "sellQty": 940457,
+          "buyValueINR": 229516843.6,
+          "sellValueINR": 167617651.11,
+          "netShares": 337263,
+          "netValueINR": 61899192.49,
+          "avgBuyPrice": 179.63,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "2d66c805d2eef08449"
+        },
         {
           "date": "2026-12-02",
           "name": "HRTI PRIVATE LIMITED",
@@ -6248,6 +6491,15 @@
           "sellDays": 1
         },
         {
+          "symbol": "SHUKRAMED",
+          "company": "Shukra Medtech Limited",
+          "buyValueCr": 42.02,
+          "sellValueCr": 46.48,
+          "netShares": -744242,
+          "buyDays": 2,
+          "sellDays": 2
+        },
+        {
           "symbol": "TECHNOCRAF",
           "company": "Technocraft Ventures Ltd",
           "buyValueCr": 35.85,
@@ -6275,20 +6527,20 @@
           "sellDays": 1
         },
         {
-          "symbol": "SHUKRAMED",
-          "company": "Shukra Medtech Limited",
-          "buyValueCr": 26.15,
-          "sellValueCr": 16.61,
-          "netShares": 936485,
-          "buyDays": 1,
-          "sellDays": 1
-        },
-        {
           "symbol": "STYLEBAAZA",
           "company": "Baazar Style Retail Ltd",
           "buyValueCr": 23.06,
           "sellValueCr": 17.02,
           "netShares": 123166,
+          "buyDays": 1,
+          "sellDays": 1
+        },
+        {
+          "symbol": "KITEX",
+          "company": "Kitex Garments Ltd",
+          "buyValueCr": 22.95,
+          "sellValueCr": 16.76,
+          "netShares": 337263,
           "buyDays": 1,
           "sellDays": 1
         },
@@ -6300,6 +6552,15 @@
           "netShares": -1075853,
           "buyDays": 1,
           "sellDays": 1
+        },
+        {
+          "symbol": "SHALPAINTS",
+          "company": "Shalimar Paints Ltd",
+          "buyValueCr": 18.93,
+          "sellValueCr": 20.97,
+          "netShares": -158976,
+          "buyDays": 2,
+          "sellDays": 2
         },
         {
           "symbol": "SYNCOMF",
@@ -6316,15 +6577,6 @@
           "buyValueCr": 13.5,
           "sellValueCr": 10.5,
           "netShares": 133281,
-          "buyDays": 1,
-          "sellDays": 1
-        },
-        {
-          "symbol": "SHALPAINTS",
-          "company": "Shalimar Paints Ltd",
-          "buyValueCr": 10.89,
-          "sellValueCr": 8.39,
-          "netShares": 213830,
           "buyDays": 1,
           "sellDays": 1
         },
@@ -6378,99 +6630,6 @@
         "repeatPurchases": true,
         "buyAndSellObserved": true,
         "multipleCompanies": true,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:69b8ea360e1249c7",
-      "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 3,
-      "observedBuyDays": 3,
-      "observedSellDays": 0,
-      "buyValueCr": 154.8,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 154.8,
-      "latestDisclosure": "2026-12-02",
-      "uniqueCompanies": 2,
-      "repeatBuyCompanies": [
-        "MEESHO"
-      ],
-      "tradeRecords": [
-        {
-          "date": "2026-12-02",
-          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyQty": 2339500,
-          "sellQty": 0,
-          "buyValueINR": 598912000.0,
-          "sellValueINR": 0,
-          "netShares": 2339500,
-          "netValueINR": 598912000.0,
-          "avgBuyPrice": 256.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "4cccb8a536bcff665a"
-        },
-        {
-          "date": "2026-11-26",
-          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 200000,
-          "sellQty": 0,
-          "buyValueINR": 698600000.0,
-          "sellValueINR": 0,
-          "netShares": 200000,
-          "netValueINR": 698600000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "f8a0b990e47544dc3f"
-        },
-        {
-          "date": "2026-11-13",
-          "name": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyQty": 1015000,
-          "sellQty": 0,
-          "buyValueINR": 250451250.0,
-          "sellValueINR": 0,
-          "netShares": 1015000,
-          "netValueINR": 250451250.0,
-          "avgBuyPrice": 246.75,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "10f5989fb88060cce7"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "MEESHO",
-          "company": "Meesho Limited",
-          "buyValueCr": 84.94,
-          "sellValueCr": 0.0,
-          "netShares": 3354500,
-          "buyDays": 2,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 69.86,
-          "sellValueCr": 0.0,
-          "netShares": 200000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": true,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -7326,74 +7485,6 @@
       ],
       "observations": {
         "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:2ed9b965626fd706",
-      "name": "MONET SECURITIES PRIVATE LTD",
-      "type": "Financial institution (may intermediate trades)",
-      "observedTransactions": 2,
-      "observedBuyDays": 2,
-      "observedSellDays": 0,
-      "buyValueCr": 91.68,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 91.68,
-      "latestDisclosure": "2026-11-05",
-      "uniqueCompanies": 1,
-      "repeatBuyCompanies": [
-        "RBA"
-      ],
-      "tradeRecords": [
-        {
-          "date": "2026-11-05",
-          "name": "MONET SECURITIES PRIVATE LTD",
-          "symbol": "RBA",
-          "company": "Restaurant Brand Asia Ltd",
-          "buyQty": 5985828,
-          "sellQty": 0,
-          "buyValueINR": 567576210.96,
-          "sellValueINR": 0,
-          "netShares": 5985828,
-          "netValueINR": 567576210.96,
-          "avgBuyPrice": 94.82,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "794d931b6aac00fb6e"
-        },
-        {
-          "date": "2026-11-03",
-          "name": "MONET SECURITIES PRIVATE LTD",
-          "symbol": "RBA",
-          "company": "Restaurant Brand Asia Ltd",
-          "buyQty": 4014172,
-          "sellQty": 0,
-          "buyValueINR": 349192822.28,
-          "sellValueINR": 0,
-          "netShares": 4014172,
-          "netValueINR": 349192822.28,
-          "avgBuyPrice": 86.99,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "f468f083d03139a89c"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "RBA",
-          "company": "Restaurant Brand Asia Ltd",
-          "buyValueCr": 91.68,
-          "sellValueCr": 0.0,
-          "netShares": 10000000,
-          "buyDays": 2,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": true,
         "buyAndSellObserved": false,
         "multipleCompanies": false,
         "noObservedBuys": false
