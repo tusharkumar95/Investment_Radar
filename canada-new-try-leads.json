@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T21:55:22.590943+00:00",
+  "updated": "2026-12-04T11:23:23.697205+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -794,28 +794,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " BANCO BTG ANNOUNCES FILING OF AMENDED EARLY WARNING REPORT RELATED TO MEREN ENERGY    PR Newswire Canada "
-    },
-    {
-      "id": "lead:32d05f500895b8f16a",
-      "title": "Oct 29, 2026, 06:00 ET \n                          NICKEL CREEK PLATINUM ANNOUNCES CLOSING OF PRIVATE PLACEMENT\n                         \n                         Nickel Creek Platinum Corp. (TSXV: NCP) (\"Nickel Creek\" or the \"Company\") is pleased to announce t",
-      "date": "2026-10-29",
-      "url": "https://www.newswire.ca/news-releases/nickel-creek-platinum-announces-closing-of-private-placement-896993053.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:2067585c81a11cb69b",
-      "title": "Borregaard ASA: Reporting of transactions in Borregaard ASA's shares made by person discharging managerial responsibilities",
-      "date": "2026-10-29",
-      "url": "https://www.globenewswire.com/news-release/2026/10/29/3391011/0/en/borregaard-asa-reporting-of-transactions-in-borregaard-asa-s-shares-made-by-person-discharging-managerial-responsibilities.html",
-      "discoveredVia": "GlobeNewswire / Insider Buy-Sell",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Magnus Krogh Ankarstrand, member of the board of Borregaard ASA, has on 29 October 2026 purchased 500 shares in Borregaard ASA at a price of NOK 154.70 per share. Following this transaction, Magnus Krogh Ankarstrand owns 500 shares in Borregaard ASA. The shares are purchased at Oslo Stock Exchange."
     }
   ],
   "usFilings": [],
@@ -862,7 +840,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 4,
+      "items": 5,
       "relevant": 2
     },
     {
@@ -880,7 +858,7 @@
     {
       "name": "News search: \"Altius\" \"acquired shares\" when:30d",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "relevant": 0
     },
     {
@@ -891,9 +869,8 @@
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
-      "ok": true,
-      "items": 1,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Canada NewsWire / Acquisitions",
@@ -923,10 +900,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 10,
-    "leadCount": 74,
+    "available": 9,
+    "leadCount": 72,
     "usFilingCount": 0,
-    "needsReview": 74
+    "needsReview": 72
   },
   "officialSources": [
     {
