@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T13:56:18.402367+00:00",
+  "updated": "2026-12-04T21:57:25.022133+00:00",
   "source": "NSE official bulk and block trade disclosure records already archived in Investment Radar",
   "sourceLink": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
   "scope": "NSE reported bulk/block participant names only; not all trades, not quarterly holdings",
   "coverage": {
     "earliest": "2026-10-06",
-    "latest": "2026-12-03",
-    "trades": 1416,
-    "investors": 762
+    "latest": "2026-12-04",
+    "trades": 1459,
+    "investors": 788
   },
   "featured": [
     {
@@ -159,19 +159,51 @@
       "id": "investor:a202d3e30bc4ea9c",
       "name": "HDFC MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 10,
-      "observedBuyDays": 8,
+      "observedTransactions": 12,
+      "observedBuyDays": 9,
       "observedSellDays": 1,
-      "buyValueCr": 1449.04,
+      "buyValueCr": 1961.46,
       "sellValueCr": 43.01,
-      "netDisclosedValueCr": 1406.03,
-      "latestDisclosure": "2026-12-02",
-      "uniqueCompanies": 7,
+      "netDisclosedValueCr": 1918.45,
+      "latestDisclosure": "2026-12-04",
+      "uniqueCompanies": 8,
       "repeatBuyCompanies": [
         "MEESHO",
         "ALKEM"
       ],
       "tradeRecords": [
+        {
+          "date": "2026-12-04",
+          "name": "HDFC MUTUAL FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 1155926,
+          "sellQty": 0,
+          "buyValueINR": 2562109979.0,
+          "sellValueINR": 0,
+          "netShares": 1155926,
+          "netValueINR": 2562109979.0,
+          "avgBuyPrice": 2216.5,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "86687ca065a422e56b"
+        },
+        {
+          "date": "2026-12-04",
+          "name": "HDFC MUTUAL FUND",
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyQty": 1155926,
+          "sellQty": 0,
+          "buyValueINR": 2562109979.0,
+          "sellValueINR": 0,
+          "netShares": 1155926,
+          "netValueINR": 2562109979.0,
+          "avgBuyPrice": 2216.5,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "069309a2fb29d67bbc"
+        },
         {
           "date": "2026-12-02",
           "name": "HDFC MUTUAL FUND",
@@ -340,6 +372,15 @@
           "buyValueCr": 986.02,
           "sellValueCr": 0.0,
           "netShares": 6753545,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "CORONA",
+          "company": "CORONA Remedies Limited",
+          "buyValueCr": 512.42,
+          "sellValueCr": 0.0,
+          "netShares": 2311852,
           "buyDays": 1,
           "sellDays": 0
         },
