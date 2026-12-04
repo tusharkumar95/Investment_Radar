@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-03T21:05:26.442245+00:00",
+  "testedAt": "2026-12-04T03:25:31.330392+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -14,16 +14,16 @@
           "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "Eric Sprott Announces Changes to His Holdings in Galleon Gold Corp. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmtnX2ZtLXZVNDB4eGtfSGtfbGRTV3dPRE9fVnJCdlhtREdFRy0wQmc5NGRERXJBX1RxMnJWUFVfaEpRRmRaZmNReFFDdkxMbFVla3dsdk5DU3FYUG04c0IyZGxtNHpUc3lzNWQ5MVMzMVFob2lYcDNCTEVQSGpYZUQ2WFFUNVRGWlM5Rk1wVjZ5dmFOdy1BbUdRamhaVWxfcklEVGxiS3Z5NWh4RFdqbnNKUkcxeG5LSEF5WVVpUnpPZ3Q5cU9LQ3dGdTktWGE4WWZNY2tzR2RGaTJHWGZWOQ?oc=5",
-          "published": "Mon, 30 Nov 2026 14:15:14 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
           "title": "Orbit Garant Drilling Inc. Announces Acquisition of Securities of Goldflare Exploration Inc. and Filing of Corrective Early Warning Report - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd3VON0hQVEU3U0JRSF9kR0hqUmg0UUxLbE1MUGhVQlNJY0hEZW9scHNORFNIM2hCSmRzc2YySzJ2S3lSRF9fUWJHdFA5eDF0MmRPRWVCaExKMnNwcUpzNkRMUE9yVm91NjVsSkZ6YnFyUHVWa1k5a25VVDhwR1JnOFZvWnFLYXhBc0Yyd2lKNzN0dFNJLXJfRVVoTWRlMXhIZ1FBQXJZakdHbFJQRURqZWhRNndCTTV0MXNzSVg5MjUtQTY0Y2lKWXBvbEdMUTdPUFcyMHd6b3VpOGpyYjItaEUtaHdRY25ncUVZeTg3YUpCRV85RkZkNWlXN3lkME5HTG4yUGJLNHM1VFp3WmF5QVh0enVNYmw1MmE0Q3VDclN0R2c?oc=5",
           "published": "Wed, 02 Dec 2026 22:30:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Eric Sprott Announces Changes to His Holdings in Galleon Gold Corp. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmtnX2ZtLXZVNDB4eGtfSGtfbGRTV3dPRE9fVnJCdlhtREdFRy0wQmc5NGRERXJBX1RxMnJWUFVfaEpRRmRaZmNReFFDdkxMbFVla3dsdk5DU3FYUG04c0IyZGxtNHpUc3lzNWQ5MVMzMVFob2lYcDNCTEVQSGpYZUQ2WFFUNVRGWlM5Rk1wVjZ5dmFOdy1BbUdRamhaVWxfcklEVGxiS3Z5NWh4RFdqbnNKUkcxeG5LSEF5WVVpUnpPZ3Q5cU9LQ3dGdTktWGE4WWZNY2tzR2RGaTJHWGZWOQ?oc=5",
+          "published": "Mon, 30 Nov 2026 14:15:14 GMT",
+          "source": "The Globe and Mail"
         },
         {
           "title": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
