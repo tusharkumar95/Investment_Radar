@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-05T02:58:36.558303+00:00",
+  "testedAt": "2026-12-05T10:59:09.189014+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -85,7 +85,7 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "items": [
         {
           "title": "Early Warning Report - PJX Resources Inc. - Investing News Network",
@@ -100,9 +100,9 @@
           "source": "TradingView"
         },
         {
-          "title": "Eric Sprott Announces Changes to His Holdings in Euro Manganese Inc. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE5Vd0lwMmhNa0JvaThzVWZMcE1JZnEtb3ktVVN0ZDhWSHU1VkF0MW5fZ2p2b0lJLUlib1UyUWlzelhUQTJOMkZUVi10Nll5dGstZUdEdHZfb21kbHZqRXM0MExpUm9RWm1PVWpjSER2NmhFcXdONnZ5TC1JNDdZeVpTZTdCclJnbVhBZkZKaFhlWExVN0c4LWZtMzZXUE55clBLbG5KUy1fREZaM3prR1VRTlE0OHRSeUowd0ZYNXNnWHlSeGg1ck9B?oc=5",
-          "published": "Mon, 30 Nov 2026 13:30:00 GMT",
+          "title": "Alan Brimacombe Announces Acquisition of Common Shares of Valkea Resources Corp. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm9wTHhKT0NrTU9Zc3JMZ1NZeHZlak4xR1FlZ0xYb0NvZkN1M2dQNXpEV0ZoendCci1ObTcwZ1hyMDNzMzdZZmZmaUQ5RFZ4R3Y2SmRScWo5SzN4dE9yWHgzRThnaHFMT3Q2MmZzMlBKUjFleWgwWm5WTW9FNm9ZMmMxdlpzbXJoYWczWUx1LTc1SHFUakZRNUZ2X2o3MGRIU1dEUE5TdVpkRzJjYVJ4d3FZUEZvbWxoMEFfamZrWXZTTUNOcEpta2pHa29PZkNKa3Fiel9HRjdxZw?oc=5",
+          "published": "Wed, 02 Dec 2026 04:22:00 GMT",
           "source": "TradingView"
         },
         {
@@ -116,12 +116,6 @@
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMGowQ3E2dmNLVklYTjR1Z3lzN2R6WVhsTGhMRU85RDNROU1VN1dOb0ZwTXJkNUlPa2R0dE8xVXMzSHF3WHppaldQc1h6TXprMVRoS2gyaXVMaTA1RWRlUWdlSGFSTjNnTVZ5VFIyVkxibTFscGhaZ3hvc1Etd243cE0ySHRDLTgyU19BTzY5VzVHc3FrNVpvZ2c0cER6S1NlT1IyMzVjQ3kzM0hOYWRMMWVvc0RucUVVWHU4dEppU3lweVJPSkI5OGFiM1ZmQQ?oc=5",
           "published": "Wed, 02 Dec 2026 21:33:55 GMT",
           "source": "Kalkine Media"
-        },
-        {
-          "title": "Alan Brimacombe Announces Acquisition of Common Shares of Valkea Resources Corp. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm9wTHhKT0NrTU9Zc3JMZ1NZeHZlak4xR1FlZ0xYb0NvZkN1M2dQNXpEV0ZoendCci1ObTcwZ1hyMDNzMzdZZmZmaUQ5RFZ4R3Y2SmRScWo5SzN4dE9yWHgzRThnaHFMT3Q2MmZzMlBKUjFleWgwWm5WTW9FNm9ZMmMxdlpzbXJoYWczWUx1LTc1SHFUakZRNUZ2X2o3MGRIU1dEUE5TdVpkRzJjYVJ4d3FZUEZvbWxoMEFfamZrWXZTTUNOcEpta2pHa29PZkNKa3Fiel9HRjdxZw?oc=5",
-          "published": "Wed, 02 Dec 2026 04:22:00 GMT",
-          "source": "TradingView"
         }
       ]
     }
