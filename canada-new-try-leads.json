@@ -1,8 +1,30 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T23:45:04.625612+00:00",
+  "updated": "2026-12-05T04:00:04.348874+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:73511c925c472e3a58",
+      "title": "Yukon Metals Announces Withdrawal of Private Placement",
+      "date": "2026-12-05",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415923/0/en/yukon-metals-announces-withdrawal-of-private-placement.html",
+      "discoveredVia": "GlobeNewswire / Public Companies",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": "  Not for distribution to United States news wire services or for dissemination in the United States.  "
+    },
+    {
+      "id": "lead:6d05695c2074bba40c",
+      "title": "Quantum BioPharma Announces Private Placement of Secured Convertible Debenture Units for Gross Proceeds of up to US$3 Million and Closing of Initial Tranche",
+      "date": "2026-12-05",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415920/0/en/quantum-biopharma-announces-private-placement-of-secured-convertible-debenture-units-for-gross-proceeds-of-up-to-us-3-million-and-closing-of-initial-tranche.html",
+      "discoveredVia": "GlobeNewswire / Public Companies",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " TORONTO, Dec.  04, 2026  (GLOBE NEWSWIRE) -- Quantum BioPharma Ltd. (NASDAQ: QNTM) (FRA: 0K91) (“ Quantum BioPharma ” or the “ Company ”), is pleased to announce a non-brokered private placement offering (the “ Offering ”) of up to 3,000 secured convertible debenture units of the Company (the “ Deb"
+    },
     {
       "id": "lead:aac75cb9416d660d3f",
       "title": "Coast Copper Closes Non-Brokered Financing of $1.655M - PR Newswire Canada",
@@ -15,6 +37,39 @@
       "summary": " Coast Copper Closes Non-Brokered Financing of $1.655M    PR Newswire Canada "
     },
     {
+      "id": "lead:92545d3c755f75da70",
+      "title": "News Release - Early Warning Report - TradingView",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONTJVeS1adVJ6cEVCV0M4VGdIRW9QQlRDUm8telUwN1NKS3k1eU1mekhoNEdRbVhRWkFyNHRoaEJDMVFSQ2FlVmFIUmdHSFJnNjdjTlVSMHNjMDhNcFZsWjEtdXZIQ3BXT2NCUWIxMTVDVGFGOEZtU1ctMTAzMm51U0dKQnJsSkJiQ19qa2ZBRURSZXk3MjJaVkpkWTZmeFZ2ZXF3ZklUX2I3c1l2VkE",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " News Release - Early Warning Report    TradingView "
+    },
+    {
+      "id": "lead:1ee2431166c83a9239",
+      "title": "Aedifica NV/SA: Repurchase of own shares",
+      "date": "2026-12-04",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415781/0/en/aedifica-nv-sa-repurchase-of-own-shares.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Please find below a press release from Aedifica (a public regulated real estate company under Belgian law, listed on Euronext Brussels), regarding a repurchase of own shares. "
+    },
+    {
+      "id": "lead:01b8cf7cafc9d4884c",
+      "title": "Cartesian Therapeutics Announces New Employment Inducement Grants",
+      "date": "2026-12-04",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415891/0/en/cartesian-therapeutics-announces-new-employment-inducement-grants.html",
+      "discoveredVia": "GlobeNewswire / Public Companies",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " FREDERICK, Md., Dec.  04, 2026  (GLOBE NEWSWIRE) -- Cartesian Therapeutics, Inc. (NASDAQ: RNAC) (the “Company”), a late clinical-stage biotechnology company pioneering cell therapy for autoimmune diseases, today announced the granting of inducement awards to four new employees. On December 4, 2026,"
+    },
+    {
       "id": "lead:df0c689ca6cf115cc2",
       "title": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - PR Newswire Canada",
       "date": "2026-12-03",
@@ -24,6 +79,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC.    PR Newswire Canada "
+    },
+    {
+      "id": "lead:a6054997472c9a8c3f",
+      "title": "Vor Bio Reports Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
+      "date": "2026-12-03",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415292/0/en/vor-bio-reports-inducement-grant-under-nasdaq-listing-rule-5635-c-4.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " BOSTON, Dec.  03, 2026  (GLOBE NEWSWIRE) -- Vor Bio (Nasdaq: VOR), a clinical-stage biotechnology company transforming the treatment of autoimmune diseases, today announced that, on December 1, 2026, the Compensation Committee of the Board of Directors granted stock options to purchase an aggregate"
     },
     {
       "id": "lead:a02e9641c1c44f8bb2",
@@ -739,96 +805,33 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Jeremy Gillis Updates Early Warning Report Revealing 11.75% Stake in Northern Lights Resources Corp. (NLR)    Kalkine Media "
-    },
-    {
-      "id": "lead:9f2a6e8a9322283e28",
-      "title": "Oct 30, 2026, 19:32 ET \n                        Western announces option grant to increase previously announced $50 million private placement to up to $57.5 Million\n                       \n                       The Western Investment Company of Canada Limited",
-      "date": "2026-10-30",
-      "url": "https://www.newswire.ca/news-releases/western-announces-option-grant-to-increase-previously-announced-50-million-private-placement-to-up-to-57-5-million-869367550.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:6b1508173317d69344",
-      "title": "Oct 30, 2026, 19:58 ET \n                        NEMESIA SARL ACQUIRES SHARES OF FARADAY COPPER CORP. AND IS IMPACTED BY PASSIVE DILUTION\n                       \n                       Nemesia S.à.r.l, \"(Nemesia\"), a company controlled by trusts settled by the ",
-      "date": "2026-10-30",
-      "url": "https://www.newswire.ca/news-releases/nemesia-sarl-acquires-shares-of-faraday-copper-corp-and-is-impacted-by-passive-dilution-890124103.html",
-      "discoveredVia": "Canada NewsWire / Acquisitions",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:66c1e3b1cf1ea1162f",
-      "title": "BANCO BTG ANNOUNCES FILING OF AMENDED EARLY WARNING REPORT RELATED TO MEREN ENERGY - PR Newswire Canada",
-      "date": "2026-10-30",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSi1WVVdhbVNCZmZVU3VYVVVhLURHWHczZWF3ZkF4d3lRcjFxLVRfY0l2clNLZDFITWVaaXFIMS13WVliT2M0X3dKZGxDM0JRU2gyZGJDWlFNdHY0N3QyY1B5U2hqczhtX2NoWktUUzdNNnBjcTl3MDQ4czBUeXQxZzM0dDhDVWg5ZURBZXFZaXNqMVhoemI2aFNGMW5DWlVhakNBLVc3czI3ZkIyLW5RZlhWejdTejBqMUVOT3FpOUVJd3YtR2JJS0dyalducXVmaVp5RQ",
-      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " BANCO BTG ANNOUNCES FILING OF AMENDED EARLY WARNING REPORT RELATED TO MEREN ENERGY    PR Newswire Canada "
-    },
-    {
-      "id": "lead:53f1b55f3347469d61",
-      "title": "Oct 30, 2026, 08:30 ET \n                        ELECTRUM STRATEGIC OPPORTUNITIES FUND L.P. ACQUIRES UNITS OF NICKEL CREEK PLATINUM CORP.\n                       \n                       Pursuant to a private placement of Nickel Creek Platinum Corp. (the \"issuer\"",
-      "date": "2026-10-30",
-      "url": "https://www.newswire.ca/news-releases/electrum-strategic-opportunities-fund-l-p-acquires-units-of-nickel-creek-platinum-corp--866017722.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:304f0d5d6b0042ff17",
-      "title": "Oct 30, 2026, 17:33 ET \n                        Seegnal Inc. Announces the Termination of its Non-Brokered Private Placement and New Non-Brokered Private Placement\n                       \n                       Seegnal Inc. (TSXV: SEGN) (FSE: 2I1) (\"Seegnal\" o",
-      "date": "2026-10-30",
-      "url": "https://www.newswire.ca/news-releases/seegnal-inc-announces-the-termination-of-its-non-brokered-private-placement-and-new-non-brokered-private-placement-846359839.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:23bdde1cb3c5225045",
-      "title": "BANCO BTG ANNOUNCES FILING OF AMENDED EARLY WARNING REPORT RELATED TO MEREN ENERGY - PR Newswire Canada",
-      "date": "2026-10-30",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzU3SEtONlMtRm9PTDZkZDA1OS0wR1dmZ09uTm8waUVqd0F3eWRkckNITUpGeTdTbUJLQzh0dkpXWFdzU0ZBOW5ZYnlvbXpXM0t4cDJMZkNrd0EzVDlGRkFhaUV0REFYeEtuTVYyNS1yOGxRR3VMMHFFZ09DY1RwV3d0X0JRLUhaWW01cXlES2h0M1VldTAwNlpUSzloQkxuVWI5VmdDSHBfNFdlcGFFOElSb1ZqTnFtMERwZ1pyRWZ3R2s2R0hEUV9EOC1Wcnlw",
-      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " BANCO BTG ANNOUNCES FILING OF AMENDED EARLY WARNING REPORT RELATED TO MEREN ENERGY    PR Newswire Canada "
     }
   ],
   "usFilings": [],
   "sourceHealth": [
     {
       "name": "GlobeNewswire / Major Shareholders",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 2
     },
     {
       "name": "GlobeNewswire / Insider Buy-Sell",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 0
     },
     {
       "name": "GlobeNewswire / Public Companies",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 3
     },
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 6,
-      "relevant": 1
+      "relevant": 2
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -869,7 +872,7 @@
     {
       "name": "News search: \"Altius\" \"acquired shares\" when:30d",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "relevant": 0
     },
     {
@@ -912,7 +915,7 @@
   ],
   "status": {
     "sources": 18,
-    "available": 10,
+    "available": 13,
     "leadCount": 73,
     "usFilingCount": 0,
     "needsReview": 73
