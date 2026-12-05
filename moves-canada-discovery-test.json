@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-04T22:08:08.008323+00:00",
+  "testedAt": "2026-12-05T02:58:36.558303+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -26,16 +26,16 @@
           "source": "The Globe and Mail"
         },
         {
+          "title": "News Release - Early Warning Report - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONTJVeS1adVJ6cEVCV0M4VGdIRW9QQlRDUm8telUwN1NKS3k1eU1mekhoNEdRbVhRWkFyNHRoaEJDMVFSQ2FlVmFIUmdHSFJnNjdjTlVSMHNjMDhNcFZsWjEtdXZIQ3BXT2NCUWIxMTVDVGFGOEZtU1ctMTAzMm51U0dKQnJsSkJiQ19qa2ZBRURSZXk3MjJaVkpkWTZmeFZ2ZXF3ZklUX2I3c1l2VkE?oc=5",
+          "published": "Fri, 04 Dec 2026 23:00:20 GMT",
+          "source": "TradingView"
+        },
+        {
           "title": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",
           "published": "Wed, 02 Dec 2026 16:00:00 GMT",
           "source": "TradingView"
-        },
-        {
-          "title": "Eric Sprott Acquires Additional Galleon Gold Shares - Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KX19RRGhya0hDRlJRSXphT2N2QW15ck1qaVFVYjVKSDNjTDNqYURoMVMtQ2VFZFg3bnZZc01fMHd2MkNfZjA4bXBfT3pESFRxQkhQVlZlcjUxUDE5eU10dzdtSlhZVXhPVFRmZVdBVFU?oc=5",
-          "published": "Mon, 30 Nov 2026 14:15:59 GMT",
-          "source": "Demokratis.co.id"
         },
         {
           "title": "Orbit Garant Reports Goldflare Share Acquisitions and Corrective Early Warning Filing - TipRanks",
@@ -85,7 +85,7 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 4,
+      "count": 6,
       "items": [
         {
           "title": "Early Warning Report - PJX Resources Inc. - Investing News Network",
@@ -100,16 +100,28 @@
           "source": "TradingView"
         },
         {
-          "title": "Alan Brimacombe Announces Acquisition of Common Shares of Valkea Resources Corp. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm9wTHhKT0NrTU9Zc3JMZ1NZeHZlak4xR1FlZ0xYb0NvZkN1M2dQNXpEV0ZoendCci1ObTcwZ1hyMDNzMzdZZmZmaUQ5RFZ4R3Y2SmRScWo5SzN4dE9yWHgzRThnaHFMT3Q2MmZzMlBKUjFleWgwWm5WTW9FNm9ZMmMxdlpzbXJoYWczWUx1LTc1SHFUakZRNUZ2X2o3MGRIU1dEUE5TdVpkRzJjYVJ4d3FZUEZvbWxoMEFfamZrWXZTTUNOcEpta2pHa29PZkNKa3Fiel9HRjdxZw?oc=5",
-          "published": "Wed, 02 Dec 2026 04:22:00 GMT",
+          "title": "Eric Sprott Announces Changes to His Holdings in Euro Manganese Inc. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE5Vd0lwMmhNa0JvaThzVWZMcE1JZnEtb3ktVVN0ZDhWSHU1VkF0MW5fZ2p2b0lJLUlib1UyUWlzelhUQTJOMkZUVi10Nll5dGstZUdEdHZfb21kbHZqRXM0MExpUm9RWm1PVWpjSER2NmhFcXdONnZ5TC1JNDdZeVpTZTdCclJnbVhBZkZKaFhlWExVN0c4LWZtMzZXUE55clBLbG5KUy1fREZaM3prR1VRTlE0OHRSeUowd0ZYNXNnWHlSeGg1ck9B?oc=5",
+          "published": "Mon, 30 Nov 2026 13:30:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Bragg Gaming Group Announces up to US$3.0 Million Financing Led by Chair Matt Davey - Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM0tUMV9EVUgtbkxiOXJnaExnZkRNUVJLNHFnWFQyYm8wNkVGZmhyQlVIREx0SUdlc1RJQXBpeU0zQTJJbDdSYlZWd0dtOUQxM2hpNHVXMy1ZUThlS0hUU01va2FkSjEwM2lfbXFSRUNfNFkxMVRaTE1lbFFYendLelZCOXY3Y25aak5WWk9memQxck04b3ZoOHRCSl8zOGQyT1dEOURXUTZ1Q2tnYUdnQnh2a3pEVzJsSkFMd0gtb3VOaG8tMXdwY3luQmxxNGd3Nmp6NXctZ0NzUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 22:10:00 GMT",
+          "source": "Business Wire"
         },
         {
           "title": "CMX Gold & Silver Corp Insider Ron Otsig Boosts Stake to 12.17% Following Warrant Exercise - Kalkine Media",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMGowQ3E2dmNLVklYTjR1Z3lzN2R6WVhsTGhMRU85RDNROU1VN1dOb0ZwTXJkNUlPa2R0dE8xVXMzSHF3WHppaldQc1h6TXprMVRoS2gyaXVMaTA1RWRlUWdlSGFSTjNnTVZ5VFIyVkxibTFscGhaZ3hvc1Etd243cE0ySHRDLTgyU19BTzY5VzVHc3FrNVpvZ2c0cER6S1NlT1IyMzVjQ3kzM0hOYWRMMWVvc0RucUVVWHU4dEppU3lweVJPSkI5OGFiM1ZmQQ?oc=5",
           "published": "Wed, 02 Dec 2026 21:33:55 GMT",
           "source": "Kalkine Media"
+        },
+        {
+          "title": "Alan Brimacombe Announces Acquisition of Common Shares of Valkea Resources Corp. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm9wTHhKT0NrTU9Zc3JMZ1NZeHZlak4xR1FlZ0xYb0NvZkN1M2dQNXpEV0ZoendCci1ObTcwZ1hyMDNzMzdZZmZmaUQ5RFZ4R3Y2SmRScWo5SzN4dE9yWHgzRThnaHFMT3Q2MmZzMlBKUjFleWgwWm5WTW9FNm9ZMmMxdlpzbXJoYWczWUx1LTc1SHFUakZRNUZ2X2o3MGRIU1dEUE5TdVpkRzJjYVJ4d3FZUEZvbWxoMEFfamZrWXZTTUNOcEpta2pHa29PZkNKa3Fiel9HRjdxZw?oc=5",
+          "published": "Wed, 02 Dec 2026 04:22:00 GMT",
+          "source": "TradingView"
         }
       ]
     }
