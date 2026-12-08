@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-05T04:00:11.379614+00:00",
-  "day": "2026-12-04",
+  "updated": "2026-12-08T02:48:30.500687+00:00",
+  "day": "2026-12-07",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -446,7 +446,7 @@
         }
       ],
       "lastPrice": 3.8,
-      "lastPriceDate": "2026-12-04",
+      "lastPriceDate": "2026-12-07",
       "priceChangePct": -29.5,
       "quoteStatus": "Available"
     },
@@ -489,9 +489,9 @@
           "price": 3.6
         }
       ],
-      "lastPrice": 3.41,
-      "lastPriceDate": "2026-12-04",
-      "priceChangePct": -14.96,
+      "lastPrice": 3.3,
+      "lastPriceDate": "2026-12-07",
+      "priceChangePct": -17.71,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.3,
-      "lastPriceDate": "2026-12-04",
-      "priceChangePct": -4.66,
+      "lastPrice": 4.35,
+      "lastPriceDate": "2026-12-07",
+      "priceChangePct": -3.55,
       "quoteStatus": "Available"
     },
     {
@@ -622,7 +622,7 @@
         }
       ],
       "lastPrice": 0.01,
-      "lastPriceDate": "2026-12-04",
+      "lastPriceDate": "2026-12-07",
       "priceChangePct": -88.89,
       "quoteStatus": "Available"
     },
@@ -665,9 +665,9 @@
           "price": 0.04
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-04",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.05,
+      "lastPriceDate": "2026-12-07",
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -709,9 +709,9 @@
           "price": 0.04
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-04",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.05,
+      "lastPriceDate": "2026-12-07",
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -753,9 +753,9 @@
           "price": 0.55
         }
       ],
-      "lastPrice": 0.58,
-      "lastPriceDate": "2026-12-04",
-      "priceChangePct": -48.21,
+      "lastPrice": 0.6,
+      "lastPriceDate": "2026-12-07",
+      "priceChangePct": -46.43,
       "quoteStatus": "Available"
     },
     {
@@ -797,9 +797,9 @@
           "price": 0.04
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-04",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.05,
+      "lastPriceDate": "2026-12-07",
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -841,9 +841,9 @@
           "price": 0.04
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-04",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.05,
+      "lastPriceDate": "2026-12-07",
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -955,7 +955,7 @@
         "Blue Moon Metals Inc."
       ],
       "latestDisclosure": "2026-10-19",
-      "candidateArticles": 28,
+      "candidateArticles": 27,
       "status": "Verified transactions found"
     },
     {
@@ -1043,6 +1043,28 @@
   ],
   "leads": [
     {
+      "id": "lead:50bccd3dc1e2f373fc",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - Investing News Network",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2RzNTZ6TkNIZjBzNndxX1Jac2Y2X21CQy1TOXVQUEVDZWN1Um5mMjljZVFLSTZodFc5NVF1aURqR3YtVUhVbFJzYk50N19UY25pMEZsTzl1VHpEdnNTWm54aThHRmtBaDNveDk1SGhiZEN1YTZUSzlfV2JWMDNnUUROaUphSzc1WGNJUGJfOA",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Investing News Network "
+    },
+    {
+      "id": "lead:c2183d9cd9c3b04328",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - Toronto Star",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYVhVZDRpeHQzOVVXMVU5V29QTE04UHl6aXpVZTdPbWo4WU5leVVvbmQyRFBhSWtPNmJ3MXBma0lZMXZibER2T0JZUms3dFd5LTF5VEtzRjlTUWlDbzdTckczM1MtWUdUN2F4WFU5NWtfb1FzMi1MTHBxSkRHR0todTNLbFFCcG9LazBpT3AxQllKcUI5ekFUQWVCODJyRWtjc3BVdTB0N3VuSzhITDRKR1UzTmlSWnJ4bzRHNXNadWp4QXZXOHpfLUxGRmstSVI3akFKbVBNc1lxZFlyTXBPTw",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Toronto Star "
+    },
+    {
       "id": "lead:73511c925c472e3a58",
       "title": "Yukon Metals Announces Withdrawal of Private Placement",
       "date": "2026-12-05",
@@ -1063,6 +1085,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " TORONTO, Dec.  04, 2026  (GLOBE NEWSWIRE) -- Quantum BioPharma Ltd. (NASDAQ: QNTM) (FRA: 0K91) (“ Quantum BioPharma ” or the “ Company ”), is pleased to announce a non-brokered private placement offering (the “ Offering ”) of up to 3,000 secured convertible debenture units of the Company (the “ Deb"
+    },
+    {
+      "id": "lead:b814482242c42f0c4c",
+      "title": "Seymour Schulich Files Early Warning Report - The Globe and Mail",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEVMUWpXR2dONzhhZUltbGpzM1FRRXRqbEM5Z0h4WVRnT2xwVUZEcm00aWlrU3c2azF6MGQ3UzVCNDNpeEZjenF2aVlCMjlDQ2dCN05mTHNYaWpYYnFxZGNuOTRZOEVLanYxR0thbmh2bFNaVVpvenZqamlIX2tHZTVadExRUUd6MmxkdUFuTm02WXFyX3owWDB2QVQ4Q3B5Z3VVUDUyOWJxZUJSQ3ZubDVOMDlRUEhfbmFmQnhpRVlOQQ",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Seymour Schulich Files Early Warning Report    The Globe and Mail "
     },
     {
       "id": "lead:aac75cb9416d660d3f",
@@ -1096,17 +1129,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Please find below a press release from Aedifica (a public regulated real estate company under Belgian law, listed on Euronext Brussels), regarding a repurchase of own shares. "
-    },
-    {
-      "id": "lead:01b8cf7cafc9d4884c",
-      "title": "Cartesian Therapeutics Announces New Employment Inducement Grants",
-      "date": "2026-12-04",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415891/0/en/cartesian-therapeutics-announces-new-employment-inducement-grants.html",
-      "discoveredVia": "GlobeNewswire / Public Companies",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " FREDERICK, Md., Dec.  04, 2026  (GLOBE NEWSWIRE) -- Cartesian Therapeutics, Inc. (NASDAQ: RNAC) (the “Company”), a late clinical-stage biotechnology company pioneering cell therapy for autoimmune diseases, today announced the granting of inducement awards to four new employees. On December 4, 2026,"
     },
     {
       "id": "lead:df0c689ca6cf115cc2",
@@ -1822,55 +1844,30 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Subsea 7 S.A. has received notification of transactions in its shares by a major shareholder. Please see the attachment for details. This information is pursuant to the EU Market Abuse Regulation and subject to the disclosure requirements pursuant to Section 5-12 of the Norwegian Securities Trading"
-    },
-    {
-      "id": "lead:90b6c9e564a0402a12",
-      "title": "Major shareholder announcement",
-      "date": "2026-11-02",
-      "url": "https://www.globenewswire.com/news-release/2026/11/02/3393028/0/en/major-shareholder-announcement.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": "  Company announcement   No. 71/2026 "
-    },
-    {
-      "id": "lead:d519673b126e4512fc",
-      "title": "Jeremy Gillis Updates Early Warning Report Revealing 11.75% Stake in Northern Lights Resources Corp. (NLR) - Kalkine Media",
-      "date": "2026-10-31",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdGNaSE1vcHZpbFk4OW4zNDlFdHc5ZWVYd2hoemVqS1BhZmpsWnJ5LVhrdmtZaW5PU1NlcW1Dd2hwOEtxVHVneGxvaGZyZUtYckJZTVJrMUNGSTQ5a0RsY0tnZXp2WjRXWktwSGhtMjJ0QjNwd0ljWmNENzV1V2xmM3FvYmQ0MHdyMnpESXZPazFjSmJyV08zbEtMMFhvSzVvSmFPNnNweUpHRFlaZHJGRXpXa3phZ3F5ZnV3Zy1hbzlpaFZ1aGxRVmt1Q2VDTHhJb1BubTVITkJaN0pyN3JkNjB3",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Jeremy Gillis Updates Early Warning Report Revealing 11.75% Stake in Northern Lights Resources Corp. (NLR)    Kalkine Media "
     }
   ],
   "usFilings": [],
   "sourceHealth": [
     {
       "name": "GlobeNewswire / Major Shareholders",
-      "ok": true,
-      "items": 20,
-      "relevant": 2
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Insider Buy-Sell",
-      "ok": true,
-      "items": 20,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Public Companies",
-      "ok": true,
-      "items": 20,
-      "relevant": 3
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 6,
-      "relevant": 2
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1917,13 +1914,13 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 2,
-      "relevant": 1
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "relevant": 0
     },
     {
@@ -1978,7 +1975,7 @@
     "quoteErrors": [],
     "disclosureLeads": 73,
     "usFilingNotices": 0,
-    "sourcesOnline": 13,
+    "sourcesOnline": 10,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },

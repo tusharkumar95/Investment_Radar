@@ -1,8 +1,30 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T04:00:04.348874+00:00",
+  "updated": "2026-12-08T02:48:22.368620+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:50bccd3dc1e2f373fc",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - Investing News Network",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2RzNTZ6TkNIZjBzNndxX1Jac2Y2X21CQy1TOXVQUEVDZWN1Um5mMjljZVFLSTZodFc5NVF1aURqR3YtVUhVbFJzYk50N19UY25pMEZsTzl1VHpEdnNTWm54aThHRmtBaDNveDk1SGhiZEN1YTZUSzlfV2JWMDNnUUROaUphSzc1WGNJUGJfOA",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Investing News Network "
+    },
+    {
+      "id": "lead:c2183d9cd9c3b04328",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - Toronto Star",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYVhVZDRpeHQzOVVXMVU5V29QTE04UHl6aXpVZTdPbWo4WU5leVVvbmQyRFBhSWtPNmJ3MXBma0lZMXZibER2T0JZUms3dFd5LTF5VEtzRjlTUWlDbzdTckczM1MtWUdUN2F4WFU5NWtfb1FzMi1MTHBxSkRHR0todTNLbFFCcG9LazBpT3AxQllKcUI5ekFUQWVCODJyRWtjc3BVdTB0N3VuSzhITDRKR1UzTmlSWnJ4bzRHNXNadWp4QXZXOHpfLUxGRmstSVI3akFKbVBNc1lxZFlyTXBPTw",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Toronto Star "
+    },
     {
       "id": "lead:73511c925c472e3a58",
       "title": "Yukon Metals Announces Withdrawal of Private Placement",
@@ -24,6 +46,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " TORONTO, Dec.  04, 2026  (GLOBE NEWSWIRE) -- Quantum BioPharma Ltd. (NASDAQ: QNTM) (FRA: 0K91) (“ Quantum BioPharma ” or the “ Company ”), is pleased to announce a non-brokered private placement offering (the “ Offering ”) of up to 3,000 secured convertible debenture units of the Company (the “ Deb"
+    },
+    {
+      "id": "lead:b814482242c42f0c4c",
+      "title": "Seymour Schulich Files Early Warning Report - The Globe and Mail",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEVMUWpXR2dONzhhZUltbGpzM1FRRXRqbEM5Z0h4WVRnT2xwVUZEcm00aWlrU3c2azF6MGQ3UzVCNDNpeEZjenF2aVlCMjlDQ2dCN05mTHNYaWpYYnFxZGNuOTRZOEVLanYxR0thbmh2bFNaVVpvenZqamlIX2tHZTVadExRUUd6MmxkdUFuTm02WXFyX3owWDB2QVQ4Q3B5Z3VVUDUyOWJxZUJSQ3ZubDVOMDlRUEhfbmFmQnhpRVlOQQ",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Seymour Schulich Files Early Warning Report    The Globe and Mail "
     },
     {
       "id": "lead:aac75cb9416d660d3f",
@@ -57,17 +90,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Please find below a press release from Aedifica (a public regulated real estate company under Belgian law, listed on Euronext Brussels), regarding a repurchase of own shares. "
-    },
-    {
-      "id": "lead:01b8cf7cafc9d4884c",
-      "title": "Cartesian Therapeutics Announces New Employment Inducement Grants",
-      "date": "2026-12-04",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415891/0/en/cartesian-therapeutics-announces-new-employment-inducement-grants.html",
-      "discoveredVia": "GlobeNewswire / Public Companies",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " FREDERICK, Md., Dec.  04, 2026  (GLOBE NEWSWIRE) -- Cartesian Therapeutics, Inc. (NASDAQ: RNAC) (the “Company”), a late clinical-stage biotechnology company pioneering cell therapy for autoimmune diseases, today announced the granting of inducement awards to four new employees. On December 4, 2026,"
     },
     {
       "id": "lead:df0c689ca6cf115cc2",
@@ -783,55 +805,30 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Subsea 7 S.A. has received notification of transactions in its shares by a major shareholder. Please see the attachment for details. This information is pursuant to the EU Market Abuse Regulation and subject to the disclosure requirements pursuant to Section 5-12 of the Norwegian Securities Trading"
-    },
-    {
-      "id": "lead:90b6c9e564a0402a12",
-      "title": "Major shareholder announcement",
-      "date": "2026-11-02",
-      "url": "https://www.globenewswire.com/news-release/2026/11/02/3393028/0/en/major-shareholder-announcement.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": "  Company announcement   No. 71/2026 "
-    },
-    {
-      "id": "lead:d519673b126e4512fc",
-      "title": "Jeremy Gillis Updates Early Warning Report Revealing 11.75% Stake in Northern Lights Resources Corp. (NLR) - Kalkine Media",
-      "date": "2026-10-31",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdGNaSE1vcHZpbFk4OW4zNDlFdHc5ZWVYd2hoemVqS1BhZmpsWnJ5LVhrdmtZaW5PU1NlcW1Dd2hwOEtxVHVneGxvaGZyZUtYckJZTVJrMUNGSTQ5a0RsY0tnZXp2WjRXWktwSGhtMjJ0QjNwd0ljWmNENzV1V2xmM3FvYmQ0MHdyMnpESXZPazFjSmJyV08zbEtMMFhvSzVvSmFPNnNweUpHRFlaZHJGRXpXa3phZ3F5ZnV3Zy1hbzlpaFZ1aGxRVmt1Q2VDTHhJb1BubTVITkJaN0pyN3JkNjB3",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Jeremy Gillis Updates Early Warning Report Revealing 11.75% Stake in Northern Lights Resources Corp. (NLR)    Kalkine Media "
     }
   ],
   "usFilings": [],
   "sourceHealth": [
     {
       "name": "GlobeNewswire / Major Shareholders",
-      "ok": true,
-      "items": 20,
-      "relevant": 2
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Insider Buy-Sell",
-      "ok": true,
-      "items": 20,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Public Companies",
-      "ok": true,
-      "items": 20,
-      "relevant": 3
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 6,
-      "relevant": 2
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -878,13 +875,13 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 2,
-      "relevant": 1
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "relevant": 0
     },
     {
@@ -915,7 +912,7 @@
   ],
   "status": {
     "sources": 18,
-    "available": 13,
+    "available": 10,
     "leadCount": 73,
     "usFilingCount": 0,
     "needsReview": 73
