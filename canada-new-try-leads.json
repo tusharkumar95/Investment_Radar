@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T05:35:57.281406+00:00",
+  "updated": "2026-12-08T07:58:48.854383+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -880,8 +880,9 @@
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "Canada NewsWire / Acquisitions",
@@ -911,7 +912,7 @@
   ],
   "status": {
     "sources": 18,
-    "available": 9,
+    "available": 10,
     "leadCount": 73,
     "usFilingCount": 0,
     "needsReview": 73
