@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T02:56:50.747740+00:00",
+  "updated": "2026-12-08T14:13:25.971235+00:00",
   "source": "NSE official bulk and block trade disclosure records already archived in Investment Radar",
   "sourceLink": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
   "scope": "NSE reported bulk/block participant names only; not all trades, not quarterly holdings",
   "coverage": {
     "earliest": "2026-10-06",
-    "latest": "2026-12-07",
-    "trades": 1485,
-    "investors": 801
+    "latest": "2026-12-08",
+    "trades": 1539,
+    "investors": 825
   },
   "featured": [
     {
@@ -159,19 +159,51 @@
       "id": "investor:a202d3e30bc4ea9c",
       "name": "HDFC MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 12,
-      "observedBuyDays": 9,
+      "observedTransactions": 14,
+      "observedBuyDays": 10,
       "observedSellDays": 1,
-      "buyValueCr": 1961.46,
+      "buyValueCr": 2261.76,
       "sellValueCr": 43.01,
-      "netDisclosedValueCr": 1918.45,
-      "latestDisclosure": "2026-12-04",
-      "uniqueCompanies": 8,
+      "netDisclosedValueCr": 2218.75,
+      "latestDisclosure": "2026-12-08",
+      "uniqueCompanies": 9,
       "repeatBuyCompanies": [
         "MEESHO",
         "ALKEM"
       ],
       "tradeRecords": [
+        {
+          "date": "2026-12-08",
+          "name": "HDFC MUTUAL FUND",
+          "symbol": "SHILPAMED",
+          "company": "Shilpa Medicare Ltd",
+          "buyQty": 1675818,
+          "sellQty": 0,
+          "buyValueINR": 1501532928.0,
+          "sellValueINR": 0,
+          "netShares": 1675818,
+          "netValueINR": 1501532928.0,
+          "avgBuyPrice": 896.0,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "7b0033fe2e52cc303e"
+        },
+        {
+          "date": "2026-12-08",
+          "name": "HDFC MUTUAL FUND",
+          "symbol": "SHILPAMED",
+          "company": "Shilpa Medicare Ltd",
+          "buyQty": 1675818,
+          "sellQty": 0,
+          "buyValueINR": 1501532928.0,
+          "sellValueINR": 0,
+          "netShares": 1675818,
+          "netValueINR": 1501532928.0,
+          "avgBuyPrice": 896.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "f7749593281a86473b"
+        },
         {
           "date": "2026-12-04",
           "name": "HDFC MUTUAL FUND",
@@ -381,6 +413,15 @@
           "buyValueCr": 512.42,
           "sellValueCr": 0.0,
           "netShares": 2311852,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SHILPAMED",
+          "company": "Shilpa Medicare Ltd",
+          "buyValueCr": 300.31,
+          "sellValueCr": 0.0,
+          "netShares": 3351636,
           "buyDays": 1,
           "sellDays": 0
         },
@@ -5232,6 +5273,131 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
+      "id": "investor:4b417f6b0cd6fe28",
+      "name": "ABU DHABI INVESTMENT AUTHORITY",
+      "type": "Named investor / company",
+      "observedTransactions": 4,
+      "observedBuyDays": 4,
+      "observedSellDays": 0,
+      "buyValueCr": 228.72,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 228.72,
+      "latestDisclosure": "2026-12-08",
+      "uniqueCompanies": 4,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-08",
+          "name": "ABU DHABI INVESTMENT AUTHORITY",
+          "symbol": "SHILPAMED",
+          "company": "Shilpa Medicare Ltd",
+          "buyQty": 440000,
+          "sellQty": 0,
+          "buyValueINR": 394240000.0,
+          "sellValueINR": 0,
+          "netShares": 440000,
+          "netValueINR": 394240000.0,
+          "avgBuyPrice": 896.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "3fd92c0212879e73c1"
+        },
+        {
+          "date": "2026-12-03",
+          "name": "ABU DHABI INVESTMENT AUTHORITY",
+          "symbol": "IKS",
+          "company": "Inventurus Knowledge So L",
+          "buyQty": 700000,
+          "sellQty": 0,
+          "buyValueINR": 1139600000.0,
+          "sellValueINR": 0,
+          "netShares": 700000,
+          "netValueINR": 1139600000.0,
+          "avgBuyPrice": 1628.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "aa73d7dc661c715a91"
+        },
+        {
+          "date": "2026-12-02",
+          "name": "ABU DHABI INVESTMENT AUTHORITY",
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyQty": 235000,
+          "sellQty": 0,
+          "buyValueINR": 413976000.0,
+          "sellValueINR": 0,
+          "netShares": 235000,
+          "netValueINR": 413976000.0,
+          "avgBuyPrice": 1761.6,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "213847ea70adfede5e"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "ABU DHABI INVESTMENT AUTHORITY",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 97162,
+          "sellQty": 0,
+          "buyValueINR": 339386866.0,
+          "sellValueINR": 0,
+          "netShares": 97162,
+          "netValueINR": 339386866.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "29d77cceeadc8f2236"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "IKS",
+          "company": "Inventurus Knowledge So L",
+          "buyValueCr": 113.96,
+          "sellValueCr": 0.0,
+          "netShares": 700000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "PAYTM",
+          "company": "One 97 Communications Ltd",
+          "buyValueCr": 41.4,
+          "sellValueCr": 0.0,
+          "netShares": 235000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SHILPAMED",
+          "company": "Shilpa Medicare Ltd",
+          "buyValueCr": 39.42,
+          "sellValueCr": 0.0,
+          "netShares": 440000,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 33.94,
+          "sellValueCr": 0.0,
+          "netShares": 97162,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": true,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
       "id": "investor:d78b11caf1a9780d",
       "name": "WHITEOAK CAPITAL MUTUAL FUND",
       "type": "Institution / fund / investment entity (name-based)",
@@ -5739,106 +5905,6 @@
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
     },
     {
-      "id": "investor:4b417f6b0cd6fe28",
-      "name": "ABU DHABI INVESTMENT AUTHORITY",
-      "type": "Named investor / company",
-      "observedTransactions": 3,
-      "observedBuyDays": 3,
-      "observedSellDays": 0,
-      "buyValueCr": 189.3,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 189.3,
-      "latestDisclosure": "2026-12-03",
-      "uniqueCompanies": 3,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-12-03",
-          "name": "ABU DHABI INVESTMENT AUTHORITY",
-          "symbol": "IKS",
-          "company": "Inventurus Knowledge So L",
-          "buyQty": 700000,
-          "sellQty": 0,
-          "buyValueINR": 1139600000.0,
-          "sellValueINR": 0,
-          "netShares": 700000,
-          "netValueINR": 1139600000.0,
-          "avgBuyPrice": 1628.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "aa73d7dc661c715a91"
-        },
-        {
-          "date": "2026-12-02",
-          "name": "ABU DHABI INVESTMENT AUTHORITY",
-          "symbol": "PAYTM",
-          "company": "One 97 Communications Ltd",
-          "buyQty": 235000,
-          "sellQty": 0,
-          "buyValueINR": 413976000.0,
-          "sellValueINR": 0,
-          "netShares": 235000,
-          "netValueINR": 413976000.0,
-          "avgBuyPrice": 1761.6,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "213847ea70adfede5e"
-        },
-        {
-          "date": "2026-11-26",
-          "name": "ABU DHABI INVESTMENT AUTHORITY",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 97162,
-          "sellQty": 0,
-          "buyValueINR": 339386866.0,
-          "sellValueINR": 0,
-          "netShares": 97162,
-          "netValueINR": 339386866.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "29d77cceeadc8f2236"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "IKS",
-          "company": "Inventurus Knowledge So L",
-          "buyValueCr": 113.96,
-          "sellValueCr": 0.0,
-          "netShares": 700000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "PAYTM",
-          "company": "One 97 Communications Ltd",
-          "buyValueCr": 41.4,
-          "sellValueCr": 0.0,
-          "netShares": 235000,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 33.94,
-          "sellValueCr": 0.0,
-          "netShares": 97162,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
-        "buyAndSellObserved": false,
-        "multipleCompanies": true,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
       "id": "investor:93c17e2e45f43dd7",
       "name": "FIDELITY INVESTMENT TRUST FIDELITY SERIES EMERGING MARKETS FUND",
       "type": "Institution / fund / investment entity (name-based)",
@@ -5934,6 +6000,106 @@
         "repeatPurchases": false,
         "buyAndSellObserved": false,
         "multipleCompanies": false,
+        "noObservedBuys": false
+      },
+      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
+    },
+    {
+      "id": "investor:93001d798c2327c5",
+      "name": "SBI LIFE INSURANCE COMPANY LIMITED",
+      "type": "Institution / fund / investment entity (name-based)",
+      "observedTransactions": 3,
+      "observedBuyDays": 3,
+      "observedSellDays": 0,
+      "buyValueCr": 167.82,
+      "sellValueCr": 0.0,
+      "netDisclosedValueCr": 167.82,
+      "latestDisclosure": "2026-12-08",
+      "uniqueCompanies": 3,
+      "repeatBuyCompanies": [],
+      "tradeRecords": [
+        {
+          "date": "2026-12-08",
+          "name": "SBI LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "SHILPAMED",
+          "company": "Shilpa Medicare Ltd",
+          "buyQty": 768955,
+          "sellQty": 0,
+          "buyValueINR": 688983680.0,
+          "sellValueINR": 0,
+          "netShares": 768955,
+          "netValueINR": 688983680.0,
+          "avgBuyPrice": 896.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "e38b3f415ae69d3fd7"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "SBI LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyQty": 85000,
+          "sellQty": 0,
+          "buyValueINR": 296905000.0,
+          "sellValueINR": 0,
+          "netShares": 85000,
+          "netValueINR": 296905000.0,
+          "avgBuyPrice": 3493.0,
+          "source": "NSE Block Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
+          "dealId": "9dd959e0560a3d7cf6"
+        },
+        {
+          "date": "2026-10-30",
+          "name": "SBI LIFE INSURANCE COMPANY LIMITED",
+          "symbol": "STAR",
+          "company": "Strides Pharma ScienceLtd",
+          "buyQty": 662369,
+          "sellQty": 0,
+          "buyValueINR": 692361068.32,
+          "sellValueINR": 0,
+          "netShares": 662369,
+          "netValueINR": 692361068.32,
+          "avgBuyPrice": 1045.28,
+          "source": "NSE Bulk Deals",
+          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
+          "dealId": "2f2111ecce6a98f299"
+        }
+      ],
+      "companies": [
+        {
+          "symbol": "STAR",
+          "company": "Strides Pharma ScienceLtd",
+          "buyValueCr": 69.24,
+          "sellValueCr": 0.0,
+          "netShares": 662369,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SHILPAMED",
+          "company": "Shilpa Medicare Ltd",
+          "buyValueCr": 68.9,
+          "sellValueCr": 0.0,
+          "netShares": 768955,
+          "buyDays": 1,
+          "sellDays": 0
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "company": "Schaeffler India Ltd",
+          "buyValueCr": 29.69,
+          "sellValueCr": 0.0,
+          "netShares": 85000,
+          "buyDays": 1,
+          "sellDays": 0
+        }
+      ],
+      "observations": {
+        "repeatPurchases": false,
+        "buyAndSellObserved": false,
+        "multipleCompanies": true,
         "noObservedBuys": false
       },
       "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
@@ -7417,81 +7583,6 @@
       ],
       "observations": {
         "repeatPurchases": true,
-        "buyAndSellObserved": false,
-        "multipleCompanies": false,
-        "noObservedBuys": false
-      },
-      "interpretation": "Observed NSE bulk/block disclosures only. This is NOT a full holdings statement or a verified long-term investment strategy."
-    },
-    {
-      "id": "investor:93001d798c2327c5",
-      "name": "SBI LIFE INSURANCE COMPANY LIMITED",
-      "type": "Institution / fund / investment entity (name-based)",
-      "observedTransactions": 2,
-      "observedBuyDays": 2,
-      "observedSellDays": 0,
-      "buyValueCr": 98.93,
-      "sellValueCr": 0.0,
-      "netDisclosedValueCr": 98.93,
-      "latestDisclosure": "2026-11-26",
-      "uniqueCompanies": 2,
-      "repeatBuyCompanies": [],
-      "tradeRecords": [
-        {
-          "date": "2026-11-26",
-          "name": "SBI LIFE INSURANCE COMPANY LIMITED",
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyQty": 85000,
-          "sellQty": 0,
-          "buyValueINR": 296905000.0,
-          "sellValueINR": 0,
-          "netShares": 85000,
-          "netValueINR": 296905000.0,
-          "avgBuyPrice": 3493.0,
-          "source": "NSE Block Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/block.csv",
-          "dealId": "9dd959e0560a3d7cf6"
-        },
-        {
-          "date": "2026-10-30",
-          "name": "SBI LIFE INSURANCE COMPANY LIMITED",
-          "symbol": "STAR",
-          "company": "Strides Pharma ScienceLtd",
-          "buyQty": 662369,
-          "sellQty": 0,
-          "buyValueINR": 692361068.32,
-          "sellValueINR": 0,
-          "netShares": 662369,
-          "netValueINR": 692361068.32,
-          "avgBuyPrice": 1045.28,
-          "source": "NSE Bulk Deals",
-          "sourceUrl": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
-          "dealId": "2f2111ecce6a98f299"
-        }
-      ],
-      "companies": [
-        {
-          "symbol": "STAR",
-          "company": "Strides Pharma ScienceLtd",
-          "buyValueCr": 69.24,
-          "sellValueCr": 0.0,
-          "netShares": 662369,
-          "buyDays": 1,
-          "sellDays": 0
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "company": "Schaeffler India Ltd",
-          "buyValueCr": 29.69,
-          "sellValueCr": 0.0,
-          "netShares": 85000,
-          "buyDays": 1,
-          "sellDays": 0
-        }
-      ],
-      "observations": {
-        "repeatPurchases": false,
         "buyAndSellObserved": false,
         "multipleCompanies": false,
         "noObservedBuys": false
