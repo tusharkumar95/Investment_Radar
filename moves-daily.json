@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T13:31:52.728905+00:00",
+  "updated": "2026-12-08T23:39:50.748818+00:00",
   "retentionDays": 7,
   "dates": [
     "2026-12-08",
@@ -2174,7 +2174,16 @@
       ],
       "canada": [],
       "canadaReported": [],
-      "canadaLeads": [],
+      "canadaLeads": [
+        {
+          "id": "lead:2026-12-08:0",
+          "day": "2026-12-08",
+          "headline": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+          "verification": "Unverified — open original filing before acting"
+        }
+      ],
       "alerts": [
         {
           "id": "2026-12-08:India:SHILPAMED",
@@ -3286,7 +3295,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-07:0",
+          "id": "lead:2026-12-07:1",
           "day": "2026-12-07",
           "headline": "The Schulich Foundation Reports Amendment to Early Warning Report - Yahoo! Finance Canada",
           "source": "Yahoo! Finance Canada",
@@ -6672,7 +6681,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-03:1",
+          "id": "lead:2026-12-03:2",
           "day": "2026-12-03",
           "headline": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - Yahoo! Finance Canada",
           "source": "Yahoo! Finance Canada",
@@ -10041,7 +10050,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-02:2",
+          "id": "lead:2026-12-02:3",
           "day": "2026-12-02",
           "headline": "Orbit Garant Reports Goldflare Share Acquisitions and Corrective Early Warning Filing - TipRanks",
           "source": "TipRanks",
@@ -10049,7 +10058,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:3",
+          "id": "lead:2026-12-02:4",
           "day": "2026-12-02",
           "headline": "Orbit Garant Drilling Inc. Announces Acquisition of Securities of Goldflare Exploration Inc. and Filing of Corrective Early Warning Report - TradingView",
           "source": "TradingView",
@@ -10057,7 +10066,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:4",
+          "id": "lead:2026-12-02:5",
           "day": "2026-12-02",
           "headline": "Pioneer AI Foundry Reports Early Warning Share Acquisition - TipRanks",
           "source": "TipRanks",
@@ -10065,7 +10074,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:5",
+          "id": "lead:2026-12-02:6",
           "day": "2026-12-02",
           "headline": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
           "source": "TradingView",
@@ -10073,7 +10082,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:6",
+          "id": "lead:2026-12-02:7",
           "day": "2026-12-02",
           "headline": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
           "source": "Yahoo! Finance Canada",
@@ -11707,7 +11716,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-01:7",
+          "id": "lead:2026-12-01:8",
           "day": "2026-12-01",
           "headline": "Early Warning Report - PJX Resources Inc. - Investing News Network",
           "source": "Investing News Network",
@@ -12212,10 +12221,10 @@
       "url": "https://marketclerk.com/api/v1/insiders.json?country=CA&days=90&limit=200",
       "count": 0,
       "error": null,
-      "asOf": "2026-12-08T13:31:52.251Z"
+      "asOf": "2026-12-08T23:39:49.861Z"
     },
     "canadaReportedAttribution": "https://marketclerk.com",
-    "canadaDiscoveryUpdated": "2026-12-08T13:31:51.798383+00:00",
+    "canadaDiscoveryUpdated": "2026-12-08T23:39:49.383901+00:00",
     "lastSevenDays": "Includes disclosure days in the previous seven calendar days, not just the current refresh"
   }
 }

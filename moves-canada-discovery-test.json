@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-08T13:31:51.797188+00:00",
+  "testedAt": "2026-12-08T23:39:49.383115+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "items": [
         {
           "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
@@ -20,22 +20,16 @@
           "source": "TradingView"
         },
         {
+          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
           "title": "The Schulich Foundation Reports Amendment to Early Warning Report - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1hFSWpHR29oOVR4Zm9sdmJramtPWTNIZVhLUkszaVJ6eFVhWGdXVmhvZENzNmVZVlUtUHJfQktlS05MNG16WDVSWXNrczVETHRNbVdxQ3g1cFpvdUFjLXZsaEdsaGp4ZmVteWc0LWVRdWdEbzZzTnNBX2psdXdyVE5ia3dSNm5YNjJhT0xiY1JiUjJLVXd3?oc=5",
           "published": "Mon, 07 Dec 2026 03:28:21 GMT",
           "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYThLS003dGxiU1pPbTNVOFFGQmJ0cUtjTGhtb3NsN3ZYd0s5UHA1STlGWk1PcG9ZM3l6MXpXOEViR1BoY3hHclhmeHVrVGlmdElra3g5bXN0YkFGeDRGLTJtMWk4R0k0bTJqdW04OGYyVkpSeGN2Qm4ydHc5ZUUyTUg4cEp4SXNwd0dj?oc=5",
-          "published": "Thu, 03 Dec 2026 21:02:00 GMT",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",
-          "published": "Wed, 02 Dec 2026 16:00:00 GMT",
-          "source": "TradingView"
         },
         {
           "title": "Orbit Garant Reports Goldflare Share Acquisitions and Corrective Early Warning Filing - TipRanks",
@@ -44,9 +38,21 @@
           "source": "TipRanks"
         },
         {
+          "title": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",
+          "published": "Wed, 02 Dec 2026 16:00:00 GMT",
+          "source": "TradingView"
+        },
+        {
           "title": "Schulich Foundation Amends Sherritt Share Report - Wisevoter",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHBkWjliaGR1cmZMYm82dVRycUtNLWgwRnBRd1NhbUVlY2VEc2Q4bmdpZWpXM19GUlo4cGRHV2JjZVNESHNwZGNPTjRZRk5JRWdnS2s1TWgyMlNNV3c1WEhKY1BwVmFZSmNXZUJHbzNMZkdBNTNiSTFKRDdtLUg2UW5OM3BzczdLSWRZclQzYmlKakp5?oc=5",
           "published": "Mon, 07 Dec 2026 03:44:00 GMT",
+          "source": "Wisevoter"
+        },
+        {
+          "title": "Paul Antony Acquires 1,500,000 AutoCanada Shares Through Stock Option Exercise - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZEtBRUZqcjNObVRJNEVISFhHM01sYXE2OWQ3UUFzS3NVQnh5SXItWXd2cDNPMEEyWW5zVURYYTY2c0V1MHZ1UXZDWjlFQ3J4a1J4TVc3NTFRRmswTEtkQ3VGRlVHVy1ibmJWVXZKcmtMLXZJUS12V1BqQXJSSmpTdHMxVnNYd0U?oc=5",
+          "published": "Tue, 08 Dec 2026 22:59:00 GMT",
           "source": "Wisevoter"
         },
         {
@@ -63,9 +69,9 @@
       "count": 3,
       "items": [
         {
-          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSV8zU2VjaGVJWXZZRGlpMnBjMWxSUVdQSXpOZzV4NFNGRWpJSW51NXptSXBkQ09XcjF4aWlWR3VTMzVRUGZIYWJkakJiZDFsWlpLTUFKMHdtdFdySWJrdW9HY2t3Rl90Q0sxTXkzWnlCR0pKREdEd1dsVDl1NXdQWkxTcFY2dXNGUlZQUWl4QQ?oc=5",
-          "published": "Wed, 02 Dec 2026 13:49:00 GMT",
+          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -75,18 +81,24 @@
           "source": "TradingView"
         },
         {
-          "title": "STRYK Brands Corp. Announces Completion of Reverse Takeover and Expected Start of Trading on the CSE Under the Symbol \"STRK\" - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQQ1g4Y3pDSktwQTQ1bFJZMjd0ZTlsZHJfejJKTlRVdXFzR0RLTjJlV1JHamFVZXctRktJZVBvRVlkZDZQLVhCRzlfYi1GcXdfcEpORjJYWFNwTFYwZWFzZ0hONmVQRTZqNkcxbUtUVkpLUGhVdVJMaVZlOHJzdjBvbVAwbmluZFAzbi1HY0lscWdyTWFleXVKTFB6Y0xYV1BEZlVKRm9WbnNabUpRZU5PSzlLdEE4ZDR4NXp3dU9QcFJKdnJOS3kyTk96WDlRNW1SVUowUUkxVmltQ1RjejIwcW5ZUXJKNXZIWDIwUl9fMlZDcklNRkNxT19Kel9JVnFBcUF2QXdxOVpZN0t4YkxmTk42Y21XVFJyQWdYSGZWMkIyT2tWVG1WSGxn?oc=5",
-          "published": "Tue, 01 Dec 2026 22:40:11 GMT",
-          "source": "The Globe and Mail"
+          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSV8zU2VjaGVJWXZZRGlpMnBjMWxSUVdQSXpOZzV4NFNGRWpJSW51NXptSXBkQ09XcjF4aWlWR3VTMzVRUGZIYWJkakJiZDFsWlpLTUFKMHdtdFdySWJrdW9HY2t3Rl90Q0sxTXkzWnlCR0pKREdEd1dsVDl1NXdQWkxTcFY2dXNGUlZQUWl4QQ?oc=5",
+          "published": "Wed, 02 Dec 2026 13:49:00 GMT",
+          "source": "Yahoo! Finance Canada"
         }
       ]
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "items": [
+        {
+          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
         {
           "title": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",

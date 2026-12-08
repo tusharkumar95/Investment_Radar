@@ -1,9 +1,18 @@
 {
-  "updated": "2026-12-08T13:31:51.844683+00:00",
-  "candidateCount": 19,
-  "needsReview": 18,
+  "updated": "2026-12-08T23:39:49.412104+00:00",
+  "candidateCount": 20,
+  "needsReview": 19,
   "possibleDuplicates": 1,
   "records": [
+    {
+      "headline": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+      "published": "Tue, 08 Dec 2026 13:40:00 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
     {
       "headline": "The Schulich Foundation Reports Amendment to Early Warning Report - Yahoo! Finance Canada",
       "published": "Mon, 07 Dec 2026 03:28:21 GMT",
