@@ -1,16 +1,16 @@
 {
-  "testedAt": "2026-12-09T05:58:34.195309+00:00",
+  "testedAt": "2026-12-09T15:12:52.073439+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 10,
       "items": [
         {
-          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSV8zU2VjaGVJWXZZRGlpMnBjMWxSUVdQSXpOZzV4NFNGRWpJSW51NXptSXBkQ09XcjF4aWlWR3VTMzVRUGZIYWJkakJiZDFsWlpLTUFKMHdtdFdySWJrdW9HY2t3Rl90Q0sxTXkzWnlCR0pKREdEd1dsVDl1NXdQWkxTcFY2dXNGUlZQUWl4QQ?oc=5",
-          "published": "Wed, 02 Dec 2026 13:49:00 GMT",
+          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -20,9 +20,9 @@
           "source": "TradingView"
         },
         {
-          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
-          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
+          "title": "The Schulich Foundation Reports Amendment to Early Warning Report - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTTNWU3EwRjUwWjFIdTViZlE2MGRLRDNXZEZ1cUlTcUZzQ1EyT1VvNkRNSERsQlB6aldoMEJkSmk2TDl0MjhjR0VpV1dPeGlKT1BkNEllTkxnX0YyM0FjMTBGRklRMGpHV0Rva0ppaHNrd2xrcHE3WXZMVzRBbmtxRVJybTc5eUZQbjdDOFBuRU9nay1GLWVz?oc=5",
+          "published": "Mon, 07 Dec 2026 03:28:21 GMT",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -32,9 +32,21 @@
           "source": "TipRanks"
         },
         {
+          "title": "Early Warning Notice Regarding NOA Lithium Brines Inc. - Clean Elements Announces Decrease in Holdings of Common Shares And Exercise of Certain Warrants of NOA Lithium Brines - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWXkyTGxrbTl0ODJvUWI2aGxYcEZyNFoxSFQzLU9MRWJGOTJGVGt6QS1MQjJKUEY5U0JCSkNIX0hfa1JZMUFmem5hY2FKTVNGZ3ZPcUgtNWNvLS0tZjlsQkVFMjlrVUZtenY0TVZrSnNQZkV5QmdVc3FsbmZXRE0xemtrNGVRR0piTHdj?oc=5",
+          "published": "Wed, 02 Dec 2026 23:14:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
           "title": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",
           "published": "Wed, 02 Dec 2026 16:00:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Sama Resources Inc. Provides an Update on the Previously Announced Proposed Acquisition of the Azegour Project and Name Change - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVWFVLVdmY1dpeGpiamlwbXQ4WXo2MGlmbzBkRjNkRUlhT0oxNHNueXg0MXZCYlM2NS1QRlVsVFJHdEZKbTZ4cDhoaGlBbGYyTU1xZkRPUWRLZm1rR0lmdW5DWWh4elZ1YWZKbTl6UklRWUo5YXNXOWtFbmRiNkdheXl6aGR5SG1KV2tCVEs3ZkhzRUJCQ0tqbzRPQmlQRWt3VEEwVUwxd1hLUE5Qa2Zja3VZUUZYcE5qRjFfT1U4VmwtODd2ZDZ2dFhxbUVXaEhhU2xaMnFPc1dtTkNEVWNTYWdTdjVBTXVmNHBLTnlnNVYxaGdocHBrbmNNWG5zM3ZwOWUzTFVhZ1YwaTRNYVJnUGxSRV9ZQTg?oc=5",
+          "published": "Mon, 07 Dec 2026 12:00:00 GMT",
           "source": "TradingView"
         },
         {
@@ -60,18 +72,12 @@
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
           "published": "Tue, 08 Dec 2026 13:40:00 GMT",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSV8zU2VjaGVJWXZZRGlpMnBjMWxSUVdQSXpOZzV4NFNGRWpJSW51NXptSXBkQ09XcjF4aWlWR3VTMzVRUGZIYWJkakJiZDFsWlpLTUFKMHdtdFdySWJrdW9HY2t3Rl90Q0sxTXkzWnlCR0pKREdEd1dsVDl1NXdQWkxTcFY2dXNGUlZQUWl4QQ?oc=5",
-          "published": "Wed, 02 Dec 2026 13:49:00 GMT",
           "source": "Yahoo! Finance Canada"
         }
       ]
@@ -79,7 +85,7 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "items": [
         {
           "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
@@ -92,6 +98,12 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGdEQk01bWN3QXBOV0U2Zk5jM0RZcDFlUkFXR2hmSko0bXJTWmNqelJUOEsyUzlyUGVFTXFXNHo4U1RET1kxY2FGSG9uYUl2VzFRdklwelEtVVNmanlwalNyNVB4bmx4Z19lN2lxejlRZEJvemR5U280U2ZYamItNm9Ed2doRy13T2dfU1RGS3dkR3ltY2thNzVCX1g4bVlROEpDQlhvSy01OGkwbDlGYUpn?oc=5",
           "published": "Wed, 02 Dec 2026 16:00:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "ProStar Announces Upsize and Closing of Secured Convertible Debenture Financing - The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc200bjhITlY2aUc4THVnNmw5WjVQZ3h6ZFJ1RmlhX09XeXpmTkdqQUhJZTdOMTg3MTlFZXBmS29LZmRmSmFDcHVpVXl6cVdnWXU1ZldOd3k4eXpsLVV6UFVJc2c0TVRqd3BoWkRoaE1mYTJSRVdUNl82MzQ1ZEdndEZyaHlGX25vbV9fZFUzZWtBalVqNzZKSWV3V0JRT1ZMNGpXSTY4OGZMZmd3bFF0SzBOa01EbXBKdW05WGdKY05YS2tRc2VSNTM1M2U1UVY4THBpa3JlS0JiTF9ncXdYR2NpblNTWnNi0gHuAUFVX3lxTE9qc2pCclVPMmFod2R6X3JWV0syZjVlbXVvWGtMTThzbGxkTXF6SFh1VWpCamlXeExNa2VaSG9MS204NGhhOVJ1cnBpSDF2VHRJNUotN0MxNlZEQ0lmRWJkVjJqQnVtSjRrTk5vS0RLNS1lVVNWc3NJa0JHeDNZX09vSEZvcThTaWFaZTNIbGtacldvNzdEWDRVUnduNWNEeml4cXpSTTk1ZFY5YWxBeGZBQUVpZndTbTAzdUJ5VEY4aWxXaF9LVVpxWmpRWkJkc1ZPVWkwOWZ5UVdjX0hNdGJfVWJOZ3N5T3ZTemxpLUE?oc=5",
+          "published": "Wed, 09 Dec 2026 13:25:29 GMT",
+          "source": "The Manila Times"
         },
         {
           "title": "SOL Strategies Announces Amendment to Houdini Closing Notes; Extends Payment Schedule and Reduces Annual Interest Rate - TradingView",
