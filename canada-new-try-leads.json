@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T23:55:43.155162+00:00",
+  "updated": "2026-12-09T02:26:15.260238+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -761,61 +761,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Pan American Silver: Early Warning News Release    Finviz "
-    },
-    {
-      "id": "lead:f64f6444738a7c6859",
-      "title": "Invivyd Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
-      "date": "2026-11-03",
-      "url": "https://www.globenewswire.com/news-release/2026/11/03/3394082/0/en/invivyd-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " NEW HAVEN, Conn., Nov.  03, 2026  (GLOBE NEWSWIRE) -- Invivyd, Inc. (Nasdaq: IVVD) today announced that on November 1, 2026, Invivyd granted seven newly hired non-executive employees options to purchase an aggregate of 175,000 shares of its common stock, each as a material inducement for each emplo"
-    },
-    {
-      "id": "lead:b265f904b0eca825ad",
-      "title": "Aecon Completes Purchase of Preferred Shares of Aecon Utilities",
-      "date": "2026-11-03",
-      "url": "https://www.globenewswire.com/news-release/2026/11/03/3394663/0/en/aecon-completes-purchase-of-preferred-shares-of-aecon-utilities.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " TORONTO, Nov.  03, 2026  (GLOBE NEWSWIRE) -- Aecon Group Inc. (TSX: ARE) (“Aecon”) announced today the closing of the previously disclosed agreement to purchase all the outstanding Preferred Shares of Aecon Utilities for $320 million in cash. The purchase was funded from available cash on hand. "
-    },
-    {
-      "id": "lead:5ff03ce8d4ee3051a3",
-      "title": "Nov 03, 2026, 17:15 ET \n                        Euromax Announces Proposed Private Placement\n                       \n                       Euromax Resources Ltd. (TSXV: EOX): (\"Euromax\" or the \"Company\"), announces today a non-brokered private placement of up",
-      "date": "2026-11-03",
-      "url": "https://www.newswire.ca/news-releases/euromax-announces-proposed-private-placement-864723810.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:49074401ff9ca1b1b1",
-      "title": "Pan American Silver: Early Warning News Release - Business Wire",
-      "date": "2026-11-03",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFJLdXdCRExXN3FyN3ZPandlSHBWZFZGMTA2WnphUGdudm5CUS02R01jR3FxV3lJVGZkcXBVT2NHSGRIWVhONTRHTHhyby1BRUNrZVhZYWpPZWtPbU5pcmJ5SEdMNzZMOVI4UFZ1OXlUTlU4MUZTNm1uWU1CRmhLdlNaZUttbnk4SGhQcXRoazZNc2hYcWNSYUtZaWxHRTR2ZnNLWGRR",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Pan American Silver: Early Warning News Release    Business Wire "
-    },
-    {
-      "id": "lead:1b2b2c1da3abf2e321",
-      "title": "Subsea 7 S.A. Notification of major holding",
-      "date": "2026-11-03",
-      "url": "https://www.globenewswire.com/news-release/2026/11/03/3394566/0/en/subsea-7-s-a-notification-of-major-holding.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Subsea 7 S.A. has received notification of transactions in its shares by a major shareholder. Please see the attachment for details. This information is pursuant to the EU Market Abuse Regulation and subject to the disclosure requirements pursuant to Section 5-12 of the Norwegian Securities Trading"
     }
   ],
   "usFilings": [],
@@ -838,8 +783,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
-      "relevant": 5
+      "items": 6,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -862,7 +807,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 4,
+      "items": 3,
       "relevant": 2
     },
     {
@@ -924,9 +869,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 74,
+    "leadCount": 69,
     "usFilingCount": 0,
-    "needsReview": 74
+    "needsReview": 69
   },
   "officialSources": [
     {
