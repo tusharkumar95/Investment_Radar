@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-09T00:55:21.045867+00:00",
+  "testedAt": "2026-12-09T05:58:34.195309+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -14,16 +14,16 @@
           "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
-          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
           "title": "Orbit Garant Drilling Inc. Announces Acquisition of Securities of Goldflare Exploration Inc. and Filing of Corrective Early Warning Report - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd3VON0hQVEU3U0JRSF9kR0hqUmg0UUxLbE1MUGhVQlNJY0hEZW9scHNORFNIM2hCSmRzc2YySzJ2S3lSRF9fUWJHdFA5eDF0MmRPRWVCaExKMnNwcUpzNkRMUE9yVm91NjVsSkZ6YnFyUHVWa1k5a25VVDhwR1JnOFZvWnFLYXhBc0Yyd2lKNzN0dFNJLXJfRVVoTWRlMXhIZ1FBQXJZakdHbFJQRURqZWhRNndCTTV0MXNzSVg5MjUtQTY0Y2lKWXBvbEdMUTdPUFcyMHd6b3VpOGpyYjItaEUtaHdRY25ncUVZeTg3YUpCRV85RkZkNWlXN3lkME5HTG4yUGJLNHM1VFp3WmF5QVh0enVNYmw1MmE0Q3VDclN0R2c?oc=5",
           "published": "Wed, 02 Dec 2026 22:30:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
+          "source": "Yahoo! Finance Canada"
         },
         {
           "title": "Orbit Garant Reports Goldflare Share Acquisitions and Corrective Early Warning Filing - TipRanks",
@@ -60,19 +60,13 @@
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "items": [
         {
           "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
           "published": "Tue, 08 Dec 2026 13:40:00 GMT",
           "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Alan Brimacombe Announces Acquisition of Common Shares of Valkea Resources Corp. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm9wTHhKT0NrTU9Zc3JMZ1NZeHZlak4xR1FlZ0xYb0NvZkN1M2dQNXpEV0ZoendCci1ObTcwZ1hyMDNzMzdZZmZmaUQ5RFZ4R3Y2SmRScWo5SzN4dE9yWHgzRThnaHFMT3Q2MmZzMlBKUjFleWgwWm5WTW9FNm9ZMmMxdlpzbXJoYWczWUx1LTc1SHFUakZRNUZ2X2o3MGRIU1dEUE5TdVpkRzJjYVJ4d3FZUEZvbWxoMEFfamZrWXZTTUNOcEpta2pHa29PZkNKa3Fiel9HRjdxZw?oc=5",
-          "published": "Wed, 02 Dec 2026 04:22:00 GMT",
-          "source": "TradingView"
         },
         {
           "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
