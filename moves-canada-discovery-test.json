@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-10T09:51:57.694905+00:00",
+  "testedAt": "2026-12-10T17:04:39.025524+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "items": [
         {
           "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
@@ -42,6 +42,12 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzJqdWxCSVZiTlZ6b0ZOWDd5c2RGRGpDSVRuMVVuTWNQWWNta0laaURUUko2MkNzeEZKczdDUW5PN1pDOHlxaEZtNW5HY2R4SkJTbTdhWUQ4ZTc5SV93bm1GOVhUbS0yQWZBMXFOanJpU2djUXVKSVJmU25MUWxVTUd4YTBDN2ZjWDBJeC1IbU9rM1U2OU9xZW1ycXhXTnVZZTEtN1pmUEVOaGh2dXc2U2F1NA?oc=5",
           "published": "Wed, 09 Dec 2026 09:05:24 GMT",
           "source": "scanx.trade"
+        },
+        {
+          "title": "Bleichroeder Announces Acquisition of Common Shares of Conavi Medical Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejgxOFR1emdWS3V0Y0czb3RUSzd5c3Y4M3psaUFMbjA0UmJyN0ZtbU5LdjFrdU05UkZNMktpWGFGNmhXa09yNlF6UWJ5RzFYS2JFNjhacEQzQzZxem4xb2NZTk5NakM1Q0xvcjNiUGhTNG03d3ROcW04czBocEV0QnFCUFhqUTVZQUhQRlN3TnJRTjRZZ0o5T0pfRjNEdw?oc=5",
+          "published": "Wed, 09 Dec 2026 12:30:00 GMT",
+          "source": "Yahoo! Finance Canada"
         },
         {
           "title": "Schulich Foundation Amends Sherritt Share Report - Wisevoter",
@@ -88,9 +94,9 @@
           "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "SOL Strategies Announces Amendment to Houdini Closing Notes; Extends Payment Schedule and Reduces Annual Interest Rate - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTUh5eTRMN1JPS0ZZNllQQ0NsdVdzU0d6b3ZqRFg5aDFLTXNGMEpfTnhQa29xTXBadHZuYzBscmRfTTNIcGpyMDhOVlNPU0tucnVnamNhR3Y5ZEdLNldFTU94eHpCSFVXMFNnVngwd1lQRTZ5WV9YN3FsSWZFMDJVamtxcDc5LUdjX05kUlFySkNlRS1qanAwR0Z5SlVibW5pSDdSbk1nRHhNel9XVExxaVp2TTZoUHVreUNVeW44djIwZXBlQVZVWWszN091Skdibk1saUlkYnlRMTBpTmxtOVhNTk5qNGw3QXdRSXYzWDdnVHFBQnBLQ1E4MzhsZTZld3BqaGdaQk9fQ0d2?oc=5",
-          "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+          "title": "APOTEX HEALTH CORP. ANNOUNCES APPROXIMATELY $653 MILLION BOUGHT DEAL SECONDARY OFFERING AND CONCURRENT BLOCK TRADE - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVWxDLUI4TThPT0cyTDdDQWMxdERIeEJpVHcwNjFHXzl3Y3FCbFBhc1NhUmlkZk9malo1T3p3dDg0REJ4d0pzM2NRWHZ4R2JtMEMzZFhKbEpFZ283Q1JkeUpWVmVZMWpCVkEyWUM3S1lJLWFUTDB3cFFBdDQzNTJoS2J6dkl1M0xTY0NRRTJ5X0d1ckNuRGVNUVp6S1k1c0JfcTB4RWJ3QjFFLWU1eE1LQm01a2ZDdGY2blZNNHZJUVBSNEJBbnBMeElkWXFndG5kRjBoN3hHOVZfVFhFcVZQUW5IWHVVVElEOUFyeHVMWFM4ek5laDlIZDhKdEQxQmFJODI4?oc=5",
+          "published": "Mon, 07 Dec 2026 21:15:00 GMT",
           "source": "TradingView"
         },
         {
@@ -100,10 +106,10 @@
           "source": "The Manila Times"
         },
         {
-          "title": "APOTEX HEALTH CORP. ANNOUNCES APPROXIMATELY $653 MILLION BOUGHT DEAL SECONDARY OFFERING AND CONCURRENT BLOCK TRADE - Lelezard",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ1daRTNYVUdxVDZGR0hOOFZOQktnNG9jZ0R0MTJ4MU5lNC1aZVRVZ1R2UGU0ZW0taGJzR2tKTzNqcG9BajA4SG05ZWI5Y2g5SWFVT19acmdLaHRoeHhQMmVUcWJpZzh5M2VDa19heTFrY3A4R2o2UDF6Vy1JUG5lN3VwWWJZY2o3Z18wRXJZQl9oUHVUeHBmakNaQWpSb2NlR3J5UEhpT0tQM2NzaTFTMFJkZF9PaGlneGN2cWhZYkViLW5CVjZaeGJrb2pqdlBXUEE?oc=5",
-          "published": "Mon, 07 Dec 2026 23:59:02 GMT",
-          "source": "Lelezard"
+          "title": "SOL Strategies Announces Amendment to Houdini Closing Notes; Extends Payment Schedule and Reduces Annual Interest Rate - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTUh5eTRMN1JPS0ZZNllQQ0NsdVdzU0d6b3ZqRFg5aDFLTXNGMEpfTnhQa29xTXBadHZuYzBscmRfTTNIcGpyMDhOVlNPU0tucnVnamNhR3Y5ZEdLNldFTU94eHpCSFVXMFNnVngwd1lQRTZ5WV9YN3FsSWZFMDJVamtxcDc5LUdjX05kUlFySkNlRS1qanAwR0Z5SlVibW5pSDdSbk1nRHhNel9XVExxaVp2TTZoUHVreUNVeW44djIwZXBlQVZVWWszN091Skdibk1saUlkYnlRMTBpTmxtOVhNTk5qNGw3QXdRSXYzWDdnVHFBQnBLQ1E4MzhsZTZld3BqaGdaQk9fQ0d2?oc=5",
+          "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+          "source": "TradingView"
         },
         {
           "title": "Bragg Gaming Group Announces up to US$3.0 Million Financing Led by Chair Matt Davey - Business Wire",
