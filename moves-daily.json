@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T15:12:52.772604+00:00",
+  "updated": "2026-12-10T03:25:38.452242+00:00",
   "retentionDays": 7,
   "dates": [
     "2026-12-09",
@@ -7820,7 +7820,16 @@
       ],
       "canada": [],
       "canadaReported": [],
-      "canadaLeads": [],
+      "canadaLeads": [
+        {
+          "id": "lead:2026-12-04:2",
+          "day": "2026-12-04",
+          "headline": "Seymour Schulich Files Early Warning Report - The Globe and Mail",
+          "source": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEVMUWpXR2dONzhhZUltbGpzM1FRRXRqbEM5Z0h4WVRnT2xwVUZEcm00aWlrU3c2azF6MGQ3UzVCNDNpeEZjenF2aVlCMjlDQ2dCN05mTHNYaWpYYnFxZGNuOTRZOEVLanYxR0thbmh2bFNaVVpvenZqamlIX2tHZTVadExRUUd6MmxkdUFuTm02WXFyX3owWDB2QVQ4Q3B5Z3VVUDUyOWJxZUJSQ3ZubDVOMDlRUEhfbmFmQnhpRVlOQQ?oc=5",
+          "verification": "Unverified — open original filing before acting"
+        }
+      ],
       "alerts": [
         {
           "id": "2026-12-04:India:AIRPRO",
@@ -9447,7 +9456,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-03:2",
+          "id": "lead:2026-12-03:3",
           "day": "2026-12-03",
           "headline": "HARTREE PARTNERS, LP PROVIDES EARLY WARNING DISCLOSURE WITH RESPECT TO SECURITIES OF LOTUS CREEK EXPLORATION INC. - Yahoo! Finance Canada",
           "source": "Yahoo! Finance Canada",
@@ -12816,7 +12825,7 @@
       "canadaReported": [],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-02:3",
+          "id": "lead:2026-12-02:4",
           "day": "2026-12-02",
           "headline": "Early Warning Notice Regarding NOA Lithium Brines Inc. - Clean Elements Announces Decrease in Holdings of Common Shares And Exercise of Certain Warrants of NOA Lithium Brines - Yahoo! Finance Canada",
           "source": "Yahoo! Finance Canada",
@@ -12824,7 +12833,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:4",
+          "id": "lead:2026-12-02:5",
           "day": "2026-12-02",
           "headline": "Orbit Garant Reports Goldflare Share Acquisitions and Corrective Early Warning Filing - TipRanks",
           "source": "TipRanks",
@@ -12832,7 +12841,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:5",
+          "id": "lead:2026-12-02:6",
           "day": "2026-12-02",
           "headline": "Orbit Garant Drilling Inc. Announces Acquisition of Securities of Goldflare Exploration Inc. and Filing of Corrective Early Warning Report - TradingView",
           "source": "TradingView",
@@ -12840,7 +12849,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:6",
+          "id": "lead:2026-12-02:7",
           "day": "2026-12-02",
           "headline": "Pioneer AI Foundry Reports Early Warning Share Acquisition - TipRanks",
           "source": "TipRanks",
@@ -12848,7 +12857,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:7",
+          "id": "lead:2026-12-02:8",
           "day": "2026-12-02",
           "headline": "Pioneer AI Foundry Announces Early Warning Report - TradingView",
           "source": "TradingView",
@@ -12856,7 +12865,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-02:8",
+          "id": "lead:2026-12-02:9",
           "day": "2026-12-02",
           "headline": "Early Warning Press Release Regarding Acquisition of Common Shares in Elemental Royalty Corporation by Tether International, S.A. de C.V. - Yahoo! Finance Canada",
           "source": "Yahoo! Finance Canada",
@@ -13378,10 +13387,10 @@
       "url": "https://marketclerk.com/api/v1/insiders.json?country=CA&days=90&limit=200",
       "count": 0,
       "error": null,
-      "asOf": "2026-12-09T15:12:52.437Z"
+      "asOf": "2026-12-10T03:25:37.420Z"
     },
     "canadaReportedAttribution": "https://marketclerk.com",
-    "canadaDiscoveryUpdated": "2026-12-09T15:12:52.074150+00:00",
+    "canadaDiscoveryUpdated": "2026-12-10T03:25:37.064397+00:00",
     "lastSevenDays": "Includes disclosure days in the previous seven calendar days, not just the current refresh"
   }
 }
