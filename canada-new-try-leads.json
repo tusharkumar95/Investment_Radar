@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T03:57:38.287200+00:00",
+  "updated": "2026-12-10T06:42:53.346544+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -167,6 +167,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Seymour Schulich Files Early Warning Reports    The Globe and Mail "
+    },
+    {
+      "id": "lead:b68226d4ed7c10e192",
+      "title": "Mundoro Closes Equity Investment by Centerra Gold - Yahoo Finance",
+      "date": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQkVrcVlyWHgyM0hfdk5FTGdMY3JZaVhybFdhbFlONTdic3d6UGlYZkl4MzdsSm1JNHdQZDdROURzeFF5QVV3N2hKUnVaWWxGZ2JiRVljc1ZaYjk5RWc3VVRCTHZXMUxLdTJCb2lPTWZWaDR6OXRLNUhVMXpvYzFsLVJDRlZ6OFRrdDdzT19KbGFoXzgyNDlMa01Jb0NpN3dMMGstOFA2cV8yUQ",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Mundoro Closes Equity Investment by Centerra Gold    Yahoo Finance "
     },
     {
       "id": "lead:b25a667e9529a61849",
@@ -783,8 +794,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
-      "relevant": 6
+      "items": 9,
+      "relevant": 7
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -869,9 +880,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 69,
+    "leadCount": 70,
     "usFilingCount": 0,
-    "needsReview": 69
+    "needsReview": 70
   },
   "officialSources": [
     {
