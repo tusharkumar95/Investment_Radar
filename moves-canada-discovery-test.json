@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-10T03:25:37.063697+00:00",
+  "testedAt": "2026-12-10T05:12:20.091929+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -32,16 +32,16 @@
           "source": "TradingView"
         },
         {
-          "title": "Paul Antony raises AutoCanada stake to 14.73% after share acquisition - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzJqdWxCSVZiTlZ6b0ZOWDd5c2RGRGpDSVRuMVVuTWNQWWNta0laaURUUko2MkNzeEZKczdDUW5PN1pDOHlxaEZtNW5HY2R4SkJTbTdhWUQ4ZTc5SV93bm1GOVhUbS0yQWZBMXFOanJpU2djUXVKSVJmU25MUWxVTUd4YTBDN2ZjWDBJeC1IbU9rM1U2OU9xZW1ycXhXTnVZZTEtN1pmUEVOaGh2dXc2U2F1NA?oc=5",
-          "published": "Wed, 09 Dec 2026 09:05:24 GMT",
-          "source": "scanx.trade"
-        },
-        {
           "title": "Bleichroeder Announces Acquisition of Common Shares of Conavi Medical Corp. - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejgxOFR1emdWS3V0Y0czb3RUSzd5c3Y4M3psaUFMbjA0UmJyN0ZtbU5LdjFrdU05UkZNMktpWGFGNmhXa09yNlF6UWJ5RzFYS2JFNjhacEQzQzZxem4xb2NZTk5NakM1Q0xvcjNiUGhTNG03d3ROcW04czBocEV0QnFCUFhqUTVZQUhQRlN3TnJRTjRZZ0o5T0pfRjNEdw?oc=5",
           "published": "Wed, 09 Dec 2026 12:30:00 GMT",
           "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Paul Antony raises AutoCanada stake to 14.73% after share acquisition - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzJqdWxCSVZiTlZ6b0ZOWDd5c2RGRGpDSVRuMVVuTWNQWWNta0laaURUUko2MkNzeEZKczdDUW5PN1pDOHlxaEZtNW5HY2R4SkJTbTdhWUQ4ZTc5SV93bm1GOVhUbS0yQWZBMXFOanJpU2djUXVKSVJmU25MUWxVTUd4YTBDN2ZjWDBJeC1IbU9rM1U2OU9xZW1ycXhXTnVZZTEtN1pmUEVOaGh2dXc2U2F1NA?oc=5",
+          "published": "Wed, 09 Dec 2026 09:05:24 GMT",
+          "source": "scanx.trade"
         },
         {
           "title": "Schulich Foundation Amends Sherritt Share Report - Wisevoter",
@@ -78,40 +78,8 @@
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": true,
-      "count": 5,
-      "items": [
-        {
-          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
-          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "SOL Strategies Announces Amendment to Houdini Closing Notes; Extends Payment Schedule and Reduces Annual Interest Rate - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTUh5eTRMN1JPS0ZZNllQQ0NsdVdzU0d6b3ZqRFg5aDFLTXNGMEpfTnhQa29xTXBadHZuYzBscmRfTTNIcGpyMDhOVlNPU0tucnVnamNhR3Y5ZEdLNldFTU94eHpCSFVXMFNnVngwd1lQRTZ5WV9YN3FsSWZFMDJVamtxcDc5LUdjX05kUlFySkNlRS1qanAwR0Z5SlVibW5pSDdSbk1nRHhNel9XVExxaVp2TTZoUHVreUNVeW44djIwZXBlQVZVWWszN091Skdibk1saUlkYnlRMTBpTmxtOVhNTk5qNGw3QXdRSXYzWDdnVHFBQnBLQ1E4MzhsZTZld3BqaGdaQk9fQ0d2?oc=5",
-          "published": "Mon, 07 Dec 2026 13:30:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "ProStar Announces Upsize and Closing of Secured Convertible Debenture Financing - The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc200bjhITlY2aUc4THVnNmw5WjVQZ3h6ZFJ1RmlhX09XeXpmTkdqQUhJZTdOMTg3MTlFZXBmS29LZmRmSmFDcHVpVXl6cVdnWXU1ZldOd3k4eXpsLVV6UFVJc2c0TVRqd3BoWkRoaE1mYTJSRVdUNl82MzQ1ZEdndEZyaHlGX25vbV9fZFUzZWtBalVqNzZKSWV3V0JRT1ZMNGpXSTY4OGZMZmd3bFF0SzBOa01EbXBKdW05WGdKY05YS2tRc2VSNTM1M2U1UVY4THBpa3JlS0JiTF9ncXdYR2NpblNTWnNi0gHuAUFVX3lxTE9qc2pCclVPMmFod2R6X3JWV0syZjVlbXVvWGtMTThzbGxkTXF6SFh1VWpCamlXeExNa2VaSG9MS204NGhhOVJ1cnBpSDF2VHRJNUotN0MxNlZEQ0lmRWJkVjJqQnVtSjRrTk5vS0RLNS1lVVNWc3NJa0JHeDNZX09vSEZvcThTaWFaZTNIbGtacldvNzdEWDRVUnduNWNEeml4cXpSTTk1ZFY5YWxBeGZBQUVpZndTbTAzdUJ5VEY4aWxXaF9LVVpxWmpRWkJkc1ZPVWkwOWZ5UVdjX0hNdGJfVWJOZ3N5T3ZTemxpLUE?oc=5",
-          "published": "Wed, 09 Dec 2026 13:25:29 GMT",
-          "source": "The Manila Times"
-        },
-        {
-          "title": "APOTEX HEALTH CORP. ANNOUNCES APPROXIMATELY $653 MILLION BOUGHT DEAL SECONDARY OFFERING AND CONCURRENT BLOCK TRADE - Lelezard",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ1daRTNYVUdxVDZGR0hOOFZOQktnNG9jZ0R0MTJ4MU5lNC1aZVRVZ1R2UGU0ZW0taGJzR2tKTzNqcG9BajA4SG05ZWI5Y2g5SWFVT19acmdLaHRoeHhQMmVUcWJpZzh5M2VDa19heTFrY3A4R2o2UDF6Vy1JUG5lN3VwWWJZY2o3Z18wRXJZQl9oUHVUeHBmakNaQWpSb2NlR3J5UEhpT0tQM2NzaTFTMFJkZF9PaGlneGN2cWhZYkViLW5CVjZaeGJrb2pqdlBXUEE?oc=5",
-          "published": "Mon, 07 Dec 2026 23:59:02 GMT",
-          "source": "Lelezard"
-        },
-        {
-          "title": "Bragg Gaming Group Announces up to US$3.0 Million Financing Led by Chair Matt Davey - Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM0tUMV9EVUgtbkxiOXJnaExnZkRNUVJLNHFnWFQyYm8wNkVGZmhyQlVIREx0SUdlc1RJQXBpeU0zQTJJbDdSYlZWd0dtOUQxM2hpNHVXMy1ZUThlS0hUU01va2FkSjEwM2lfbXFSRUNfNFkxMVRaTE1lbFFYendLelZCOXY3Y25aak5WWk9memQxck04b3ZoOHRCSl8zOGQyT1dEOURXUTZ1Q2tnYUdnQnh2a3pEVzJsSkFMd0gtb3VOaG8tMXdwY3luQmxxNGd3Nmp6NXctZ0NzUQ?oc=5",
-          "published": "Fri, 04 Dec 2026 22:10:00 GMT",
-          "source": "Business Wire"
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
