@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-09T07:24:26.295083+00:00",
+  "updated": "2026-12-10T03:57:45.086188+00:00",
   "day": "2026-12-09",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -445,9 +445,9 @@
           "price": 4.03
         }
       ],
-      "lastPrice": 3.7,
-      "lastPriceDate": "2026-12-08",
-      "priceChangePct": -31.35,
+      "lastPrice": 3.79,
+      "lastPriceDate": "2026-12-09",
+      "priceChangePct": -29.68,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": 3.6
         }
       ],
-      "lastPrice": 3.27,
-      "lastPriceDate": "2026-12-08",
-      "priceChangePct": -18.45,
+      "lastPrice": 3.39,
+      "lastPriceDate": "2026-12-09",
+      "priceChangePct": -15.46,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.35,
-      "lastPriceDate": "2026-12-07",
-      "priceChangePct": -3.55,
+      "lastPrice": 4.6,
+      "lastPriceDate": "2026-12-09",
+      "priceChangePct": 2.0,
       "quoteStatus": "Available"
     },
     {
@@ -622,7 +622,7 @@
         }
       ],
       "lastPrice": 0.01,
-      "lastPriceDate": "2026-12-08",
+      "lastPriceDate": "2026-12-09",
       "priceChangePct": -88.89,
       "quoteStatus": "Available"
     },
@@ -666,7 +666,7 @@
         }
       ],
       "lastPrice": 0.05,
-      "lastPriceDate": "2026-12-08",
+      "lastPriceDate": "2026-12-09",
       "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
@@ -710,7 +710,7 @@
         }
       ],
       "lastPrice": 0.05,
-      "lastPriceDate": "2026-12-08",
+      "lastPriceDate": "2026-12-09",
       "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
@@ -754,7 +754,7 @@
         }
       ],
       "lastPrice": 0.6,
-      "lastPriceDate": "2026-12-08",
+      "lastPriceDate": "2026-12-09",
       "priceChangePct": -46.43,
       "quoteStatus": "Available"
     },
@@ -798,7 +798,7 @@
         }
       ],
       "lastPrice": 0.05,
-      "lastPriceDate": "2026-12-08",
+      "lastPriceDate": "2026-12-09",
       "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
@@ -842,7 +842,7 @@
         }
       ],
       "lastPrice": 0.05,
-      "lastPriceDate": "2026-12-08",
+      "lastPriceDate": "2026-12-09",
       "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
@@ -955,7 +955,7 @@
         "Blue Moon Metals Inc."
       ],
       "latestDisclosure": "2026-10-19",
-      "candidateArticles": 26,
+      "candidateArticles": 27,
       "status": "Verified transactions found"
     },
     {
@@ -1043,6 +1043,17 @@
   ],
   "leads": [
     {
+      "id": "lead:88709fcd0916e4ff90",
+      "title": "Paul Antony raises AutoCanada stake to 14.73% after share acquisition - scanx.trade",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzJqdWxCSVZiTlZ6b0ZOWDd5c2RGRGpDSVRuMVVuTWNQWWNta0laaURUUko2MkNzeEZKczdDUW5PN1pDOHlxaEZtNW5HY2R4SkJTbTdhWUQ4ZTc5SV93bm1GOVhUbS0yQWZBMXFOanJpU2djUXVKSVJmU25MUWxVTUd4YTBDN2ZjWDBJeC1IbU9rM1U2OU9xZW1ycXhXTnVZZTEtN1pmUEVOaGh2dXc2U2F1NA",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Paul Antony raises AutoCanada stake to 14.73% after share acquisition    scanx.trade "
+    },
+    {
       "id": "lead:50bccd3dc1e2f373fc",
       "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - Investing News Network",
       "date": "2026-12-08",
@@ -1074,6 +1085,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Toronto Star "
+    },
+    {
+      "id": "lead:2bd34d1c4552220730",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - The Manila Times",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmFXQmFMNWJYcTZYSkNxd20zZzc3RTdPUHJkX2F3MmRSQUVUb2FJVjl1WVI4eFNqX1NPeHBpUUxvZUloaGY4WVRQUm1mbFFVVFAzelNzV1VQLW96bko5X2NvYndrTFFZTWVfem4tMGd5TmZIR0xiWUxKVDFWb0FaVGE0N2F5RkdPZXZBR2ZETnBsYlRQN21BcUNETWEySVdzYTRoaFNrUUlVRUlCM1E2R19wcjZ4eVBXREM0aDlqczdScDlpMDdQVmJCUWJsVVhxaDBz0gHTAUFVX3lxTE9iYVdCYUw1YlhxNlhKQ3F3bTNnNzdFN09QcmRfYXcyZFJBRVRvYUlWOXVZUjh4U2pfU094cGlRTG9lSWhoZjhZVFBSbWZsUVVUUDN6U3NXVVAtb3puSjlfY29id2tMUVlNZV96bi0wZ3lOZkhHTGJZTEpUMVZvQVpUYTQ3YXlGR09ldkFHZkROcGxiVFA3bUFxQ0RNYTJJV3NhNGhoU2tRSVVFSUIzUTZHX3ByNnh5UFdEQzRoOWpzN1JwOWkwN1BWYkJRYmxVWHFoMHM",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    The Manila Times "
     },
     {
       "id": "lead:73511c925c472e3a58",
@@ -1168,6 +1190,17 @@
       "title": "Seymour Schulich Files Early Warning Reports - The Globe and Mail",
       "date": "2026-12-03",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2tDcnFlNlZlSEZxMUg4Y2ZPVkdNd1J3ZW4zV3hWWmlDOTM4NUd5UlVBU3NodkEzcEtNaW5rRGJCZXJtNVB1MGR2dGxHZUZjTlVCT0oxUktRSzcyX2U2ejhxNzRTYkIwcTNaNlVDVE1zanBYWUVoQzMzQl9KMVZha25CVTVkbEhXNWFKOHhEUmhQR0JtUWhtUFNMa09zVW0xaFNSMzZlRDZoOHoxNVpuUjREd1F0NWo0MWtuZUlFdU9LVDhabFRR",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Seymour Schulich Files Early Warning Reports    The Globe and Mail "
+    },
+    {
+      "id": "lead:adf7955a29e46a2745",
+      "title": "Seymour Schulich Files Early Warning Reports - The Globe and Mail",
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnI2Mm42RVNRaEpqazRRSllxSXJkdTFYN19UUnRmZjViR1FQa18tWjVuZmpVNkZQLW9Mbm9BREJ3SDlPWjNRSDJQTHRUc2ZwcTF3UkNZdHdFQ3NBeTFnOXhJU3ZYV2xpTktIdUpWTTVWV2dEbjVBZTEzM2lFNmpJd0dmSi1WUjBfUGk1Q0FnZDNPY21TRWdRNGkwNmJyeW5URGlnQ3piWWdSZzFJODh0QUxnMG4yU2F6dEsxSE9nYkRvaTQ",
       "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
       "type": "Ownership disclosure — review source",
       "reviewStatus": "Needs source verification",
@@ -1767,39 +1800,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:2ce9af25d61a5c5b93",
-      "title": "Nov 04, 2026, 12:30 ET \n                          NiCAN Announces Closing of Non-Brokered Private Placement for Gross Proceeds of $4,050,000\n                         \n                         NiCAN Limited (\"NiCAN\" or the \"Company\") (TSXV: NICN) announces the ",
-      "date": "2026-11-04",
-      "url": "https://www.newswire.ca/news-releases/nican-announces-closing-of-non-brokered-private-placement-for-gross-proceeds-of-4-050-000-859449453.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:22247773e87a45bb1e",
-      "title": "Nov 04, 2026, 03:27 ET \n                          Samsung Electronics Acquires 10.16% Stake in TCL CSOT, Deepening Strategic Alignment and Business Collaboration\n                         \n                         TCL Technology and Samsung Electronics Co., Ltd",
-      "date": "2026-11-04",
-      "url": "https://www.newswire.ca/news-releases/samsung-electronics-acquires-10-16-stake-in-tcl-csot-deepening-strategic-alignment-and-business-collaboration-864158727.html",
-      "discoveredVia": "Canada NewsWire / Acquisitions",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:0b235fe67a70fe4178",
-      "title": "Pan American Silver: Early Warning News Release - Finviz",
-      "date": "2026-11-04",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUh5TVd4NFU2bmZrS0hHR25IRW8xU3VhckRIODlCT0Q0T2pTTm5Fd0ZONWM3M1RWaGUyNTVmY0RYdDRvenVsalZVS0l3Q3Y2eVRYTGpqZ2pmdEI1QVU2MFFLNFdUMzB4QUpLZ0VhYmlraVZtOFRpWEVBUUczc1RMUjRZTQ",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Pan American Silver: Early Warning News Release    Finviz "
     }
   ],
   "usFilings": [],
@@ -1822,8 +1822,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 6,
-      "relevant": 4
+      "items": 8,
+      "relevant": 6
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1846,7 +1846,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 3,
+      "items": 4,
       "relevant": 2
     },
     {
