@@ -2,6 +2,69 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-11:India:SHADOWFAX",
+      "day": "2026-12-11",
+      "market": "India",
+      "symbol": "SHADOWFAX",
+      "company": "Shadowfax Technologies L",
+      "buyers": 2,
+      "investors": [
+        "AMERICAN FUNDS INSURANCE SERIES GLOBAL SMALL CAPITALIZATION FUND",
+        "SMALLCAP WORLD FUND INC"
+      ],
+      "value": 654971432.4,
+      "currency": "INR",
+      "disclosedAvgPrice": 300.4,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-11T18:29:28.237400+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-11:India:SBTAPES",
+      "day": "2026-12-11",
+      "market": "India",
+      "symbol": "SBTAPES",
+      "company": "Shree Balajee Tapes N P L",
+      "buyers": 5,
+      "investors": [
+        "ATUL GARG",
+        "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+        "RG HUF",
+        "THE RAAVI SAMRIDDHI TRUST",
+        "UDITI MURARKA"
+      ],
+      "value": 117332544.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 114.272,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-11T18:29:28.237400+00:00",
+      "firstBuyerCount": 5,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-11:India:AFIL",
+      "day": "2026-12-11",
+      "market": "India",
+      "symbol": "AFIL",
+      "company": "Akme Fintrade (India) Ltd",
+      "buyers": 2,
+      "investors": [
+        "ARIHANT CAPITAL MARKETS LIMITED",
+        "SUBHASH PHOOTARMAL RATHOD"
+      ],
+      "value": 52489171.11,
+      "currency": "INR",
+      "disclosedAvgPrice": 9.665,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-11T18:29:28.237400+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-10:India:MPHASIS",
       "day": "2026-12-10",
       "market": "India",
@@ -2877,9 +2940,15 @@
     "India:MPHASIS": {
       "2026-12-10": 2459.0,
       "2026-12-11": 2401.0
+    },
+    "India:AFIL": {
+      "2026-12-11": 9.57
+    },
+    "India:SHADOWFAX": {
+      "2026-12-11": 323.1
     }
   },
-  "updatedAt": "2026-12-11T10:59:59.248442+00:00",
+  "updatedAt": "2026-12-11T18:29:28.237400+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -2929,9 +2998,11 @@
     "India:DOLLEX": "DOLLEX.NS",
     "India:MATANGI": "MATANGI.NS",
     "India:SHILPAMED": "SHILPAMED.NS",
-    "India:MPHASIS": "MPHASIS.NS"
+    "India:MPHASIS": "MPHASIS.NS",
+    "India:AFIL": "AFIL.NS",
+    "India:SHADOWFAX": "SHADOWFAX.NS"
   },
-  "quotesUpdatedAt": "2026-12-11T11:00:09.022309+00:00",
+  "quotesUpdatedAt": "2026-12-11T18:29:44.391349+00:00",
   "quoteFailures": [
     "India:AIRPRO",
     "India:AJPACK",
@@ -2943,6 +3014,7 @@
     "India:LAMOSAIC",
     "India:MAXENGS",
     "India:RKFAL",
+    "India:SBTAPES",
     "India:SHREESIDHI",
     "India:VALUE360",
     "India:VPFL",
