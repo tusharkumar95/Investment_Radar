@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T06:25:37.976422+00:00",
+  "updated": "2026-12-11T08:25:18.708811+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -785,7 +785,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 4,
+      "items": 3,
       "relevant": 2
     },
     {

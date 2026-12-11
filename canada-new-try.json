@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-11T06:25:44.929371+00:00",
+  "updated": "2026-12-11T08:25:26.628863+00:00",
   "day": "2026-12-11",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -1824,7 +1824,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 4,
+      "items": 3,
       "relevant": 2
     },
     {
