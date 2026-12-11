@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T10:58:35.171820+00:00",
+  "updated": "2026-12-11T06:25:37.976422+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -739,39 +739,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Rheinmetall Aktiengesellschaft (RHM) Manager Discloses Share Acquisition    TradingView "
-    },
-    {
-      "id": "lead:dd19c7861dc3cb15d9",
-      "title": "Early Warning News Release - Katharine Allen Adams, Gustavo J. Koch and Robert W. Neill Announce Acquisition of Common Shares of Monteoro Minerals Ltd. - The Globe and Mail",
-      "date": "2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQRERWVmpaaDdCbDRkWUpybVdibTIxM2p5aTgxOEVMV0N3cDZ4dzVBZjFPc25zZkRydWRpRDZ2SDd5T2NleVAtODlOQVhWdmRZY1RXMGNHWGFjUUZGMElXdW5JeWNWcUNIeHZ1SVlfa0ZRSU1yOTNqYURGaTVzOVo1TjdENkFscHhLLUp4OXdQLVowQkY5SG1Tb1NwYTd0YnNhSTVCaGRXSlZmVDVIWVVuSFR5eVZJVUZzbmhfMVlDQWpOczBvZ01zeFJ4TGFWZjhzVU5aUVFCTWMwYmdGQWJueTBPSk0yVDhUUHBNdmxsMDMxTmlodXl1ZXp0VHVRMVl0c3dXTy0xbHZPTnE2UWlsbUdieThtS1d1bnl0dlJzaXBEbXRLZHFwWERacGFPSG1BNWpyME5RWkI2cnR2UWVqa1JfLVdpSzlnOXc",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Early Warning News Release - Katharine Allen Adams, Gustavo J. Koch and Robert W. Neill Announce Acquisition of Common Shares of Monteoro Minerals Ltd.    The Globe and Mail "
-    },
-    {
-      "id": "lead:951f4f53e984683b60",
-      "title": "Nov 05, 2026, 13:10 ET \n                          ETRUSCUS CLOSES $200,000 FLOW-THROUGH PRIVATE PLACEMENT\n                         \n                         Etruscus Resources Corp. (CSE: ETR) (OTC: ETRUF) (FSE: ERR) (the \"Company\" or \"Etruscus\") is pleased to",
-      "date": "2026-11-05",
-      "url": "https://www.newswire.ca/news-releases/etruscus-closes-200-000-flow-through-private-placement-846297084.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:65019d0a6bf890c11e",
-      "title": "Nov 05, 2026, 09:35 ET \n                        Minsud Announces Private Placement of Units\n                       \n                       Minsud Resources Corp. (TSXV: MSR) (\"Minsud\" or the \"Company\") is pleased to announce that it intends to complete, subjec",
-      "date": "2026-11-05",
-      "url": "https://www.newswire.ca/news-releases/minsud-announces-private-placement-of-units-825368005.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
     }
   ],
   "usFilings": [],
@@ -795,7 +762,7 @@
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 9,
-      "relevant": 6
+      "relevant": 5
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -848,7 +815,7 @@
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "relevant": 0
     },
     {
@@ -880,9 +847,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 70,
+    "leadCount": 67,
     "usFilingCount": 0,
-    "needsReview": 70
+    "needsReview": 67
   },
   "officialSources": [
     {
