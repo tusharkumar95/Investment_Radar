@@ -1,11 +1,61 @@
 {
-  "testedAt": "2026-12-11T06:00:25.318350+00:00",
+  "testedAt": "2026-12-11T07:15:21.611182+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 8,
+      "items": [
+        {
+          "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFB4WGRDRWxoUGtuc1lwblJYV2VuSFAwWkR5Q0l3STJUY1hHblB3eWxyZVRoVVR3Vk1Za01EOGRHeUQ2RXA1ZGVsREgxSVY5RDlhUm9VRE1sWndEeS1ZZ0trYlM5Y0JwcnpsLVBwdXEwQUNnYWp5M0x2amU5Y0dHbVNLZWVqVVBOeHRjejdPRQ?oc=5",
+          "published": "Tue, 08 Dec 2026 13:40:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Seymour Schulich Files Early Warning Report - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEVMUWpXR2dONzhhZUltbGpzM1FRRXRqbEM5Z0h4WVRnT2xwVUZEcm00aWlrU3c2azF6MGQ3UzVCNDNpeEZjenF2aVlCMjlDQ2dCN05mTHNYaWpYYnFxZGNuOTRZOEVLanYxR0thbmh2bFNaVVpvenZqamlIX2tHZTVadExRUUd6MmxkdUFuTm02WXFyX3owWDB2QVQ4Q3B5Z3VVUDUyOWJxZUJSQ3ZubDVOMDlRUEhfbmFmQnhpRVlOQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 23:03:37 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "The Schulich Foundation Reports Amendment to Early Warning Report - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTTNWU3EwRjUwWjFIdTViZlE2MGRLRDNXZEZ1cUlTcUZzQ1EyT1VvNkRNSERsQlB6aldoMEJkSmk2TDl0MjhjR0VpV1dPeGlKT1BkNEllTkxnX0YyM0FjMTBGRklRMGpHV0Rva0ppaHNrd2xrcHE3WXZMVzRBbmtxRVJybTc5eUZQbjdDOFBuRU9nay1GLWVz?oc=5",
+          "published": "Mon, 07 Dec 2026 03:28:21 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Sama Resources Inc. Provides an Update on the Previously Announced Proposed Acquisition of the Azegour Project and Name Change - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVWFVLVdmY1dpeGpiamlwbXQ4WXo2MGlmbzBkRjNkRUlhT0oxNHNueXg0MXZCYlM2NS1QRlVsVFJHdEZKbTZ4cDhoaGlBbGYyTU1xZkRPUWRLZm1rR0lmdW5DWWh4elZ1YWZKbTl6UklRWUo5YXNXOWtFbmRiNkdheXl6aGR5SG1KV2tCVEs3ZkhzRUJCQ0tqbzRPQmlQRWt3VEEwVUwxd1hLUE5Qa2Zja3VZUUZYcE5qRjFfT1U4VmwtODd2ZDZ2dFhxbUVXaEhhU2xaMnFPc1dtTkNEVWNTYWdTdjVBTXVmNHBLTnlnNVYxaGdocHBrbmNNWG5zM3ZwOWUzTFVhZ1YwaTRNYVJnUGxSRV9ZQTg?oc=5",
+          "published": "Mon, 07 Dec 2026 12:00:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Bleichroeder Announces Acquisition of Common Shares of Conavi Medical Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2VxbE4wWldVYk1EOVllSVYtX0E0TUZoQmp4eGlZMmVWQTJiODZzc1ZjX3N2MVlWb1JnU19hNjZSb1U3d0UwZjl3QVBxRWZ5Q0ZZZmh3bFNqdTFXOVlyLUFGT0FBZ2hsWlBFNjNvUnhBOG5YcUpMQndobkdEMHhZR1E2b0o4SmVPT19BcU5Kd28yZkFTVFM5SGRfODJYZw?oc=5",
+          "published": "Wed, 09 Dec 2026 12:30:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Paul Antony raises AutoCanada stake to 14.73% after share acquisition - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzJqdWxCSVZiTlZ6b0ZOWDd5c2RGRGpDSVRuMVVuTWNQWWNta0laaURUUko2MkNzeEZKczdDUW5PN1pDOHlxaEZtNW5HY2R4SkJTbTdhWUQ4ZTc5SV93bm1GOVhUbS0yQWZBMXFOanJpU2djUXVKSVJmU25MUWxVTUd4YTBDN2ZjWDBJeC1IbU9rM1U2OU9xZW1ycXhXTnVZZTEtN1pmUEVOaGh2dXc2U2F1NA?oc=5",
+          "published": "Wed, 09 Dec 2026 09:05:24 GMT",
+          "source": "scanx.trade"
+        },
+        {
+          "title": "Paul Antony Acquires 1,500,000 AutoCanada Shares Through Stock Option Exercise - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZEtBRUZqcjNObVRJNEVISFhHM01sYXE2OWQ3UUFzS3NVQnh5SXItWXd2cDNPMEEyWW5zVURYYTY2c0V1MHZ1UXZDWjlFQ3J4a1J4TVc3NTFRRmswTEtkQ3VGRlVHVy1ibmJWVXZKcmtMLXZJUS12V1BqQXJSSmpTdHMxVnNYd0U?oc=5",
+          "published": "Tue, 08 Dec 2026 22:59:00 GMT",
+          "source": "Wisevoter"
+        },
+        {
+          "title": "Sood Acquires 7.1 Million Golconda Shares Through Estate - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGRZblFManZhcG9LNllKYl9uSFdxZXBrUVktVkl2UHBCTE1KYjU3Skk3SlpjRm1SZWlWLXJkanFvcnpkRUR2b0tRRWRTbWRUQUNyZHU1QlRJZW00RGgtVjJZbTVQd29ReFVlVTJWOFY3SF9YTHdPNzdXOWVPSFlwcGtqUTVyN0dIOVZ5dw?oc=5",
+          "published": "Mon, 07 Dec 2026 13:19:00 GMT",
+          "source": "Wisevoter"
+        }
+      ]
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
