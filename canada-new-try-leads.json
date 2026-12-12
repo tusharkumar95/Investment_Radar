@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T11:52:56.727772+00:00",
+  "updated": "2026-12-12T06:23:19.216354+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -46,6 +46,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Toronto Star "
+    },
+    {
+      "id": "lead:488ffc66508dfe7664",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - Almaguin News",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1RtR1dWZV9vcEtkLXNMd05zeHJqX3RuNTdsRUs2R3U5dVFwRUdTa2VzbEh3N0ZIcTRESkh1aVBxa3kwajR4dDFBT3hKZkgtaFZfTWh5R2NXaU1tTWtGczhJd1FSUVlOLWxYSDBIR3hUWGZ6cHBxSnV6ZFZ5Sk9BdXVGcEVnT2p2NnF1WkQyU3prQlI1TmJiYXJmV19SZkFpLXFNM0h0clI4YnA1R3c4OW9na2dGakRFcVNDMlhqY3R0R016QVgzSGxYelh2ZEFvMUs3azhrTm1TUHZnS2pJWnI2MTRrWXdxYW1nVXZn",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Almaguin News "
     },
     {
       "id": "lead:2bd34d1c4552220730",
@@ -706,39 +717,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Greenland Mines Ltd Provides Early Warning Disclosure Regarding AnorTech Inc.    InvestorNews "
-    },
-    {
-      "id": "lead:e0aa0c59358a2e8222",
-      "title": "Nov 06, 2026, 19:49 ET \n                          ZYUS Life Sciences Announces Closing of Second Tranche of Non-Brokered Unit Offering Private Placement\n                         \n                         ZYUS Life Sciences Corporation (\"ZYUS\" or the \"Company\")",
-      "date": "2026-11-06",
-      "url": "https://www.newswire.ca/news-releases/zyus-life-sciences-announces-closing-of-second-tranche-of-non-brokered-unit-offering-private-placement-811294698.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:d5c773866e174583f5",
-      "title": "Nov 06, 2026, 17:00 ET \n                        EARLY WARNING REPORT REGARDING THE AMENDMENT AND RESTATEMENT OF MARGIN LOAN AGREEMENTS SECURED BY SHARES OF TRIPLE FLAG PRECIOUS METALS CORP. BY ELLIOTT INVESTMENT MANAGEMENT L.P.\n                       \n        ",
-      "date": "2026-11-06",
-      "url": "https://www.newswire.ca/news-releases/early-warning-report-regarding-the-amendment-and-restatement-of-margin-loan-agreements-secured-by-shares-of-triple-flag-precious-metals-corp-by-elliott-investment-management-l-p--835113589.html",
-      "discoveredVia": "Canada NewsWire / Acquisitions",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:a381112eac7f08d6f4",
-      "title": "Rheinmetall Aktiengesellschaft (RHM) Manager Discloses Share Acquisition - TradingView",
-      "date": "2026-11-06",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSHVFYnJtV2QwbjN2MmEtRHhMNkVFNi00UjE5cUp3RXNGM1hBQTFZbm55VzdSX0lPYVo1am84eVhjZ012WndaNkZjQmRnOVl6SzlPenJSVUl5YjlQTE9JNVRodnZReE53UlRTQmVmMy1jWFV2WkFDMFdDdDBvbVM4NlMxOE1SckRoWUxDTWk0ZUE4MFFMbVZxV0htUUNUSlB2T1M2MGJHcERWS3QzLUs4aTB3LVFNcW1zemQwejlQTldQSEpkM3dkYWQ5eUk",
-      "discoveredVia": "Google News discovery — \"Brookfield\" \"share acquisition\" when:30d",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Rheinmetall Aktiengesellschaft (RHM) Manager Discloses Share Acquisition    TradingView "
     }
   ],
   "usFilings": [],
@@ -761,8 +739,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
-      "relevant": 4
+      "items": 10,
+      "relevant": 5
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -785,8 +763,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 3,
-      "relevant": 2
+      "items": 2,
+      "relevant": 1
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -847,9 +825,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 67,
+    "leadCount": 65,
     "usFilingCount": 0,
-    "needsReview": 67
+    "needsReview": 65
   },
   "officialSources": [
     {
