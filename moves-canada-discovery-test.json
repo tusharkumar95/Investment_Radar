@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-12T07:11:38.652772+00:00",
+  "testedAt": "2026-12-12T11:18:54.548130+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -73,7 +73,7 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "items": [
         {
           "title": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
@@ -98,12 +98,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc200bjhITlY2aUc4THVnNmw5WjVQZ3h6ZFJ1RmlhX09XeXpmTkdqQUhJZTdOMTg3MTlFZXBmS29LZmRmSmFDcHVpVXl6cVdnWXU1ZldOd3k4eXpsLVV6UFVJc2c0TVRqd3BoWkRoaE1mYTJSRVdUNl82MzQ1ZEdndEZyaHlGX25vbV9fZFUzZWtBalVqNzZKSWV3V0JRT1ZMNGpXSTY4OGZMZmd3bFF0SzBOa01EbXBKdW05WGdKY05YS2tRc2VSNTM1M2U1UVY4THBpa3JlS0JiTF9ncXdYR2NpblNTWnNi0gHuAUFVX3lxTE9qc2pCclVPMmFod2R6X3JWV0syZjVlbXVvWGtMTThzbGxkTXF6SFh1VWpCamlXeExNa2VaSG9MS204NGhhOVJ1cnBpSDF2VHRJNUotN0MxNlZEQ0lmRWJkVjJqQnVtSjRrTk5vS0RLNS1lVVNWc3NJa0JHeDNZX09vSEZvcThTaWFaZTNIbGtacldvNzdEWDRVUnduNWNEeml4cXpSTTk1ZFY5YWxBeGZBQUVpZndTbTAzdUJ5VEY4aWxXaF9LVVpxWmpRWkJkc1ZPVWkwOWZ5UVdjX0hNdGJfVWJOZ3N5T3ZTemxpLUE?oc=5",
           "published": "Wed, 09 Dec 2026 13:25:29 GMT",
           "source": "The Manila Times"
-        },
-        {
-          "title": "BRAG: Bragg Gaming to raise up to US$3.0M from insider-led notes - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlBjX3Y0SVd3MEhjRkFXWmg3STZwMG1RU1ZWOUJuWDlSZHV3dGJ0SGVuelctNlJFX1VEU3lQY2xxWWlOdkl6WHh6VVhoMDlVUUZZd1g3aXBPR0ZkN0FwNXZoZHJZOVQ2Nm5fZWhwRDB0akFQeTFNZ281WlRsb1plc1M4ZWtsbDJUa3RnZ0xYZXE?oc=5",
-          "published": "Mon, 07 Dec 2026 22:24:40 GMT",
-          "source": "Quantisnow"
         }
       ]
     }
