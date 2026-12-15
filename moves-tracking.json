@@ -2,6 +2,87 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-15:India:YATRA",
+      "day": "2026-12-15",
+      "market": "India",
+      "symbol": "YATRA",
+      "company": "Yatra Online Limited",
+      "buyers": 2,
+      "investors": [
+        "ALPHA ALTERNATIVES EQUITY ABSOLUTE RETURN FUND",
+        "ALPHA ALTERNATIVES FINANCIAL SERVICES PRIVATE LIMITED"
+      ],
+      "value": 277626000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 102.87,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-15T15:33:35.514300+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-15:India:MEHTAHITEC",
+      "day": "2026-12-15",
+      "market": "India",
+      "symbol": "MEHTAHITEC",
+      "company": "Mehta Hitech Industries L",
+      "buyers": 3,
+      "investors": [
+        "SHREE GAUTAM ENTERPRISE PRIVATE LIMITED",
+        "SUNRISE GILTS & SECURITIES PVT LTD",
+        "SUNRISE INVESTMENT OPPORTUNITIES FUND"
+      ],
+      "value": 221586300.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 269.7933,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-15T15:33:35.514300+00:00",
+      "firstBuyerCount": 3,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-15:India:BAJAJHCARE",
+      "day": "2026-12-15",
+      "market": "India",
+      "symbol": "BAJAJHCARE",
+      "company": "Bajaj Healthcare Limited",
+      "buyers": 2,
+      "investors": [
+        "KEDIA SECURITIES PRIVATE LIMITED",
+        "VIJAY KISHANLAL KEDIA"
+      ],
+      "value": 385065056.32,
+      "currency": "INR",
+      "disclosedAvgPrice": 392.05,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-15T15:33:35.514300+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-15:India:AARNAV",
+      "day": "2026-12-15",
+      "market": "India",
+      "symbol": "AARNAV",
+      "company": "Aarnav Fashions Limited",
+      "buyers": 2,
+      "investors": [
+        "AGARWAL AARNAV SUMIT",
+        "JASH SUMIT AGARWAL"
+      ],
+      "value": 38584820.68,
+      "currency": "INR",
+      "disclosedAvgPrice": 36.8,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-15T15:33:35.514300+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-14:India:YOGIRAJ",
       "day": "2026-12-14",
       "market": "India",
@@ -3198,9 +3279,21 @@
     },
     "India:TAC": {
       "2026-12-14": 313.85
+    },
+    "India:AARNAV": {
+      "2026-12-15": 36.85
+    },
+    "India:BAJAJHCARE": {
+      "2026-12-15": 414.05
+    },
+    "India:MEHTAHITEC": {
+      "2026-12-15": 268.9
+    },
+    "India:YATRA": {
+      "2026-12-15": 102.07
     }
   },
-  "updatedAt": "2026-12-15T11:37:51.977889+00:00",
+  "updatedAt": "2026-12-15T15:33:35.514300+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -3257,9 +3350,13 @@
     "India:IEML": "IEML.NS",
     "India:POONAWALLA": "POONAWALLA.NS",
     "India:RELIABLE": "RELIABLE.NS",
-    "India:TAC": "TAC.NS"
+    "India:TAC": "TAC.NS",
+    "India:AARNAV": "AARNAV.NS",
+    "India:BAJAJHCARE": "BAJAJHCARE.NS",
+    "India:MEHTAHITEC": "MEHTAHITEC.NS",
+    "India:YATRA": "YATRA.NS"
   },
-  "quotesUpdatedAt": "2026-12-15T11:38:01.504481+00:00",
+  "quotesUpdatedAt": "2026-12-15T15:33:46.289596+00:00",
   "quoteFailures": [
     "India:AIRPRO",
     "India:AJPACK",
