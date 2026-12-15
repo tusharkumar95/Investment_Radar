@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-15T10:12:08.680209+00:00",
+  "testedAt": "2026-12-15T11:37:51.166258+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -14,9 +14,9 @@
           "source": "TradingView"
         },
         {
-          "title": "G2S2 CAPITAL INC. ANNOUNCES INCREASED INVESTMENT IN WESTERN ENERGY SERVICES CORP. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E0eEthN3RYS2drYkxCckpVSUd3YjVKTGJKWktlOWhtZzQxeEx2Sk41U3R5YjV2R2RFaGlEZGNIMFlnZTBZN0phU1FPNkVNeTh1VFlaZUxFMmw3R3Bram1XdDhGMUM0bGVIRWV5VDlpN0VVUjBxU2xCamdYQTJ5REpPeE8yUU1tUGtWNm13?oc=5",
-          "published": "Fri, 11 Dec 2026 22:14:00 GMT",
+          "title": "Bleichroeder Announces Acquisition of Common Shares of Conavi Medical Corp. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejgxOFR1emdWS3V0Y0czb3RUSzd5c3Y4M3psaUFMbjA0UmJyN0ZtbU5LdjFrdU05UkZNMktpWGFGNmhXa09yNlF6UWJ5RzFYS2JFNjhacEQzQzZxem4xb2NZTk5NakM1Q0xvcjNiUGhTNG03d3ROcW04czBocEV0QnFCUFhqUTVZQUhQRlN3TnJRTjRZZ0o5T0pfRjNEdw?oc=5",
+          "published": "Wed, 09 Dec 2026 12:30:00 GMT",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -36,6 +36,12 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWTE1cEc4X09MSE5IUHA5dmVYbElNc2MzLXFtb0Rac0hsazRCSkVNSTZ5YUNMMEdKUjlySDNGOGxjeWlQcmE5Mi0wZmtHbXd2cTRIekJaZzdLZTJKdThuSVduV1U4dVQydHdTcmxfUmZ2WWd6TksyTktEOWlySmZmek9PQWx1VGYzZ0JmX0JFalMwbVRGYU9qM2dZYVk3WkdmdGNRMm9DY0ZjTXF0c1BsRnh2MURUYktmQUQ5VnB1TjhhOERMVFRSYk9lZFU2TXY2bGt3aFRR?oc=5",
           "published": "Mon, 14 Dec 2026 21:30:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "G2S2 CAPITAL INC. ANNOUNCES INCREASED INVESTMENT IN WESTERN ENERGY SERVICES CORP. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E0eEthN3RYS2drYkxCckpVSUd3YjVKTGJKWktlOWhtZzQxeEx2Sk41U3R5YjV2R2RFaGlEZGNIMFlnZTBZN0phU1FPNkVNeTh1VFlaZUxFMmw3R3Bram1XdDhGMUM0bGVIRWV5VDlpN0VVUjBxU2xCamdYQTJ5REpPeE8yUU1tUGtWNm13?oc=5",
+          "published": "Fri, 11 Dec 2026 22:14:00 GMT",
+          "source": "Yahoo! Finance Canada"
         },
         {
           "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
@@ -82,16 +88,16 @@
           "source": "TradingView"
         },
         {
-          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
-          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
-          "source": "StockTitan"
-        },
-        {
           "title": "Donato Sferra Files Early Warning Report in Respect of Matador Technologies Inc. - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWTE1cEc4X09MSE5IUHA5dmVYbElNc2MzLXFtb0Rac0hsazRCSkVNSTZ5YUNMMEdKUjlySDNGOGxjeWlQcmE5Mi0wZmtHbXd2cTRIekJaZzdLZTJKdThuSVduV1U4dVQydHdTcmxfUmZ2WWd6TksyTktEOWlySmZmek9PQWx1VGYzZ0JmX0JFalMwbVRGYU9qM2dZYVk3WkdmdGNRMm9DY0ZjTXF0c1BsRnh2MURUYktmQUQ5VnB1TjhhOERMVFRSYk9lZFU2TXY2bGt3aFRR?oc=5",
           "published": "Mon, 14 Dec 2026 21:30:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
+          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
+          "source": "StockTitan"
         },
         {
           "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc. - GlobeNewswire",
