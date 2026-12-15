@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T10:35:32.000181+00:00",
+  "updated": "2026-12-15T13:15:24.216002+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -255,6 +255,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Seymour Schulich Files Early Warning Reports    The Globe and Mail "
+    },
+    {
+      "id": "lead:43ba0acbfe1ca4b74e",
+      "title": "Eventer Technologies Ltd. Announces Closing of Acquisition of Remaining 49% of Eventer Israel and Non-Brokered Private Placement of Units - TradingView",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMGc2R2x4VmVJbkVFX3NqZGY5czUta192UGFVempfM2Njb2IyTnotaE9Sa1ozRDUtXzJSR0lvdzJhODRMbHNnZDNDeHJPRXBTYlNMaklwZDlMVS1RNkVTelcwcTVCdk1MVGlnaV9DRUZYRld5OG02LVliMUpIa0tCcjlWaTdmZ2l5eV9aTDZUeWNhZ1JFRFFadmpEdktqWWdJRXpqemkwdXhNbGJtMXMyNk1rLXVKaFB2Y1pJdXNtODRUREN0RkM0ZW1hUnN2NnU4d2tsbjkxdDdUWnZpM3pIWkNyNE9JMjBuaHlUbVZoRnAyclhncmdrblF0SDhrOS1Ib0IweGZiYzZVNnROdTdRX0pWcXNPM2pBbHBmVzdoVzU5Nll0akhJZUV6ZkFVVmNkc2pkTGF3",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Eventer Technologies Ltd. Announces Closing of Acquisition of Remaining 49% of Eventer Israel and Non-Brokered Private Placement of Units    TradingView "
     },
     {
       "id": "lead:adf7955a29e46a2745",
@@ -778,27 +789,24 @@
   "sourceHealth": [
     {
       "name": "GlobeNewswire / Major Shareholders",
-      "ok": true,
-      "items": 20,
-      "relevant": 4
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Insider Buy-Sell",
-      "ok": true,
-      "items": 20,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Public Companies",
-      "ok": true,
-      "items": 20,
-      "relevant": 1
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 9,
-      "relevant": 4
+      "items": 8,
+      "relevant": 5
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -821,8 +829,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 1,
-      "relevant": 0
+      "items": 2,
+      "relevant": 1
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -882,10 +890,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 13,
-    "leadCount": 70,
+    "available": 10,
+    "leadCount": 71,
     "usFilingCount": 0,
-    "needsReview": 70
+    "needsReview": 71
   },
   "officialSources": [
     {
