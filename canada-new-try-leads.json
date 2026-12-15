@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T13:15:24.216002+00:00",
+  "updated": "2026-12-15T16:21:07.441796+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -806,7 +806,7 @@
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 8,
-      "relevant": 5
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -816,9 +816,8 @@
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
@@ -890,7 +889,7 @@
   ],
   "status": {
     "sources": 18,
-    "available": 10,
+    "available": 9,
     "leadCount": 71,
     "usFilingCount": 0,
     "needsReview": 71

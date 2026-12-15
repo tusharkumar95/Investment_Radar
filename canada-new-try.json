@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-15T13:15:31.527764+00:00",
+  "updated": "2026-12-15T16:21:14.631733+00:00",
   "day": "2026-12-15",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -445,9 +445,9 @@
           "price": 4.03
         }
       ],
-      "lastPrice": 3.31,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -38.59,
+      "lastPrice": 3.07,
+      "lastPriceDate": "2026-12-15",
+      "priceChangePct": -43.04,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": 3.6
         }
       ],
-      "lastPrice": 3.02,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -24.69,
+      "lastPrice": 3.03,
+      "lastPriceDate": "2026-12-15",
+      "priceChangePct": -24.44,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.46,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -1.11,
+      "lastPrice": 4.42,
+      "lastPriceDate": "2026-12-15",
+      "priceChangePct": -2.0,
       "quoteStatus": "Available"
     },
     {
@@ -753,9 +753,9 @@
           "price": 0.55
         }
       ],
-      "lastPrice": 0.53,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -52.68,
+      "lastPrice": 0.5,
+      "lastPriceDate": "2026-12-15",
+      "priceChangePct": -55.36,
       "quoteStatus": "Available"
     },
     {
@@ -1845,7 +1845,7 @@
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 8,
-      "relevant": 5
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1855,9 +1855,8 @@
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
@@ -1953,7 +1952,7 @@
     "quoteErrors": [],
     "disclosureLeads": 71,
     "usFilingNotices": 0,
-    "sourcesOnline": 10,
+    "sourcesOnline": 9,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
