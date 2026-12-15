@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-12T17:07:55.823324+00:00",
-  "candidateCount": 19,
-  "needsReview": 18,
+  "updated": "2026-12-15T10:12:08.705108+00:00",
+  "candidateCount": 20,
+  "needsReview": 19,
   "possibleDuplicates": 1,
   "records": [
+    {
+      "headline": "Donato Sferra Files Early Warning Report in Respect of Matador Technologies Inc. - TradingView",
+      "published": "Mon, 14 Dec 2026 21:30:00 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWTE1cEc4X09MSE5IUHA5dmVYbElNc2MzLXFtb0Rac0hsazRCSkVNSTZ5YUNMMEdKUjlySDNGOGxjeWlQcmE5Mi0wZmtHbXd2cTRIekJaZzdLZTJKdThuSVduV1U4dVQydHdTcmxfUmZ2WWd6TksyTktEOWlySmZmek9PQWx1VGYzZ0JmX0JFalMwbVRGYU9qM2dZYVk3WkdmdGNRMm9DY0ZjTXF0c1BsRnh2MURUYktmQUQ5VnB1TjhhOERMVFRSYk9lZFU2TXY2bGt3aFRR?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
+    {
+      "headline": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
+      "published": "Mon, 14 Dec 2026 19:48:00 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
     {
       "headline": "Early Warning Press Release Regarding Acquisition of Common Shares in Dynacor Group Inc. by Tether International, S.A. de C.V. and TG Offtakes Corp. - Yahoo! Finance Canada",
       "published": "Tue, 08 Dec 2026 13:40:00 GMT",
@@ -166,15 +184,6 @@
       "headline": "PRESS RELEASE FOR EARLY WARNING REPORT REGARDING PPX MINING CORP. - Investing News Network",
       "published": "Tue, 17 Nov 2026 02:50:42 GMT",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2xTUEZ6N1ZsNzJRN3dtS0lWY1hSYW90WkFiZjJEWHJibnlIVzdSdWFTNGRHNmdtQzNHbHZObU5aaXZFb0FJcEoxcjBiUncyaXZ0b1RGUldwOTlGV0pGN2lBVWs4Mk1VU294aUdIRDV5a0l2c25CbUdneHpYRE5WOEVLRDB2SHlWLTFBM25VZm5QX3lDeGc?oc=5",
-      "reviewStatus": "needs_original_source_review",
-      "possibleMatches": [],
-      "verified": false,
-      "note": "Headline matching is only a review hint, not transaction verification."
-    },
-    {
-      "headline": "Kopernik Global Investors, LLC Files Early Warning Report in Respect of Northern Dynasty Minerals Ltd. - Yahoo! Finance Canada",
-      "published": "Fri, 13 Nov 2026 00:16:00 GMT",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUNUbDFsTlBVS29MdWpFQUJUMFNOZUFxX2JpcHJJX2x1M1EyNzdhb0lYYzNydmZHaTRlLU1MdU83Q3FkVWJmVllKaGIyVDh3STFTY1ZITlc4cHBWOXZaZGhqcVFKWHljQklpSTE3d3N0Z1UzZkw1UUx5cnhuMVdjbU5iRkFfRTBEcWUyaA?oc=5",
       "reviewStatus": "needs_original_source_review",
       "possibleMatches": [],
       "verified": false,
