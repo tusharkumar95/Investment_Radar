@@ -1,8 +1,96 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T12:04:34.634819+00:00",
+  "updated": "2026-12-15T10:35:32.000181+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:7b19f2127e6ccd8a42",
+      "title": "Virtune Announces Approximately SEK 1 Billion Institutional Investment in Virtune Bitcoin Prime ETP",
+      "date": "2026-12-15",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421345/0/en/virtune-announces-approximately-sek-1-billion-institutional-investment-in-virtune-bitcoin-prime-etp.html",
+      "discoveredVia": "GlobeNewswire / Public Companies",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": "  Stockholm, 15 December 2026  - Virtune AB (publ) today announces its intention to carry out a private placement of approximately SEK 1 billion to an institutional investor in Virtune Bitcoin Prime ETP (ISIN: SE0027598038).  The investment will be executed in kind, whereby the investor transfers Bi"
+    },
+    {
+      "id": "lead:cea0d7cd2ecf17a5fc",
+      "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103    TradingView "
+    },
+    {
+      "id": "lead:b9902ca7a4f96a623c",
+      "title": "NeOnc CEO Amir Heshmatpour Acquires All Remaining Shares of Selling Pre-IPO Shareholder",
+      "date": "2026-12-14",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420639/0/en/neonc-ceo-amir-heshmatpour-acquires-all-remaining-shares-of-selling-pre-ipo-shareholder.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": "NeOnc CEO Amir Heshmatpour Acquires All Remaining Shares of Selling Pre-IPO Shareholder"
+    },
+    {
+      "id": "lead:8f5ecf9e42e80b13a0",
+      "title": "HNI Corporation Announces $50 Million Accelerated Share Repurchase Agreement",
+      "date": "2026-12-14",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420611/0/en/hni-corporation-announces-50-million-accelerated-share-repurchase-agreement.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " MUSCATINE, Iowa, Dec.  14, 2026  (GLOBE NEWSWIRE) --  HNI Corporation  (NYSE: HNI) today announced that it has entered into an accelerated share repurchase (“ASR”) agreement with a financial institution to repurchase an aggregate of $50 million of the Corporation’s common stock. "
+    },
+    {
+      "id": "lead:773769bcc2ed881e5a",
+      "title": "Helium Evolution closes $25 million private placement with insider safeguards - scanx.trade",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Helium Evolution closes $25 million private placement with insider safeguards    scanx.trade "
+    },
+    {
+      "id": "lead:50f9c0010c5285ffb4",
+      "title": "Traction Uranium Announces Closing of Non-Brokered Private Placement of Flow-Through Shares",
+      "date": "2026-12-14",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421217/0/en/traction-uranium-announces-closing-of-non-brokered-private-placement-of-flow-through-shares.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": "  NOT FOR DISTRIBUTION TO UNITED STATES NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES  "
+    },
+    {
+      "id": "lead:207a5863b78b16d197",
+      "title": "Donato Sferra Files Early Warning Report in Respect of Matador Technologies Inc. - TradingView",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWTE1cEc4X09MSE5IUHA5dmVYbElNc2MzLXFtb0Rac0hsazRCSkVNSTZ5YUNMMEdKUjlySDNGOGxjeWlQcmE5Mi0wZmtHbXd2cTRIekJaZzdLZTJKdThuSVduV1U4dVQydHdTcmxfUmZ2WWd6TksyTktEOWlySmZmek9PQWx1VGYzZ0JmX0JFalMwbVRGYU9qM2dZYVk3WkdmdGNRMm9DY0ZjTXF0c1BsRnh2MURUYktmQUQ5VnB1TjhhOERMVFRSYk9lZFU2TXY2bGt3aFRR",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Donato Sferra Files Early Warning Report in Respect of Matador Technologies Inc.    TradingView "
+    },
+    {
+      "id": "lead:b31cb8280dd135c814",
+      "title": "Ping An Biomedical Co., Ltd. Announces Notice of Intent of Controlling Shareholder and Major Shareholder to Purchase Class A Ordinary Shares",
+      "date": "2026-12-11",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420098/0/en/ping-an-biomedical-co-ltd-announces-notice-of-intent-of-controlling-shareholder-and-major-shareholder-to-purchase-class-a-ordinary-shares.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": "PASW’s Pijun Liu intends to buy up to USD 1 million of restricted Class A shares via a private placement, with a one-year lock-up."
+    },
     {
       "id": "lead:88709fcd0916e4ff90",
       "title": "Paul Antony raises AutoCanada stake to 14.73% after share acquisition - scanx.trade",
@@ -684,63 +772,33 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:e0cbfb39f5fd37be0b",
-      "title": "Nov 09, 2026, 07:00 ET \n                        Vesalius Longevity Labs Closes Strategic Financing of US$6.5 Million, Led by Investor Group Organized by Harvey Spevak\n                       \n                       Vesalius Longevity Labs Inc. (formerly Sweet E",
-      "date": "2026-11-09",
-      "url": "https://www.newswire.ca/news-releases/vesalius-longevity-labs-closes-strategic-financing-of-us-6-5-million-led-by-investor-group-organized-by-harvey-spevak-849171266.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:d69481e6f3c6778e0d",
-      "title": "Greenland Mines Ltd Provides Early Warning Disclosure Regarding AnorTech Inc. - The Globe and Mail",
-      "date": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZmZnT1l1WHFoRnVObDJ5a3ZNS0w0b1RWN0JEaWtySXU4X1RhY294ZzhidDhyTVdSN2N5Vmp4VWdaTDJxUGJzRFJHV1l6SFAxN01fbHA5V0RRSjY1UXI4SnloU2dZUEQtczVOSXhsNmZtT3htcFJrb0RELVk0QW1Ta0xlOEVGa0NQbWxybU1zbDlDSmNBSmNzb3RRcHp6SzdFbEoyZ2JTWG5RYUM0Z1I3NExCMmYyQkJzaFhLOWhNSUtyNFVqZkp5emI1R2ZGdXc0STNOR3E5UEtjbUdrYXlkTGxnVzlLQkNzM2gtbzlpNXpyNWRLbmc",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Greenland Mines Ltd Provides Early Warning Disclosure Regarding AnorTech Inc.    The Globe and Mail "
-    },
-    {
-      "id": "lead:54b2aa72bfcaaec13b",
-      "title": "Greenland Mines Ltd Provides Early Warning Disclosure Regarding AnorTech Inc. - InvestorNews",
-      "date": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXhKcWJZU1FNMHhFWlZFMlR1aTBuY3h0NjF2WEhjdkh4NHVNUWdTalZlWExXVnpXbml3cG1ac2RuUU1ReDZZaWx4bmpsaWRKR1daakNqQW9EdU5TYVI3QmJkeFdESWtrMFQ1SXFKNzd1em9UcHZuLVFUZ25QdG9yb2I0N1JJTG9YZDNOaWJVR2JZakVkblotMk42NXhIOU1qcnNZT2tOYUFCVmhaclpSUXkwQlY",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Greenland Mines Ltd Provides Early Warning Disclosure Regarding AnorTech Inc.    InvestorNews "
     }
   ],
   "usFilings": [],
   "sourceHealth": [
     {
       "name": "GlobeNewswire / Major Shareholders",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 4
     },
     {
       "name": "GlobeNewswire / Insider Buy-Sell",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 0
     },
     {
       "name": "GlobeNewswire / Public Companies",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 1
     },
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 10,
-      "relevant": 5
+      "items": 9,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -763,8 +821,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 2,
-      "relevant": 1
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -824,10 +882,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 10,
-    "leadCount": 65,
+    "available": 13,
+    "leadCount": 70,
     "usFilingCount": 0,
-    "needsReview": 65
+    "needsReview": 70
   },
   "officialSources": [
     {
