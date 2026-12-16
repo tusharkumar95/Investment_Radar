@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T10:02:25.870196+00:00",
+  "updated": "2026-12-16T21:31:55.213899+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -13,6 +13,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports    Kalkine Media "
+    },
+    {
+      "id": "lead:4c03563f033bdc10d7",
+      "title": "Dhunseri Tea & Industries promoter group raises stake with fresh share acquisition - scanx.trade",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWdqTWM0WkZYdXUtVThjU1pPSDZ1YzhxZWhXdURPYjJ2LVZKZVRzX1dkZFZ1TzFzYlUtVVBTU3BtajFRRHBEY2h3R1Q1RXlmOGJUVGotRk9MNXYyZEZhQnlZMWRQdVd4cHU1U3NndUtrN3ROQ0pVbUFfTzJ0Vm1xRC15N3owQUE5eENRcjVTd01KU2Q4bGRoSUVNbGNkSHJXaWxVZUVmdmVaUTBCV1Q0WVpUeGp0QVJ4Z3c",
+      "discoveredVia": "Google News discovery — \"Brookfield\" \"share acquisition\" when:30d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Dhunseri Tea & Industries promoter group raises stake with fresh share acquisition    scanx.trade "
     },
     {
       "id": "lead:7b19f2127e6ccd8a42",
@@ -740,15 +751,13 @@
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
-      "ok": true,
-      "items": 3,
-      "relevant": 1
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Fairfax\" \"acquires shares\" \"TSX\" when:30d",
@@ -765,8 +774,8 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 0,
-      "relevant": 0
+      "items": 2,
+      "relevant": 1
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -802,10 +811,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 10,
-    "leadCount": 63,
+    "available": 8,
+    "leadCount": 64,
     "usFilingCount": 0,
-    "needsReview": 63
+    "needsReview": 64
   },
   "officialSources": [
     {

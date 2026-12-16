@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-16T10:02:33.044085+00:00",
+  "updated": "2026-12-16T21:32:02.153722+00:00",
   "day": "2026-12-16",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -445,9 +445,9 @@
           "price": 4.03
         }
       ],
-      "lastPrice": 3.31,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -38.59,
+      "lastPrice": 3.26,
+      "lastPriceDate": "2026-12-16",
+      "priceChangePct": -39.52,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": 3.6
         }
       ],
-      "lastPrice": 3.02,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -24.69,
+      "lastPrice": 3.16,
+      "lastPriceDate": "2026-12-16",
+      "priceChangePct": -21.2,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.5,
-      "lastPriceDate": "2026-12-15",
-      "priceChangePct": -0.22,
+      "lastPrice": 4.55,
+      "lastPriceDate": "2026-12-16",
+      "priceChangePct": 0.89,
       "quoteStatus": "Available"
     },
     {
@@ -622,7 +622,7 @@
         }
       ],
       "lastPrice": 0.01,
-      "lastPriceDate": "2026-12-14",
+      "lastPriceDate": "2026-12-15",
       "priceChangePct": -88.89,
       "quoteStatus": "Available"
     },
@@ -666,7 +666,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-14",
+      "lastPriceDate": "2026-12-16",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -710,7 +710,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-14",
+      "lastPriceDate": "2026-12-16",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -753,9 +753,9 @@
           "price": 0.55
         }
       ],
-      "lastPrice": 0.53,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -52.68,
+      "lastPrice": 0.5,
+      "lastPriceDate": "2026-12-16",
+      "priceChangePct": -55.36,
       "quoteStatus": "Available"
     },
     {
@@ -798,7 +798,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-14",
+      "lastPriceDate": "2026-12-16",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -842,7 +842,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-14",
+      "lastPriceDate": "2026-12-16",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -1052,6 +1052,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports    Kalkine Media "
+    },
+    {
+      "id": "lead:4c03563f033bdc10d7",
+      "title": "Dhunseri Tea & Industries promoter group raises stake with fresh share acquisition - scanx.trade",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWdqTWM0WkZYdXUtVThjU1pPSDZ1YzhxZWhXdURPYjJ2LVZKZVRzX1dkZFZ1TzFzYlUtVVBTU3BtajFRRHBEY2h3R1Q1RXlmOGJUVGotRk9MNXYyZEZhQnlZMWRQdVd4cHU1U3NndUtrN3ROQ0pVbUFfTzJ0Vm1xRC15N3owQUE5eENRcjVTd01KU2Q4bGRoSUVNbGNkSHJXaWxVZUVmdmVaUTBCV1Q0WVpUeGp0QVJ4Z3c",
+      "discoveredVia": "Google News discovery — \"Brookfield\" \"share acquisition\" when:30d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Dhunseri Tea & Industries promoter group raises stake with fresh share acquisition    scanx.trade "
     },
     {
       "id": "lead:7b19f2127e6ccd8a42",
@@ -1779,15 +1790,13 @@
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
-      "ok": true,
-      "items": 3,
-      "relevant": 1
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Fairfax\" \"acquires shares\" \"TSX\" when:30d",
@@ -1804,8 +1813,8 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 0,
-      "relevant": 0
+      "items": 2,
+      "relevant": 1
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -1863,9 +1872,9 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 63,
+    "disclosureLeads": 64,
     "usFilingNotices": 0,
-    "sourcesOnline": 10,
+    "sourcesOnline": 8,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
