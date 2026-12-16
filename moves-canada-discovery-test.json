@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-16T13:38:32.902065+00:00",
+  "testedAt": "2026-12-16T21:17:06.446664+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -18,12 +18,6 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E0eEthN3RYS2drYkxCckpVSUd3YjVKTGJKWktlOWhtZzQxeEx2Sk41U3R5YjV2R2RFaGlEZGNIMFlnZTBZN0phU1FPNkVNeTh1VFlaZUxFMmw3R3Bram1XdDhGMUM0bGVIRWV5VDlpN0VVUjBxU2xCamdYQTJ5REpPeE8yUU1tUGtWNm13?oc=5",
           "published": "Fri, 11 Dec 2026 22:14:00 GMT",
           "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Lincoln Gold Announces Conversion of $1,050,000 of Convertible Notes, Strengthening Balance Sheet Heading into 2027 - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQTmJQbkFnQjdGSm5vaElJN1pLZjJTaDlkTTJKUmVacWEzODlIdm11S2h3LW5KOGVlcllUMDR3ZGlsYVRJdDByWlVuZmtFeE5YUEtZUER6SjVFUTRtNWh4ZDl2RjJXR0JQSUc5MVVpVVNsU2xfSVJNc0FtSTkyZkZjdk1ZNmhiLXM1YnYtV0ZEOFBKWGVzdlhrNVBiempxUk5zV0o1Qk1CaEZGTE12YlhYQ2h5N3B5cWt5Y3h0a3dKNGMtQmZQSGczU2J6Wkk3Rzd1OTFGbkVQZzF5TXcwTlkyODFpUEJhcEZMb3NoN19BOHJydVhaV21rcDBJT0U3X3RjU01fMUpEYkEzblYtUFJDUHphTnItcUJCRVo0RWxUa01WNElXWkFjTQ?oc=5",
-          "published": "Thu, 10 Dec 2026 20:57:31 GMT",
-          "source": "The Globe and Mail"
         },
         {
           "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Shareholder Chatham to Transfer 13.4 Million Shares to CEO Andrew MacLeod - kalkine.ca",
@@ -44,16 +38,16 @@
           "source": "StockTitan"
         },
         {
-          "title": "WHAT Is Seymour Schulich's Stake in Sherritt, and Why Does It Matter Before the December 29 Meeting? - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnRSRlZVNEpFM1V2TGtJNk1CcFJNUWN6cnJDVlZWcl9leHRwa0F0UDFCc1E3ay0wSW1HWF85OVJ3VkNuR2NnUnpJcHlqeG5HTHRib0hySHA1cXNzMTNGc1VBVE82aGJoNVBjTFI3ckx4a1JtMlNUMi1BdllGTXZUOXZEUHZ4elJYZFRqVUw0LXBDMkNiZ2xKQ3Vvd1FDWjJCTDVuQVVuZ1E5UkNoNlVTUW9QeGs5ZGhaVXIwU3VURkFIa1lkbG5v?oc=5",
-          "published": "Fri, 11 Dec 2026 09:11:00 GMT",
-          "source": "kalkine.ca"
-        },
-        {
           "title": "Green Rise Foods Inc. Completes Plan of Arrangement - TradingView",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjF6WHpzd2lyb1NnSENqek5hY2E1X0dYTVE3WTN6Y2s3Y0c4VTVCT1FjYXNFbXRwWkhkYkVXak9CdEpUN1dTM0JXTHo5bkVYcUk1QXVRbkQ5LVU1azZlUnFQc3RqZDMzcnNPaHpaRWNCa1ptZkNxMGo2SXVOTnNiV3VCS1N6RlBVdGN5RExxblVDX2NQVTljOGk5WjNSUldhNkQzVGdWNTdRVG84aTdYTw?oc=5",
           "published": "Tue, 15 Dec 2026 23:59:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Green Rise Foods Inc. (TSXV:GRF) Goes Private as Insider-Owned Pereira Verde Completes Arrangement - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM2txVG85emM2dzFFU2ZmWnpPNWFRNnpGOWgxNGxTMjJKTHR1RG95WlVHRThWaE00NHI1X3A4TEtRN2U5S2dvc3lsOEdoY0UyVi10bzRlTkVDa0VSR1lDaWZJSjB2dWtWVzhJWlpsY0NuYnVBU1ZEZzBUekNPQ0tZd0JCSllMbUVEckg3eWR4T2VZdDJYTktTelYyZi1IU0NfWlQzUDJWRXRkVkdLQnJxNURDeHFqUnc2WjRXOUtSYXRBRjdpZ3E5Q0hjOEw3aUE4d1dvbw?oc=5",
+          "published": "Wed, 16 Dec 2026 17:54:00 GMT",
+          "source": "Kalkine Media"
         }
       ]
     },
