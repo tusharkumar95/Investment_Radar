@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-15T16:21:14.631733+00:00",
-  "day": "2026-12-15",
+  "updated": "2026-12-16T06:21:09.992884+00:00",
+  "day": "2026-12-16",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -445,9 +445,9 @@
           "price": 4.03
         }
       ],
-      "lastPrice": 3.07,
-      "lastPriceDate": "2026-12-15",
-      "priceChangePct": -43.04,
+      "lastPrice": 3.31,
+      "lastPriceDate": "2026-12-14",
+      "priceChangePct": -38.59,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": 3.6
         }
       ],
-      "lastPrice": 3.03,
-      "lastPriceDate": "2026-12-15",
-      "priceChangePct": -24.44,
+      "lastPrice": 3.02,
+      "lastPriceDate": "2026-12-14",
+      "priceChangePct": -24.69,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.42,
-      "lastPriceDate": "2026-12-15",
-      "priceChangePct": -2.0,
+      "lastPrice": 4.46,
+      "lastPriceDate": "2026-12-14",
+      "priceChangePct": -1.11,
       "quoteStatus": "Available"
     },
     {
@@ -753,9 +753,9 @@
           "price": 0.55
         }
       ],
-      "lastPrice": 0.5,
-      "lastPriceDate": "2026-12-15",
-      "priceChangePct": -55.36,
+      "lastPrice": 0.53,
+      "lastPriceDate": "2026-12-14",
+      "priceChangePct": -52.68,
       "quoteStatus": "Available"
     },
     {
@@ -955,7 +955,7 @@
         "Blue Moon Metals Inc."
       ],
       "latestDisclosure": "2026-10-19",
-      "candidateArticles": 21,
+      "candidateArticles": 16,
       "status": "Verified transactions found"
     },
     {
@@ -1723,105 +1723,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:d57da287f8be52515e",
-      "title": "PFH Energy Solutions (BVI) Limited Files Early Warning Report Regarding Millennium Silver Corp. - TradingView",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaHpJeWttVXJQazRnbUtERVJUUWd5OTU3WHk2VDhYbHVXWXdDcENmdTNBeXNsQ1ZtU3lZbjVfYVQ4MnBhUFNaTm14MFFXMXdDaExpQjZCSHNuN0pSV2FNMThWQmJpYVotbnA3MGo2QWdIbmpOWmlkbjM0dWJheE84RjlEdGdMTlZZX1V5Uk41bmJQMmVmdlFsa291akRnM1BPTERzNmdpeUtEVVhWSy1CN2xJN3hWbWpMVUlBTVBSS0xma0s0WGN4WlJPUzRxUXFKMjM5ZFp4cEthMDZ5OG9WNktoc2Jqbm5lcUt3",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " PFH Energy Solutions (BVI) Limited Files Early Warning Report Regarding Millennium Silver Corp.    TradingView "
-    },
-    {
-      "id": "lead:bb527593efbe33f3b3",
-      "title": "René Goehrum Files Early Warning Report for Historical Ownership Positions - Investing News Network",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGtQQm9zMDI0SDYwSHRCbXp3ZllkUHJMM1JveUxuU2JpbDc5aDJ5NDdZajhzWk4yM3BzZm1ZN3FadXFmOFlGUTFjQS1PNDctbnlJekYyclJfMWNXdDNQU0dOTDBuQjJhcER5SVZ1N3BIZlZYQ3pvLVo0NUpzUEFTaFhxMXlPYmRUZTA3ZkxBLU1jckV0UDhDVE9WdW5LelNKYUJF",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " René Goehrum Files Early Warning Report for Historical Ownership Positions    Investing News Network "
-    },
-    {
-      "id": "lead:b4e6382b6c70d807a5",
-      "title": "PFH Energy Solutions (BVI) Limited Files Early Warning Report Regarding Millennium Silver Corp. - The Globe and Mail",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdnlyNVh6cXAzUGNYRmIwWC02c2ZBcHlsc1NsTXFiLVNYeGdDZDlJWXl6TFV4VklFMlpoT0dCY3ZtTGFZZ1RFOGxkQUZWOUZHVGo4RDEzeEU4elRJQnM3TUxLYXRtOTNEaU1LOUdDRnF0X1BjR0lfczdLYlE3c00zOGtRaWdySDJBUE42dnRlT0NMZ2JWSFMzX0g2NHEya3d3VHRmZzJnM3VzX0htaFUyaWdCMTBCd21qSVptNGJ4NGZVSVR6T3FiNTUwUjEzT3gtSnpSQl9VLWthYWcwNkdSR0xzQWE2VWpHTUk5em9qRGtxZkpOQ05uTzFWTHR2NTBFMUo4",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " PFH Energy Solutions (BVI) Limited Files Early Warning Report Regarding Millennium Silver Corp.    The Globe and Mail "
-    },
-    {
-      "id": "lead:aebf5015a7d722c93b",
-      "title": "NVRO Metals Limited Closes C$35 Million Private Placement - GlobeNewswire",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQRWRGa0p5bU1tcFJRcDl0azZ0QW1SdVY3Vy0tNlhZQWtFTklqZlhfeGRjWk9uRnVUdVFtdnZaTGdteExZbE5YNElRTmZQaUVxbl9nVTNzNXlHdzEwRURIZWNrcmY2OHJhT0hWZmloOVFSNXFTRmdESUlTUU9YQXhQV05GQm9ieGI3T0Jxdy1YTkZ2bmJsVzk0V0VpOTVwOGhLYi1YS0t0dEppOUFxb0VfNWtHOVNYX2hXaUcyelQzRUFSbUVLRVRWZFRKY2FzamtYMFRBQzU3cEhNSGpxQV9aVHdSRWx0ZFZpcmhUZU5oeXpzWmxNMUpBcTJ0b2tleVdCTWVpejQtUW5tTHY4dUoyWWlpWWFYSWs5a2VqNVJVaHV3TDZYWmcwZA",
-      "discoveredVia": "Google News discovery — \"institutional investor\" \"shares\" \"private placement\" \"closed\" TSXV wh",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " NVRO Metals Limited Closes C$35 Million Private Placement    GlobeNewswire "
-    },
-    {
-      "id": "lead:710332b074249d62bd",
-      "title": "Nov 10, 2026, 17:12 ET \n                          FIELDS OF GOLD ANNOUNCES NON-BROKERED FLOW-THROUGH PRIVATE PLACEMENT\n                         \n                         Fields of Gold Corp. (\"Fields of Gold\" or the \"Company\") announces that it will offer (the",
-      "date": "2026-11-10",
-      "url": "https://www.newswire.ca/news-releases/fields-of-gold-announces-non-brokered-flow-through-private-placement-838107280.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:6067f39e90d44eff37",
-      "title": "Nov 10, 2026, 17:54 ET \n                          Varvara Development Group Completes First Tranche of US$35 Million Private Placement and Strengthens Management Team\n                         \n                         Varvara Development Group Ltd. (formerly, ",
-      "date": "2026-11-10",
-      "url": "https://www.newswire.ca/news-releases/varvara-development-group-completes-first-tranche-of-us-35-million-private-placement-and-strengthens-management-team-876741356.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:3fb7599aba38ed586d",
-      "title": "René Goehrum Files Early Warning Report for Historical Ownership Positions - GlobeNewswire",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZERMZE9BS05ncDV0dGpvOUpsdF8zbS1rZkZkVnNuMVRLS1N6cHdfSnQzbWpKX0dEZURCbHB5cV81UngzT0VRc0R1djVUQzRLNTlCNlp6TENyTlF0QlFGZnNkdVMxeW0wMHpzWXJ4UHlmdTNxNzVab3pUQVVoMHR2OEJRYVNmWEszcHE4S1RtTnp1eTRsbEVodkdRUWZtVUhSYmxsZUlMQ2VGVFBwS2hHZ0h5ZFF6dmtjTUZub3lhVHRIbFAzdW9rRUZiaEtudjUxQ0NiQ01pWWJWQXlUNE5OeVdjVzlXUQ",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " René Goehrum Files Early Warning Report for Historical Ownership Positions    GlobeNewswire "
-    },
-    {
-      "id": "lead:19b5d98b7eb55190df",
-      "title": "Nov 10, 2026, 11:49 ET \n                        EARLY WARNING NEWS RELEASE\n                       \n                       This press release is being issued pursuant to the requirements of National Instrument 62-103 – The Early Warning System and Related Take-",
-      "date": "2026-11-10",
-      "url": "https://www.newswire.ca/news-releases/early-warning-news-release-801058687.html",
-      "discoveredVia": "Canada NewsWire / Acquisitions",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:11b900ac723d992a54",
-      "title": "Nov 10, 2026, 19:22 ET \n                        CUSTOM HEALTH ANNOUNCES OVERNIGHT MARKETED PUBLIC OFFERING OF UNITS AND CONCURRENT PRIVATE PLACEMENT\n                       \n                       Custom Health Holdings Inc. (TSX: CHLT) (\"Custom Health\" or the ",
-      "date": "2026-11-10",
-      "url": "https://www.newswire.ca/news-releases/custom-health-announces-overnight-marketed-public-offering-of-units-and-concurrent-private-placement-888204075.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
     }
   ],
   "usFilings": [],
@@ -1844,14 +1745,13 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
-      "relevant": 4
+      "items": 7,
+      "relevant": 3
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
@@ -1860,14 +1760,13 @@
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "relevant": 1
     },
     {
@@ -1950,9 +1849,9 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 71,
+    "disclosureLeads": 62,
     "usFilingNotices": 0,
-    "sourcesOnline": 9,
+    "sourcesOnline": 7,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
