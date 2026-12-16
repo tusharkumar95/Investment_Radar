@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-16T21:17:06.446664+00:00",
+  "testedAt": "2026-12-16T22:17:55.446063+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -36,6 +36,12 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
           "published": "Mon, 14 Dec 2026 21:30:00 GMT",
           "source": "StockTitan"
+        },
+        {
+          "title": "WHAT Is Seymour Schulich's Stake in Sherritt, and Why Does It Matter Before the December 29 Meeting? - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnRSRlZVNEpFM1V2TGtJNk1CcFJNUWN6cnJDVlZWcl9leHRwa0F0UDFCc1E3ay0wSW1HWF85OVJ3VkNuR2NnUnpJcHlqeG5HTHRib0hySHA1cXNzMTNGc1VBVE82aGJoNVBjTFI3ckx4a1JtMlNUMi1BdllGTXZUOXZEUHZ4elJYZFRqVUw0LXBDMkNiZ2xKQ3Vvd1FDWjJCTDVuQVVuZ1E5UkNoNlVTUW9QeGs5ZGhaVXIwU3VURkFIa1lkbG5v?oc=5",
+          "published": "Fri, 11 Dec 2026 09:11:00 GMT",
+          "source": "kalkine.ca"
         },
         {
           "title": "Green Rise Foods Inc. Completes Plan of Arrangement - TradingView",
@@ -76,6 +82,12 @@
           "source": "TradingView"
         },
         {
+          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRTJiMEVxTzNmOWV2YXBiYmJ5d1NkZ25WZHN2ampCbk1GLTNvRkRPWlhfalQtZjViZk11S0w1Y3lmTV9RVFdtTGZkVGYzSVB5NWpUT0VOeExpaUpoYXRQZ3pJUFRRallJM25qRklsZk9hQVM1TGtGMzlMWUlfNlctdVZrWW9HRWJGZGlURm0wbVc4QW5FYzdCMXJMOW85c3cyY1N6NmVkNmZVc1cyNS1GaTNFWXVEZE44TktOOVdocTFUQ2lDU1VvUXRjZ0pqdEhtMzhRMzk2d05CTWpjMk9ha2ZqbUtNZXRT?oc=5",
+          "published": "Wed, 16 Dec 2026 21:26:09 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
           "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
           "published": "Mon, 14 Dec 2026 21:30:00 GMT",
@@ -86,12 +98,6 @@
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lEbURwbDcwTWFXTnFSZngzWnB2UTViWC1ManZGS203bmlLTWpHRVBxWTBGQnJBNnp3aE5QQ19NMHp3UFkyaGFnb0pEUU1LMi1iNEU1Y2ZwckxhT2F4WThweWQwODVNU2pOUmtSM0JGVU5nWC1QU1VDOXBobmxwSENISTNvVFRQRDMzLTBRY0FtN1RYaTV1TGRZQUNZN2kzX2FkeExqdEtuamxsSVVjcV9BbnNuYTZFcnBHNUtfR3k0SzFCcTVJbUNsUTVxYUl1SGc?oc=5",
           "published": "Mon, 14 Dec 2026 16:38:29 GMT",
           "source": "GlobeNewswire"
-        },
-        {
-          "title": "Vireo Growth Raises Buyback Cap to 3,136,716 Voting Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFJNb2UxZzdmal83QlozV056aEdlSDRJR183czhoc2lNUGNQODl0eXhZZmJOMjljTHpmUy1rdTFHajhtLW10aG9UUzRjQlBPQkFpQm9JVTdfV0M5NWVVZVZqdG81Y2U4SzVlZGIxZkt2aWZxSl9tQnR3VFVyZnBLd0o4WEJUb003YkZ3LV9JLXRCc0ZTRDhfZWpQZXZWckUxczdMYXpiWTIyUjNoY1I0eHNVcUh0bFdMWEtjeTVxUQ?oc=5",
-          "published": "Mon, 14 Dec 2026 21:05:00 GMT",
-          "source": "StockTitan"
         }
       ]
     }
