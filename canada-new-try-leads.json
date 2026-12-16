@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T21:31:55.213899+00:00",
+  "updated": "2026-12-16T23:23:20.969660+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -24,6 +24,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Dhunseri Tea & Industries promoter group raises stake with fresh share acquisition    scanx.trade "
+    },
+    {
+      "id": "lead:209f9cb3e51b9682e5",
+      "title": "Early Warning News Release in Respect of Auro Metals Inc. - FinancialContent",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaUlDZGJXQmhsd3pkVVNueGNrVVRzaE5SR2pQaVlVUF9GbGZvYURsM2RwdGI5bjVNNFdDM3ZEYmZiNnNFSnExNDlSTlY1el8zNURSZUZFTnc4NkstTngwZHdEam1Xc0R5dTA5blhmaVlnQVFxdFVVUlZGSlBQbUR2TE9aMXBRYm96ZFAtelRQVEJYbmlzTklUVWFjU1BWRTBpRV9CckJDRU9pWnpCTm5lLV9pNjdvc09YYUgtUlY5NDZRNE9pSXFz",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning News Release in Respect of Auro Metals Inc.    FinancialContent "
     },
     {
       "id": "lead:7b19f2127e6ccd8a42",
@@ -729,7 +740,7 @@
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 8,
-      "relevant": 4
+      "relevant": 5
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -751,13 +762,15 @@
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 3,
+      "relevant": 1
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"Fairfax\" \"acquires shares\" \"TSX\" when:30d",
@@ -811,10 +824,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 8,
-    "leadCount": 64,
+    "available": 10,
+    "leadCount": 65,
     "usFilingCount": 0,
-    "needsReview": 64
+    "needsReview": 65
   },
   "officialSources": [
     {
