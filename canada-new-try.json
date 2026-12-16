@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-16T07:56:57.926137+00:00",
+  "updated": "2026-12-16T10:02:33.044085+00:00",
   "day": "2026-12-16",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.46,
-      "lastPriceDate": "2026-12-14",
-      "priceChangePct": -1.11,
+      "lastPrice": 4.5,
+      "lastPriceDate": "2026-12-15",
+      "priceChangePct": -0.22,
       "quoteStatus": "Available"
     },
     {
