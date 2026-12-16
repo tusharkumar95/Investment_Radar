@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-16T09:33:43.413482+00:00",
+  "testedAt": "2026-12-16T13:38:32.902065+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -18,6 +18,12 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E0eEthN3RYS2drYkxCckpVSUd3YjVKTGJKWktlOWhtZzQxeEx2Sk41U3R5YjV2R2RFaGlEZGNIMFlnZTBZN0phU1FPNkVNeTh1VFlaZUxFMmw3R3Bram1XdDhGMUM0bGVIRWV5VDlpN0VVUjBxU2xCamdYQTJ5REpPeE8yUU1tUGtWNm13?oc=5",
           "published": "Fri, 11 Dec 2026 22:14:00 GMT",
           "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Lincoln Gold Announces Conversion of $1,050,000 of Convertible Notes, Strengthening Balance Sheet Heading into 2027 - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQTmJQbkFnQjdGSm5vaElJN1pLZjJTaDlkTTJKUmVacWEzODlIdm11S2h3LW5KOGVlcllUMDR3ZGlsYVRJdDByWlVuZmtFeE5YUEtZUER6SjVFUTRtNWh4ZDl2RjJXR0JQSUc5MVVpVVNsU2xfSVJNc0FtSTkyZkZjdk1ZNmhiLXM1YnYtV0ZEOFBKWGVzdlhrNVBiempxUk5zV0o1Qk1CaEZGTE12YlhYQ2h5N3B5cWt5Y3h0a3dKNGMtQmZQSGczU2J6Wkk3Rzd1OTFGbkVQZzF5TXcwTlkyODFpUEJhcEZMb3NoN19BOHJydVhaV21rcDBJT0U3X3RjU01fMUpEYkEzblYtUFJDUHphTnItcUJCRVo0RWxUa01WNElXWkFjTQ?oc=5",
+          "published": "Thu, 10 Dec 2026 20:57:31 GMT",
+          "source": "The Globe and Mail"
         },
         {
           "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Shareholder Chatham to Transfer 13.4 Million Shares to CEO Andrew MacLeod - kalkine.ca",
@@ -38,10 +44,10 @@
           "source": "StockTitan"
         },
         {
-          "title": "Bleichroeder Announces Acquisition of Common Shares of Conavi Medical Corp. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmJUMzRFQmxFVnVhNms1dl9paGtBWVpVNndsX18yRWJWNzlnN0k4dkh5Zm5iakt4bDV5NXUzdGxnVFlZM2FnMVVXZmhURTZRLWZXWE12TGlBaTZXZXFRZVIzd0RtbGYwSFZlbllUZWNpVDczanU2VWpPdkRJNGFfUWVZdEdXazVQOUpYVG5raDZSWnlLNFFGTk1DUnl3NmZNRW5hTkRnOGtNQnk0TjRqczlibw?oc=5",
-          "published": "Wed, 09 Dec 2026 12:30:00 GMT",
-          "source": "Yahoo Finance"
+          "title": "WHAT Is Seymour Schulich's Stake in Sherritt, and Why Does It Matter Before the December 29 Meeting? - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnRSRlZVNEpFM1V2TGtJNk1CcFJNUWN6cnJDVlZWcl9leHRwa0F0UDFCc1E3ay0wSW1HWF85OVJ3VkNuR2NnUnpJcHlqeG5HTHRib0hySHA1cXNzMTNGc1VBVE82aGJoNVBjTFI3ckx4a1JtMlNUMi1BdllGTXZUOXZEUHZ4elJYZFRqVUw0LXBDMkNiZ2xKQ3Vvd1FDWjJCTDVuQVVuZ1E5UkNoNlVTUW9QeGs5ZGhaVXIwU3VURkFIa1lkbG5v?oc=5",
+          "published": "Fri, 11 Dec 2026 09:11:00 GMT",
+          "source": "kalkine.ca"
         },
         {
           "title": "Green Rise Foods Inc. Completes Plan of Arrangement - TradingView",
@@ -88,10 +94,10 @@
           "source": "GlobeNewswire"
         },
         {
-          "title": "ProStar Announces Upsize and Closing of Secured Convertible Debenture Financing - The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc200bjhITlY2aUc4THVnNmw5WjVQZ3h6ZFJ1RmlhX09XeXpmTkdqQUhJZTdOMTg3MTlFZXBmS29LZmRmSmFDcHVpVXl6cVdnWXU1ZldOd3k4eXpsLVV6UFVJc2c0TVRqd3BoWkRoaE1mYTJSRVdUNl82MzQ1ZEdndEZyaHlGX25vbV9fZFUzZWtBalVqNzZKSWV3V0JRT1ZMNGpXSTY4OGZMZmd3bFF0SzBOa01EbXBKdW05WGdKY05YS2tRc2VSNTM1M2U1UVY4THBpa3JlS0JiTF9ncXdYR2NpblNTWnNi0gHuAUFVX3lxTE9qc2pCclVPMmFod2R6X3JWV0syZjVlbXVvWGtMTThzbGxkTXF6SFh1VWpCamlXeExNa2VaSG9MS204NGhhOVJ1cnBpSDF2VHRJNUotN0MxNlZEQ0lmRWJkVjJqQnVtSjRrTk5vS0RLNS1lVVNWc3NJa0JHeDNZX09vSEZvcThTaWFaZTNIbGtacldvNzdEWDRVUnduNWNEeml4cXpSTTk1ZFY5YWxBeGZBQUVpZndTbTAzdUJ5VEY4aWxXaF9LVVpxWmpRWkJkc1ZPVWkwOWZ5UVdjX0hNdGJfVWJOZ3N5T3ZTemxpLUE?oc=5",
-          "published": "Wed, 09 Dec 2026 13:25:29 GMT",
-          "source": "The Manila Times"
+          "title": "Vireo Growth Raises Buyback Cap to 3,136,716 Voting Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFJNb2UxZzdmal83QlozV056aEdlSDRJR183czhoc2lNUGNQODl0eXhZZmJOMjljTHpmUy1rdTFHajhtLW10aG9UUzRjQlBPQkFpQm9JVTdfV0M5NWVVZVZqdG81Y2U4SzVlZGIxZkt2aWZxSl9tQnR3VFVyZnBLd0o4WEJUb003YkZ3LV9JLXRCc0ZTRDhfZWpQZXZWckUxczdMYXpiWTIyUjNoY1I0eHNVcUh0bFdMWEtjeTVxUQ?oc=5",
+          "published": "Mon, 14 Dec 2026 21:05:00 GMT",
+          "source": "StockTitan"
         }
       ]
     }
