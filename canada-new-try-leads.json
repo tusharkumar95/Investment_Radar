@@ -1,8 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T06:21:02.819660+00:00",
+  "updated": "2026-12-16T07:56:50.476509+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:fc368c28f2598953f0",
+      "title": "Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports - Kalkine Media",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWDdweUNnNGpsd1VUaWdIV2xFbmJlMEtaa3czTmkwZUNIaDZiVWItSEU0SzhZN2lPWUVySjNXTTdiTUphRklfUks0ekhNUC1DMjV0cVptWFFoUzg5c1ZZMDl0R0J1bGQydkdEVUYyQ1B6MURsQ0VQSVNTeHpwZEIwMDlzbmJwc3dTS3hhNlZEZERrTzFDVHVnRFdvVDlSTm1Pd2Q0WGpiXzlVY2s2LWVNWi1QS3BpRXM3dGFqNlF1SmdGNG15Ry1fTU84cWs5WGZDZk9ENUlPSHRNRy10TFVuNHh3a3g3bTMyWHctTTZJM0NoY2k1",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports    Kalkine Media "
+    },
     {
       "id": "lead:7b19f2127e6ccd8a42",
       "title": "Virtune Announces Approximately SEK 1 Billion Institutional Investment in Virtune Bitcoin Prime ETP",
@@ -706,23 +717,26 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
-      "relevant": 3
+      "items": 8,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
@@ -788,10 +802,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 7,
-    "leadCount": 62,
+    "available": 10,
+    "leadCount": 63,
     "usFilingCount": 0,
-    "needsReview": 62
+    "needsReview": 63
   },
   "officialSources": [
     {

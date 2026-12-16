@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-16T06:21:09.992884+00:00",
+  "updated": "2026-12-16T07:56:57.926137+00:00",
   "day": "2026-12-16",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -1043,6 +1043,17 @@
   ],
   "leads": [
     {
+      "id": "lead:fc368c28f2598953f0",
+      "title": "Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports - Kalkine Media",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWDdweUNnNGpsd1VUaWdIV2xFbmJlMEtaa3czTmkwZUNIaDZiVWItSEU0SzhZN2lPWUVySjNXTTdiTUphRklfUks0ekhNUC1DMjV0cVptWFFoUzg5c1ZZMDl0R0J1bGQydkdEVUYyQ1B6MURsQ0VQSVNTeHpwZEIwMDlzbmJwc3dTS3hhNlZEZERrTzFDVHVnRFdvVDlSTm1Pd2Q0WGpiXzlVY2s2LWVNWi1QS3BpRXM3dGFqNlF1SmdGNG15Ry1fTU84cWs5WGZDZk9ENUlPSHRNRy10TFVuNHh3a3g3bTMyWHctTTZJM0NoY2k1",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports    Kalkine Media "
+    },
+    {
       "id": "lead:7b19f2127e6ccd8a42",
       "title": "Virtune Announces Approximately SEK 1 Billion Institutional Investment in Virtune Bitcoin Prime ETP",
       "date": "2026-12-15",
@@ -1745,23 +1756,26 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
-      "relevant": 3
+      "items": 8,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
@@ -1849,9 +1863,9 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 62,
+    "disclosureLeads": 63,
     "usFilingNotices": 0,
-    "sourcesOnline": 7,
+    "sourcesOnline": 10,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
