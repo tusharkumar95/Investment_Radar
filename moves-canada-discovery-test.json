@@ -1,11 +1,55 @@
 {
-  "testedAt": "2026-12-16T07:07:17.229429+00:00",
+  "testedAt": "2026-12-16T09:33:43.413482+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 7,
+      "items": [
+        {
+          "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
+          "published": "Mon, 14 Dec 2026 19:48:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "G2S2 CAPITAL INC. ANNOUNCES INCREASED INVESTMENT IN WESTERN ENERGY SERVICES CORP. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E0eEthN3RYS2drYkxCckpVSUd3YjVKTGJKWktlOWhtZzQxeEx2Sk41U3R5YjV2R2RFaGlEZGNIMFlnZTBZN0phU1FPNkVNeTh1VFlaZUxFMmw3R3Bram1XdDhGMUM0bGVIRWV5VDlpN0VVUjBxU2xCamdYQTJ5REpPeE8yUU1tUGtWNm13?oc=5",
+          "published": "Fri, 11 Dec 2026 22:14:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Shareholder Chatham to Transfer 13.4 Million Shares to CEO Andrew MacLeod - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdkxVU25XS2s3N2wxZDFMNkxiV3NlV1hzM2R1dF8zSW0tT1N6YXpOSWRkdUJFQzFpRUxVak9zS2JOVjNsVS10YlZ6c2o2ck5Qa1dQdmNsZmU2Ykg0LXY3WHBTNm4tRHZxSWVVSFhEVDNKNU4wYTcwR1FZb0pXUkNlVkY5QkswVWcxSnJSMFJ2UzZXbkh6bUtXX2xsTTdLYUdYdGQwQTU5bmxEQzlrYW5XZ3U5TWNOOEVEOGQ2MW41N0VWc0Y5VjFUS2JBQkpVTjNJUTZIX25kTm9xcnpoZVE?oc=5",
+          "published": "Mon, 14 Dec 2026 11:49:00 GMT",
+          "source": "kalkine.ca"
+        },
+        {
+          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
+          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
+          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
+          "source": "StockTitan"
+        },
+        {
+          "title": "Bleichroeder Announces Acquisition of Common Shares of Conavi Medical Corp. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmJUMzRFQmxFVnVhNms1dl9paGtBWVpVNndsX18yRWJWNzlnN0k4dkh5Zm5iakt4bDV5NXUzdGxnVFlZM2FnMVVXZmhURTZRLWZXWE12TGlBaTZXZXFRZVIzd0RtbGYwSFZlbllUZWNpVDczanU2VWpPdkRJNGFfUWVZdEdXazVQOUpYVG5raDZSWnlLNFFGTk1DUnl3NmZNRW5hTkRnOGtNQnk0TjRqczlibw?oc=5",
+          "published": "Wed, 09 Dec 2026 12:30:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Green Rise Foods Inc. Completes Plan of Arrangement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjF6WHpzd2lyb1NnSENqek5hY2E1X0dYTVE3WTN6Y2s3Y0c4VTVCT1FjYXNFbXRwWkhkYkVXak9CdEpUN1dTM0JXTHo5bkVYcUk1QXVRbkQ5LVU1azZlUnFQc3RqZDMzcnNPaHpaRWNCa1ptZkNxMGo2SXVOTnNiV3VCS1N6RlBVdGN5RExxblVDX2NQVTljOGk5WjNSUldhNkQzVGdWNTdRVG84aTdYTw?oc=5",
+          "published": "Tue, 15 Dec 2026 23:59:00 GMT",
+          "source": "TradingView"
+        }
+      ]
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
@@ -22,8 +66,34 @@
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 4,
+      "items": [
+        {
+          "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
+          "published": "Mon, 14 Dec 2026 19:48:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
+          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
+          "source": "StockTitan"
+        },
+        {
+          "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc. - GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lEbURwbDcwTWFXTnFSZngzWnB2UTViWC1ManZGS203bmlLTWpHRVBxWTBGQnJBNnp3aE5QQ19NMHp3UFkyaGFnb0pEUU1LMi1iNEU1Y2ZwckxhT2F4WThweWQwODVNU2pOUmtSM0JGVU5nWC1QU1VDOXBobmxwSENISTNvVFRQRDMzLTBRY0FtN1RYaTV1TGRZQUNZN2kzX2FkeExqdEtuamxsSVVjcV9BbnNuYTZFcnBHNUtfR3k0SzFCcTVJbUNsUTVxYUl1SGc?oc=5",
+          "published": "Mon, 14 Dec 2026 16:38:29 GMT",
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "ProStar Announces Upsize and Closing of Secured Convertible Debenture Financing - The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc200bjhITlY2aUc4THVnNmw5WjVQZ3h6ZFJ1RmlhX09XeXpmTkdqQUhJZTdOMTg3MTlFZXBmS29LZmRmSmFDcHVpVXl6cVdnWXU1ZldOd3k4eXpsLVV6UFVJc2c0TVRqd3BoWkRoaE1mYTJSRVdUNl82MzQ1ZEdndEZyaHlGX25vbV9fZFUzZWtBalVqNzZKSWV3V0JRT1ZMNGpXSTY4OGZMZmd3bFF0SzBOa01EbXBKdW05WGdKY05YS2tRc2VSNTM1M2U1UVY4THBpa3JlS0JiTF9ncXdYR2NpblNTWnNi0gHuAUFVX3lxTE9qc2pCclVPMmFod2R6X3JWV0syZjVlbXVvWGtMTThzbGxkTXF6SFh1VWpCamlXeExNa2VaSG9MS204NGhhOVJ1cnBpSDF2VHRJNUotN0MxNlZEQ0lmRWJkVjJqQnVtSjRrTk5vS0RLNS1lVVNWc3NJa0JHeDNZX09vSEZvcThTaWFaZTNIbGtacldvNzdEWDRVUnduNWNEeml4cXpSTTk1ZFY5YWxBeGZBQUVpZndTbTAzdUJ5VEY4aWxXaF9LVVpxWmpRWkJkc1ZPVWkwOWZ5UVdjX0hNdGJfVWJOZ3N5T3ZTemxpLUE?oc=5",
+          "published": "Wed, 09 Dec 2026 13:25:29 GMT",
+          "source": "The Manila Times"
+        }
+      ]
     }
   ]
 }
