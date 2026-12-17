@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-17T08:42:07.854952+00:00",
+  "testedAt": "2026-12-17T17:59:01.653445+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 10,
+      "count": 8,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -14,16 +14,10 @@
           "source": "TradingView"
         },
         {
-          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRTJiMEVxTzNmOWV2YXBiYmJ5d1NkZ25WZHN2ampCbk1GLTNvRkRPWlhfalQtZjViZk11S0w1Y3lmTV9RVFdtTGZkVGYzSVB5NWpUT0VOeExpaUpoYXRQZ3pJUFRRallJM25qRklsZk9hQVM1TGtGMzlMWUlfNlctdVZrWW9HRWJGZGlURm0wbVc4QW5FYzdCMXJMOW85c3cyY1N6NmVkNmZVc1cyNS1GaTNFWXVEZE44TktOOVdocTFUQ2lDU1VvUXRjZ0pqdEhtMzhRMzk2d05CTWpjMk9ha2ZqbUtNZXRT?oc=5",
-          "published": "Wed, 16 Dec 2026 21:26:09 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "G2S2 CAPITAL INC. ANNOUNCES INCREASED INVESTMENT IN WESTERN ENERGY SERVICES CORP. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb1BMemQ3Z2tGOTB2ckNmaXpIY2dzM2h3RW9RdENOV1poQjRJVFdVOWs5LUtvazAzVmtmMlhzMXp6dTFIcEEwbG0tdFNYT1MwV0lfbHZuOTRGUGllaG1CLTRtSGdoeHk3OFcyajd1dDhfdDlENDFiTVNBNXZES1VnSmw5b1gzaHM4ZFE?oc=5",
-          "published": "Fri, 11 Dec 2026 22:14:00 GMT",
-          "source": "Yahoo Finance"
+          "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - Toronto Star",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOXE3QTFQWVM2LTdLcTUxUlJteHFnNmwzemN1ZjIwU2FZZmNKOG16TVhERzdRZERSQ05zc21PcnYyYTN3NDdEcnZQUGd3bVhVZHl5ek5qcVJOLVV0OTZqYWM0MEZNcG5YSGtpcHdHZkhRLVBJWVZZdVIxcm9CS3ZQOUZSd0FySl9UamJDX0R0VVg5VGRHNVJ3LVlQb2ZTaWw0M0FoYS1DUXVlMDBDOHJFT1dqdnlTeFRZMGhhRVR1ZjhITkJLODR4dmVWR2dGV2JCM25XSDBNcWJLMmNkdTVFV0Jzbw?oc=5",
+          "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+          "source": "Toronto Star"
         },
         {
           "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Shareholder Chatham to Transfer 13.4 Million Shares to CEO Andrew MacLeod - kalkine.ca",
@@ -44,18 +38,6 @@
           "source": "StockTitan"
         },
         {
-          "title": "Lincoln Gold Announces Conversion of $1,050,000 of Convertible Notes, Strengthening Balance Sheet Heading into 2027 - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQTmJQbkFnQjdGSm5vaElJN1pLZjJTaDlkTTJKUmVacWEzODlIdm11S2h3LW5KOGVlcllUMDR3ZGlsYVRJdDByWlVuZmtFeE5YUEtZUER6SjVFUTRtNWh4ZDl2RjJXR0JQSUc5MVVpVVNsU2xfSVJNc0FtSTkyZkZjdk1ZNmhiLXM1YnYtV0ZEOFBKWGVzdlhrNVBiempxUk5zV0o1Qk1CaEZGTE12YlhYQ2h5N3B5cWt5Y3h0a3dKNGMtQmZQSGczU2J6Wkk3Rzd1OTFGbkVQZzF5TXcwTlkyODFpUEJhcEZMb3NoN19BOHJydVhaV21rcDBJT0U3X3RjU01fMUpEYkEzblYtUFJDUHphTnItcUJCRVo0RWxUa01WNElXWkFjTQ?oc=5",
-          "published": "Thu, 10 Dec 2026 20:57:31 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Lincoln Gold Mining Inc. (TSXV:LMG) Chair Converts $1.05 Million of Notes into Shares, Trimming Debt - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWlPaTdEaUZvc3ZyN1h0Y3hiSEtuZXZKOVBHYU02c2E4X3Z2di1jOTZrNFpUYkN5Q3BDNU9yVHpiUXhPa21XZTRyYWNfTkx5dTZ2bjhTMlhaUmFYQjM3YWtwSmVNZGF2bkpiVzhyVzlWc1ZLRjFlSklzQzJHd2xpSEE3R3NLdHgzcjY4empVMVJaMC0zeVdFUDc5REdLWTNkMGdaUjZ0TG5TSldjYkoyUTZ5Mkg4Q3VFWHNPMzZnUWFGUQ?oc=5",
-          "published": "Fri, 11 Dec 2026 12:58:00 GMT",
-          "source": "kalkine.ca"
-        },
-        {
           "title": "Green Rise Foods Inc. Completes Plan of Arrangement - TradingView",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjF6WHpzd2lyb1NnSENqek5hY2E1X0dYTVE3WTN6Y2s3Y0c4VTVCT1FjYXNFbXRwWkhkYkVXak9CdEpUN1dTM0JXTHo5bkVYcUk1QXVRbkQ5LVU1azZlUnFQc3RqZDMzcnNPaHpaRWNCa1ptZkNxMGo2SXVOTnNiV3VCS1N6RlBVdGN5RExxblVDX2NQVTljOGk5WjNSUldhNkQzVGdWNTdRVG84aTdYTw?oc=5",
           "published": "Tue, 15 Dec 2026 23:59:00 GMT",
@@ -66,6 +48,12 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM2txVG85emM2dzFFU2ZmWnpPNWFRNnpGOWgxNGxTMjJKTHR1RG95WlVHRThWaE00NHI1X3A4TEtRN2U5S2dvc3lsOEdoY0UyVi10bzRlTkVDa0VSR1lDaWZJSjB2dWtWVzhJWlpsY0NuYnVBU1ZEZzBUekNPQ0tZd0JCSllMbUVEckg3eWR4T2VZdDJYTktTelYyZi1IU0NfWlQzUDJWRXRkVkdLQnJxNURDeHFqUnc2WjRXOUtSYXRBRjdpZ3E5Q0hjOEw3aUE4d1dvbw?oc=5",
           "published": "Wed, 16 Dec 2026 17:54:00 GMT",
           "source": "Kalkine Media"
+        },
+        {
+          "title": "Loblaw stock raises EQB holding to 24.97% in new filing - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObl81Z3BOUFlDQkhRMzJ0c0pjY0xfTmtQejhKWFd2WW9NcHBvemRUNElxWDZ0anNDU2NNUUVUbW5remlUMmdmSnNrWTNQY2VtaWdiVWk5LWZEUVVlbUVia0RBTlREWjB4cVF4REZxUVdaSGU5UEg3YVR6QkFNT2tIRW1UNVUwa08waHNhdGhORlI4QjhNbGVVVlRDV25LNzNwR3VwdHVMbmpIeUptRVVibXctbmtRRnVScDRBLVpLY2xyNDg?oc=5",
+          "published": "Thu, 17 Dec 2026 12:40:50 GMT",
+          "source": "AD HOC NEWS"
         }
       ]
     },
