@@ -1,19 +1,8 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T02:56:48.696927+00:00",
+  "updated": "2026-12-17T18:13:50.875887+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
-    {
-      "id": "lead:aef461447dc34d700a",
-      "title": "T1 Energy Announces Launch of Proposed Public Offering",
-      "date": "2026-12-17",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423210/0/en/t1-energy-announces-launch-of-proposed-public-offering.html",
-      "discoveredVia": "GlobeNewswire / Public Companies",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " AUSTIN, Texas and NEW YORK, Dec.  16, 2026  (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (“T1,” “T1 Energy,” or the “Company”) today announced that it has commenced a public offering (the “Offering”), subject to market and other conditions, to offer and sell shares of its common stock (or pre-fund"
-    },
     {
       "id": "lead:fc368c28f2598953f0",
       "title": "Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports - Kalkine Media",
@@ -26,17 +15,6 @@
       "summary": " Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports    Kalkine Media "
     },
     {
-      "id": "lead:a84bb692cf589340ee",
-      "title": "First Majestic Announces Acquisition of Endeavour Silver to Create the Leading Primary Silver Producer",
-      "date": "2026-12-16",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422415/0/en/first-majestic-announces-acquisition-of-endeavour-silver-to-create-the-leading-primary-silver-producer.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " VANCOUVER, British Columbia, Dec.  16, 2026  (GLOBE NEWSWIRE) -- First Majestic Silver Corp. (“First Majestic”) (NYSE:AG) (TSX:AG) (FSE:FMV) and Endeavour Silver Corp. (“Endeavour”) (NYSE:EXK) (TSX:EDR) (FSE:EJD) are pleased to announce that they have entered into a definitive agreement (the “Arran"
-    },
-    {
       "id": "lead:89d6c5f78bbcab1c8d",
       "title": "Esker Infrastructure Corp. Announces Extension of Closing Date for Brokered Private Placement Led by Canaccord Genuity",
       "date": "2026-12-16",
@@ -46,6 +24,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": "Esker Infrastructure Corp. Announces Extension of Closing Date for Brokered Private Placement Led by Canaccord Genuity"
+    },
+    {
+      "id": "lead:773769bcc2ed881e5a",
+      "title": "Helium Evolution closes $25 million private placement with insider safeguards - scanx.trade",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Helium Evolution closes $25 million private placement with insider safeguards    scanx.trade "
     },
     {
       "id": "lead:759b72a49d6774ff4c",
@@ -114,17 +103,6 @@
       "summary": "  Stockholm, 15 December 2026  - Virtune AB (publ) today announces its intention to carry out a private placement of approximately SEK 1 billion to an institutional investor in Virtune Bitcoin Prime ETP (ISIN: SE0027598038).  The investment will be executed in kind, whereby the investor transfers Bi"
     },
     {
-      "id": "lead:4e6e8fac81aef83e5f",
-      "title": "Bunker Hill Announces Overnight Marketed Public Offering of Units",
-      "date": "2026-12-15",
-      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422229/0/en/bunker-hill-announces-overnight-marketed-public-offering-of-units.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " KELLOGG, Idaho, Dec.  15, 2026  (GLOBE NEWSWIRE) -- Bunker Hill Silver Corp. (TSX: BNKR; OTCQB: BHLL) (“Bunker Hill” or the “Company”) is pleased to announce that it intends to offer and sell units of the Company (the “Units”) in an overnight marketed public offering (the “Offering”). Each Unit wil"
-    },
-    {
       "id": "lead:cea0d7cd2ecf17a5fc",
       "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
       "date": "2026-12-14",
@@ -156,17 +134,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " MUSCATINE, Iowa, Dec.  14, 2026  (GLOBE NEWSWIRE) --  HNI Corporation  (NYSE: HNI) today announced that it has entered into an accelerated share repurchase (“ASR”) agreement with a financial institution to repurchase an aggregate of $50 million of the Corporation’s common stock. "
-    },
-    {
-      "id": "lead:773769bcc2ed881e5a",
-      "title": "Helium Evolution closes $25 million private placement with insider safeguards - scanx.trade",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Helium Evolution closes $25 million private placement with insider safeguards    scanx.trade "
     },
     {
       "id": "lead:50f9c0010c5285ffb4",
@@ -800,27 +767,24 @@
   "sourceHealth": [
     {
       "name": "GlobeNewswire / Major Shareholders",
-      "ok": true,
-      "items": 20,
-      "relevant": 3
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Insider Buy-Sell",
-      "ok": true,
-      "items": 20,
-      "relevant": 1
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "GlobeNewswire / Public Companies",
-      "ok": true,
-      "items": 20,
-      "relevant": 3
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
-      "relevant": 5
+      "items": 7,
+      "relevant": 3
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -843,8 +807,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 3,
-      "relevant": 1
+      "items": 4,
+      "relevant": 2
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -867,8 +831,8 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 2,
-      "relevant": 1
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -904,10 +868,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 13,
-    "leadCount": 72,
+    "available": 10,
+    "leadCount": 69,
     "usFilingCount": 0,
-    "needsReview": 72
+    "needsReview": 69
   },
   "officialSources": [
     {
