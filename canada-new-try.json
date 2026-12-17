@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-17T18:13:58.543258+00:00",
+  "updated": "2026-12-17T21:04:11.920584+00:00",
   "day": "2026-12-17",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -489,9 +489,9 @@
           "price": 3.6
         }
       ],
-      "lastPrice": 3.285,
+      "lastPrice": 3.23,
       "lastPriceDate": "2026-12-17",
-      "priceChangePct": -18.08,
+      "priceChangePct": -19.45,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": 4.74
         }
       ],
-      "lastPrice": 4.6,
+      "lastPrice": 4.55,
       "lastPriceDate": "2026-12-17",
-      "priceChangePct": 2.0,
+      "priceChangePct": 0.89,
       "quoteStatus": "Available"
     },
     {
@@ -621,9 +621,9 @@
           "price": 0.01
         }
       ],
-      "lastPrice": 0.01,
-      "lastPriceDate": "2026-12-16",
-      "priceChangePct": -88.89,
+      "lastPrice": 0.005,
+      "lastPriceDate": "2026-12-17",
+      "priceChangePct": -94.44,
       "quoteStatus": "Available"
     },
     {
@@ -1822,7 +1822,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
+      "items": 8,
       "relevant": 3
     },
     {
@@ -1846,8 +1846,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 4,
-      "relevant": 2
+      "items": 3,
+      "relevant": 1
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
