@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-16T23:23:30.082894+00:00",
+  "updated": "2026-12-17T02:56:56.736618+00:00",
   "day": "2026-12-16",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -622,7 +622,7 @@
         }
       ],
       "lastPrice": 0.01,
-      "lastPriceDate": "2026-12-15",
+      "lastPriceDate": "2026-12-16",
       "priceChangePct": -88.89,
       "quoteStatus": "Available"
     },
@@ -955,7 +955,7 @@
         "Blue Moon Metals Inc."
       ],
       "latestDisclosure": "2026-10-19",
-      "candidateArticles": 16,
+      "candidateArticles": 17,
       "status": "Verified transactions found"
     },
     {
@@ -1043,6 +1043,17 @@
   ],
   "leads": [
     {
+      "id": "lead:aef461447dc34d700a",
+      "title": "T1 Energy Announces Launch of Proposed Public Offering",
+      "date": "2026-12-17",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423210/0/en/t1-energy-announces-launch-of-proposed-public-offering.html",
+      "discoveredVia": "GlobeNewswire / Public Companies",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " AUSTIN, Texas and NEW YORK, Dec.  16, 2026  (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (“T1,” “T1 Energy,” or the “Company”) today announced that it has commenced a public offering (the “Offering”), subject to market and other conditions, to offer and sell shares of its common stock (or pre-fund"
+    },
+    {
       "id": "lead:fc368c28f2598953f0",
       "title": "Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports - Kalkine Media",
       "date": "2026-12-16",
@@ -1052,6 +1063,50 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Greenhawk Resources Completes $500K Private Placement and $507.5K Debt Settlement, Issues Insider Early Warning Reports    Kalkine Media "
+    },
+    {
+      "id": "lead:a84bb692cf589340ee",
+      "title": "First Majestic Announces Acquisition of Endeavour Silver to Create the Leading Primary Silver Producer",
+      "date": "2026-12-16",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422415/0/en/first-majestic-announces-acquisition-of-endeavour-silver-to-create-the-leading-primary-silver-producer.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " VANCOUVER, British Columbia, Dec.  16, 2026  (GLOBE NEWSWIRE) -- First Majestic Silver Corp. (“First Majestic”) (NYSE:AG) (TSX:AG) (FSE:FMV) and Endeavour Silver Corp. (“Endeavour”) (NYSE:EXK) (TSX:EDR) (FSE:EJD) are pleased to announce that they have entered into a definitive agreement (the “Arran"
+    },
+    {
+      "id": "lead:89d6c5f78bbcab1c8d",
+      "title": "Esker Infrastructure Corp. Announces Extension of Closing Date for Brokered Private Placement Led by Canaccord Genuity",
+      "date": "2026-12-16",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423200/0/en/esker-infrastructure-corp-announces-extension-of-closing-date-for-brokered-private-placement-led-by-canaccord-genuity.html",
+      "discoveredVia": "GlobeNewswire / Public Companies",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": "Esker Infrastructure Corp. Announces Extension of Closing Date for Brokered Private Placement Led by Canaccord Genuity"
+    },
+    {
+      "id": "lead:759b72a49d6774ff4c",
+      "title": "AutoZone Authorizes Additional Stock Repurchase",
+      "date": "2026-12-16",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423187/3935/en/autozone-authorizes-additional-stock-repurchase.html",
+      "discoveredVia": "GlobeNewswire / Public Companies",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " MEMPHIS, Tenn., Dec.  16, 2026  (GLOBE NEWSWIRE) -- AutoZone, Inc. (NYSE: AZO), today, announced its Board of Directors authorized the repurchase of an additional $1.5 billion of the Company’s common stock in connection with its ongoing share repurchase program. Since the inception of the repurchas"
+    },
+    {
+      "id": "lead:7388eb5444735deb38",
+      "title": "Briarwood Capital Partners LP Exceeds a 10% Holding in Pason Systems Inc.",
+      "date": "2026-12-16",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422306/0/en/briarwood-capital-partners-lp-exceeds-a-10-holding-in-pason-systems-inc.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " NEW YORK, Dec.  15, 2026  (GLOBE NEWSWIRE) -- Briarwood Capital Partners LP (“ Briarwood ”) announces that it has purchased 304,600 common shares (the “ Pason Shares ”) of Pason Systems Inc. (“ Pason ”) in normal course transactions on the Toronto Stock Exchange, with the result that Briarwood owns"
     },
     {
       "id": "lead:4c03563f033bdc10d7",
@@ -1076,6 +1131,17 @@
       "summary": " Early Warning News Release in Respect of Auro Metals Inc.    FinancialContent "
     },
     {
+      "id": "lead:13ae30293f811ef414",
+      "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc.",
+      "date": "2026-12-16",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423120/0/en/james-cacioppo-acquires-additional-securities-of-jushi-holdings-inc.html",
+      "discoveredVia": "GlobeNewswire / Insider Buy-Sell",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " BOCA RATON, Fla., Dec.  16, 2026  (GLOBE NEWSWIRE) -- James Cacioppo, Chief Executive Officer, Chairman, and Founder of Jushi Holdings Inc. (the \" Company \"), announced today that, on December 16, 2026, he acquired 23,809,524 units of the Company (the \" Units \") for a price of US$0.42 per Unit and "
+    },
+    {
       "id": "lead:7b19f2127e6ccd8a42",
       "title": "Virtune Announces Approximately SEK 1 Billion Institutional Investment in Virtune Bitcoin Prime ETP",
       "date": "2026-12-15",
@@ -1085,6 +1151,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": "  Stockholm, 15 December 2026  - Virtune AB (publ) today announces its intention to carry out a private placement of approximately SEK 1 billion to an institutional investor in Virtune Bitcoin Prime ETP (ISIN: SE0027598038).  The investment will be executed in kind, whereby the investor transfers Bi"
+    },
+    {
+      "id": "lead:4e6e8fac81aef83e5f",
+      "title": "Bunker Hill Announces Overnight Marketed Public Offering of Units",
+      "date": "2026-12-15",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422229/0/en/bunker-hill-announces-overnight-marketed-public-offering-of-units.html",
+      "discoveredVia": "GlobeNewswire / Major Shareholders",
+      "type": "Potential / incomplete — verify status",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " KELLOGG, Idaho, Dec.  15, 2026  (GLOBE NEWSWIRE) -- Bunker Hill Silver Corp. (TSX: BNKR; OTCQB: BHLL) (“Bunker Hill” or the “Company”) is pleased to announce that it intends to offer and sell units of the Company (the “Units”) in an overnight marketed public offering (the “Offering”). Each Unit wil"
     },
     {
       "id": "lead:cea0d7cd2ecf17a5fc",
@@ -1762,18 +1839,21 @@
   "sourceHealth": [
     {
       "name": "GlobeNewswire / Major Shareholders",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 3
     },
     {
       "name": "GlobeNewswire / Insider Buy-Sell",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 1
     },
     {
       "name": "GlobeNewswire / Public Companies",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "relevant": 3
     },
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
@@ -1885,9 +1965,9 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 65,
+    "disclosureLeads": 72,
     "usFilingNotices": 0,
-    "sourcesOnline": 10,
+    "sourcesOnline": 13,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
