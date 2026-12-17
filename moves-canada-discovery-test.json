@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-16T22:17:55.446063+00:00",
+  "testedAt": "2026-12-17T01:51:48.080331+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -14,10 +14,16 @@
           "source": "TradingView"
         },
         {
-          "title": "G2S2 CAPITAL INC. ANNOUNCES INCREASED INVESTMENT IN WESTERN ENERGY SERVICES CORP. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E0eEthN3RYS2drYkxCckpVSUd3YjVKTGJKWktlOWhtZzQxeEx2Sk41U3R5YjV2R2RFaGlEZGNIMFlnZTBZN0phU1FPNkVNeTh1VFlaZUxFMmw3R3Bram1XdDhGMUM0bGVIRWV5VDlpN0VVUjBxU2xCamdYQTJ5REpPeE8yUU1tUGtWNm13?oc=5",
+          "title": "Lincoln Gold Announces Conversion of $1,050,000 of Convertible Notes, Strengthening Balance Sheet Heading into 2027 - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQTmJQbkFnQjdGSm5vaElJN1pLZjJTaDlkTTJKUmVacWEzODlIdm11S2h3LW5KOGVlcllUMDR3ZGlsYVRJdDByWlVuZmtFeE5YUEtZUER6SjVFUTRtNWh4ZDl2RjJXR0JQSUc5MVVpVVNsU2xfSVJNc0FtSTkyZkZjdk1ZNmhiLXM1YnYtV0ZEOFBKWGVzdlhrNVBiempxUk5zV0o1Qk1CaEZGTE12YlhYQ2h5N3B5cWt5Y3h0a3dKNGMtQmZQSGczU2J6Wkk3Rzd1OTFGbkVQZzF5TXcwTlkyODFpUEJhcEZMb3NoN19BOHJydVhaV21rcDBJT0U3X3RjU01fMUpEYkEzblYtUFJDUHphTnItcUJCRVo0RWxUa01WNElXWkFjTQ?oc=5",
+          "published": "Thu, 10 Dec 2026 20:57:31 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "G2S2 CAPITAL INC. ANNOUNCES INCREASED INVESTMENT IN WESTERN ENERGY SERVICES CORP. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb1BMemQ3Z2tGOTB2ckNmaXpIY2dzM2h3RW9RdENOV1poQjRJVFdVOWs5LUtvazAzVmtmMlhzMXp6dTFIcEEwbG0tdFNYT1MwV0lfbHZuOTRGUGllaG1CLTRtSGdoeHk3OFcyajd1dDhfdDlENDFiTVNBNXZES1VnSmw5b1gzaHM4ZFE?oc=5",
           "published": "Fri, 11 Dec 2026 22:14:00 GMT",
-          "source": "Yahoo! Finance Canada"
+          "source": "Yahoo Finance"
         },
         {
           "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Shareholder Chatham to Transfer 13.4 Million Shares to CEO Andrew MacLeod - kalkine.ca",
