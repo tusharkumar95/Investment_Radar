@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-17T01:51:48.080331+00:00",
+  "testedAt": "2026-12-17T08:42:07.854952+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -14,9 +14,9 @@
           "source": "TradingView"
         },
         {
-          "title": "Lincoln Gold Announces Conversion of $1,050,000 of Convertible Notes, Strengthening Balance Sheet Heading into 2027 - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQTmJQbkFnQjdGSm5vaElJN1pLZjJTaDlkTTJKUmVacWEzODlIdm11S2h3LW5KOGVlcllUMDR3ZGlsYVRJdDByWlVuZmtFeE5YUEtZUER6SjVFUTRtNWh4ZDl2RjJXR0JQSUc5MVVpVVNsU2xfSVJNc0FtSTkyZkZjdk1ZNmhiLXM1YnYtV0ZEOFBKWGVzdlhrNVBiempxUk5zV0o1Qk1CaEZGTE12YlhYQ2h5N3B5cWt5Y3h0a3dKNGMtQmZQSGczU2J6Wkk3Rzd1OTFGbkVQZzF5TXcwTlkyODFpUEJhcEZMb3NoN19BOHJydVhaV21rcDBJT0U3X3RjU01fMUpEYkEzblYtUFJDUHphTnItcUJCRVo0RWxUa01WNElXWkFjTQ?oc=5",
-          "published": "Thu, 10 Dec 2026 20:57:31 GMT",
+          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRTJiMEVxTzNmOWV2YXBiYmJ5d1NkZ25WZHN2ampCbk1GLTNvRkRPWlhfalQtZjViZk11S0w1Y3lmTV9RVFdtTGZkVGYzSVB5NWpUT0VOeExpaUpoYXRQZ3pJUFRRallJM25qRklsZk9hQVM1TGtGMzlMWUlfNlctdVZrWW9HRWJGZGlURm0wbVc4QW5FYzdCMXJMOW85c3cyY1N6NmVkNmZVc1cyNS1GaTNFWXVEZE44TktOOVdocTFUQ2lDU1VvUXRjZ0pqdEhtMzhRMzk2d05CTWpjMk9ha2ZqbUtNZXRT?oc=5",
+          "published": "Wed, 16 Dec 2026 21:26:09 GMT",
           "source": "The Globe and Mail"
         },
         {
@@ -44,9 +44,15 @@
           "source": "StockTitan"
         },
         {
-          "title": "WHAT Is Seymour Schulich's Stake in Sherritt, and Why Does It Matter Before the December 29 Meeting? - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnRSRlZVNEpFM1V2TGtJNk1CcFJNUWN6cnJDVlZWcl9leHRwa0F0UDFCc1E3ay0wSW1HWF85OVJ3VkNuR2NnUnpJcHlqeG5HTHRib0hySHA1cXNzMTNGc1VBVE82aGJoNVBjTFI3ckx4a1JtMlNUMi1BdllGTXZUOXZEUHZ4elJYZFRqVUw0LXBDMkNiZ2xKQ3Vvd1FDWjJCTDVuQVVuZ1E5UkNoNlVTUW9QeGs5ZGhaVXIwU3VURkFIa1lkbG5v?oc=5",
-          "published": "Fri, 11 Dec 2026 09:11:00 GMT",
+          "title": "Lincoln Gold Announces Conversion of $1,050,000 of Convertible Notes, Strengthening Balance Sheet Heading into 2027 - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQTmJQbkFnQjdGSm5vaElJN1pLZjJTaDlkTTJKUmVacWEzODlIdm11S2h3LW5KOGVlcllUMDR3ZGlsYVRJdDByWlVuZmtFeE5YUEtZUER6SjVFUTRtNWh4ZDl2RjJXR0JQSUc5MVVpVVNsU2xfSVJNc0FtSTkyZkZjdk1ZNmhiLXM1YnYtV0ZEOFBKWGVzdlhrNVBiempxUk5zV0o1Qk1CaEZGTE12YlhYQ2h5N3B5cWt5Y3h0a3dKNGMtQmZQSGczU2J6Wkk3Rzd1OTFGbkVQZzF5TXcwTlkyODFpUEJhcEZMb3NoN19BOHJydVhaV21rcDBJT0U3X3RjU01fMUpEYkEzblYtUFJDUHphTnItcUJCRVo0RWxUa01WNElXWkFjTQ?oc=5",
+          "published": "Thu, 10 Dec 2026 20:57:31 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Lincoln Gold Mining Inc. (TSXV:LMG) Chair Converts $1.05 Million of Notes into Shares, Trimming Debt - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWlPaTdEaUZvc3ZyN1h0Y3hiSEtuZXZKOVBHYU02c2E4X3Z2di1jOTZrNFpUYkN5Q3BDNU9yVHpiUXhPa21XZTRyYWNfTkx5dTZ2bjhTMlhaUmFYQjM3YWtwSmVNZGF2bkpiVzhyVzlWc1ZLRjFlSklzQzJHd2xpSEE3R3NLdHgzcjY4empVMVJaMC0zeVdFUDc5REdLWTNkMGdaUjZ0TG5TSldjYkoyUTZ5Mkg4Q3VFWHNPMzZnUWFGUQ?oc=5",
+          "published": "Fri, 11 Dec 2026 12:58:00 GMT",
           "source": "kalkine.ca"
         },
         {
