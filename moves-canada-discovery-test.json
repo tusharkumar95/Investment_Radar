@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-18T00:53:02.193307+00:00",
+  "testedAt": "2026-12-18T08:35:50.808716+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -26,12 +26,6 @@
           "source": "FF News"
         },
         {
-          "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Shareholder Chatham to Transfer 13.4 Million Shares to CEO Andrew MacLeod - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdkxVU25XS2s3N2wxZDFMNkxiV3NlV1hzM2R1dF8zSW0tT1N6YXpOSWRkdUJFQzFpRUxVak9zS2JOVjNsVS10YlZ6c2o2ck5Qa1dQdmNsZmU2Ykg0LXY3WHBTNm4tRHZxSWVVSFhEVDNKNU4wYTcwR1FZb0pXUkNlVkY5QkswVWcxSnJSMFJ2UzZXbkh6bUtXX2xsTTdLYUdYdGQwQTU5bmxEQzlrYW5XZ3U5TWNOOEVEOGQ2MW41N0VWc0Y5VjFUS2JBQkpVTjNJUTZIX25kTm9xcnpoZVE?oc=5",
-          "published": "Mon, 14 Dec 2026 11:49:00 GMT",
-          "source": "kalkine.ca"
-        },
-        {
           "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
           "published": "Wed, 16 Dec 2026 00:15:00 GMT",
@@ -42,6 +36,12 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
           "published": "Mon, 14 Dec 2026 21:30:00 GMT",
           "source": "StockTitan"
+        },
+        {
+          "title": "Joseph Khunaysir - Shareholder News Release - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHdsOWpEVHRmZTd5RmFvV0VHbWl3X0g3a29FQWFidGNfZHdtR2lMdnBGT3lFeW43c2dHYW5qcUhSbDZPaGtVejRvbEhwaDZ4cUhRWXVMUWNfTzJFd1ZJWV83Y19MRnh1NlREajhmTVBSMU9DRHFFS3daa1JIT2ZDOTdHd0wwSmNXSDM4THJWNHZoc296akV4SjNRblliNUxlb2toZA?oc=5",
+          "published": "Fri, 18 Dec 2026 00:23:00 GMT",
+          "source": "TradingView"
         },
         {
           "title": "Green Rise Foods Inc. Completes Plan of Arrangement - TradingView",
@@ -72,40 +72,8 @@
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": true,
-      "count": 5,
-      "items": [
-        {
-          "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
-          "published": "Mon, 14 Dec 2026 19:48:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "FNX Announces Closing of First Tranche of Private Placement - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkktN2Z1M1BGZ2hBWjRGRnNHUE5XQXlqZXhDWHdUVFk4NnA1QWtETG0tUTVlVlJYUFhTdngwcjRDejJxMUtzYnYzNnFKaElfWVJsR20yRUdQbGd0UkdwYmFjXzlwWkhTeHRvSHlZODZ6aGFTejBlTWhuLW5YVXd0THlZZmNDbWFtZ3h4TUw5WGgwRElPTkYxQzlFOU9fek1ONlZUVERlNkJ4V1Fka3JCUjNueFEtSWtzU0pPMmFHRFkzaEpQNHhFaENsNHUtUFVrOTUyb09aUQ?oc=5",
-          "published": "Thu, 17 Dec 2026 22:42:36 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
-          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
-          "source": "StockTitan"
-        },
-        {
-          "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc. - GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lEbURwbDcwTWFXTnFSZngzWnB2UTViWC1ManZGS203bmlLTWpHRVBxWTBGQnJBNnp3aE5QQ19NMHp3UFkyaGFnb0pEUU1LMi1iNEU1Y2ZwckxhT2F4WThweWQwODVNU2pOUmtSM0JGVU5nWC1QU1VDOXBobmxwSENISTNvVFRQRDMzLTBRY0FtN1RYaTV1TGRZQUNZN2kzX2FkeExqdEtuamxsSVVjcV9BbnNuYTZFcnBHNUtfR3k0SzFCcTVJbUNsUTVxYUl1SGc?oc=5",
-          "published": "Mon, 14 Dec 2026 16:38:29 GMT",
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Vireo Growth CEO Sets Up to US$1M Share Purchase Plan - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlYyMXU0QlhiUEppSi1wbW41VXhqRG1RUDllajVKSmlpcnk5NmstVVJ5aXZnTFVvZjlxS1NhUmY5T3JOejEyR1c3cVA5WDgwYnhsRTJyLXNmdmFZRDNWcWtQQ3BLT2RVS0d2SUNGeG9GVmdBYm52ek9DRFNSNEFHeXNlU3ViUzJzTUJOYm9PUTRRUFJnN2ZqLU9tUnpMeGEtdkJnVDk3XzBPVFBXR0pYbG8teGpOZTYyQXc?oc=5",
-          "published": "Fri, 18 Dec 2026 00:28:00 GMT",
-          "source": "StockTitan"
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
