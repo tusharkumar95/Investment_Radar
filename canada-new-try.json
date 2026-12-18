@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-17T21:04:11.920584+00:00",
+  "updated": "2026-12-18T01:52:59.289232+00:00",
   "day": "2026-12-17",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -955,7 +955,7 @@
         "Blue Moon Metals Inc."
       ],
       "latestDisclosure": "2026-10-19",
-      "candidateArticles": 16,
+      "candidateArticles": 14,
       "status": "Verified transactions found"
     },
     {
@@ -1778,28 +1778,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:7bc9945622476be2c6",
-      "title": "Kopernik Global Investors, LLC Files Early Warning Report in Respect of Northern Dynasty Minerals Ltd. - Quantisnow",
-      "date": "2026-11-12",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFRqbWRrUzl1WUZfelRlU1pvam1RclNNTnJWTVFkQmZjR1RIajBxcGVzUC1ranhpMXd5WWZTdVhZS3d0V3RrWDc2ak1OLWxaZ3I4bG8wU2JYX1hoNk5ZWDZjTkJhZlpGNWRMTmZEa0FJTnVlU2cySzlNNkk0OVpnTThlbll6YTQtenBQVC1Kb0dKNjRaU1R2b0FmTEhGeDBXdHlLVldwYXlkY2trd00w",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Kopernik Global Investors, LLC Files Early Warning Report in Respect of Northern Dynasty Minerals Ltd.    Quantisnow "
-    },
-    {
-      "id": "lead:2bfaa9f52255b01b11",
-      "title": "Nov 12, 2026, 16:15 ET \n                        Coast Copper Announces Non-Brokered Private Placement Financing for Proceeds of up to $1M\n                       \n                       Coast Copper Corp. (\"Coast Copper\" or the \"Company\"; (TSXV: COCO) is please",
-      "date": "2026-11-12",
-      "url": "https://www.newswire.ca/news-releases/coast-copper-announces-non-brokered-private-placement-financing-for-proceeds-of-up-to-1m-816736725.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
     }
   ],
   "usFilings": [],
@@ -1822,7 +1800,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
+      "items": 7,
       "relevant": 3
     },
     {
@@ -1929,7 +1907,7 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 69,
+    "disclosureLeads": 67,
     "usFilingNotices": 0,
     "sourcesOnline": 10,
     "sourcesChecked": 18,

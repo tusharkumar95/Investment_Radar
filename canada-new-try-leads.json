@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T21:04:05.309076+00:00",
+  "updated": "2026-12-18T01:52:51.510493+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -739,28 +739,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:7bc9945622476be2c6",
-      "title": "Kopernik Global Investors, LLC Files Early Warning Report in Respect of Northern Dynasty Minerals Ltd. - Quantisnow",
-      "date": "2026-11-12",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFRqbWRrUzl1WUZfelRlU1pvam1RclNNTnJWTVFkQmZjR1RIajBxcGVzUC1ranhpMXd5WWZTdVhZS3d0V3RrWDc2ak1OLWxaZ3I4bG8wU2JYX1hoNk5ZWDZjTkJhZlpGNWRMTmZEa0FJTnVlU2cySzlNNkk0OVpnTThlbll6YTQtenBQVC1Kb0dKNjRaU1R2b0FmTEhGeDBXdHlLVldwYXlkY2trd00w",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Kopernik Global Investors, LLC Files Early Warning Report in Respect of Northern Dynasty Minerals Ltd.    Quantisnow "
-    },
-    {
-      "id": "lead:2bfaa9f52255b01b11",
-      "title": "Nov 12, 2026, 16:15 ET \n                        Coast Copper Announces Non-Brokered Private Placement Financing for Proceeds of up to $1M\n                       \n                       Coast Copper Corp. (\"Coast Copper\" or the \"Company\"; (TSXV: COCO) is please",
-      "date": "2026-11-12",
-      "url": "https://www.newswire.ca/news-releases/coast-copper-announces-non-brokered-private-placement-financing-for-proceeds-of-up-to-1m-816736725.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
     }
   ],
   "usFilings": [],
@@ -783,7 +761,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
+      "items": 7,
       "relevant": 3
     },
     {
@@ -869,9 +847,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 69,
+    "leadCount": 67,
     "usFilingCount": 0,
-    "needsReview": 69
+    "needsReview": 67
   },
   "officialSources": [
     {
