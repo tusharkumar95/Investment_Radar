@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-17T19:13:45.366404+00:00",
+  "testedAt": "2026-12-18T00:53:02.193307+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -73,7 +73,7 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -82,9 +82,9 @@
           "source": "TradingView"
         },
         {
-          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRTJiMEVxTzNmOWV2YXBiYmJ5d1NkZ25WZHN2ampCbk1GLTNvRkRPWlhfalQtZjViZk11S0w1Y3lmTV9RVFdtTGZkVGYzSVB5NWpUT0VOeExpaUpoYXRQZ3pJUFRRallJM25qRklsZk9hQVM1TGtGMzlMWUlfNlctdVZrWW9HRWJGZGlURm0wbVc4QW5FYzdCMXJMOW85c3cyY1N6NmVkNmZVc1cyNS1GaTNFWXVEZE44TktOOVdocTFUQ2lDU1VvUXRjZ0pqdEhtMzhRMzk2d05CTWpjMk9ha2ZqbUtNZXRT?oc=5",
-          "published": "Wed, 16 Dec 2026 21:26:09 GMT",
+          "title": "FNX Announces Closing of First Tranche of Private Placement - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkktN2Z1M1BGZ2hBWjRGRnNHUE5XQXlqZXhDWHdUVFk4NnA1QWtETG0tUTVlVlJYUFhTdngwcjRDejJxMUtzYnYzNnFKaElfWVJsR20yRUdQbGd0UkdwYmFjXzlwWkhTeHRvSHlZODZ6aGFTejBlTWhuLW5YVXd0THlZZmNDbWFtZ3h4TUw5WGgwRElPTkYxQzlFOU9fek1ONlZUVERlNkJ4V1Fka3JCUjNueFEtSWtzU0pPMmFHRFkzaEpQNHhFaENsNHUtUFVrOTUyb09aUQ?oc=5",
+          "published": "Thu, 17 Dec 2026 22:42:36 GMT",
           "source": "The Globe and Mail"
         },
         {
@@ -98,6 +98,12 @@
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lEbURwbDcwTWFXTnFSZngzWnB2UTViWC1ManZGS203bmlLTWpHRVBxWTBGQnJBNnp3aE5QQ19NMHp3UFkyaGFnb0pEUU1LMi1iNEU1Y2ZwckxhT2F4WThweWQwODVNU2pOUmtSM0JGVU5nWC1QU1VDOXBobmxwSENISTNvVFRQRDMzLTBRY0FtN1RYaTV1TGRZQUNZN2kzX2FkeExqdEtuamxsSVVjcV9BbnNuYTZFcnBHNUtfR3k0SzFCcTVJbUNsUTVxYUl1SGc?oc=5",
           "published": "Mon, 14 Dec 2026 16:38:29 GMT",
           "source": "GlobeNewswire"
+        },
+        {
+          "title": "Vireo Growth CEO Sets Up to US$1M Share Purchase Plan - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlYyMXU0QlhiUEppSi1wbW41VXhqRG1RUDllajVKSmlpcnk5NmstVVJ5aXZnTFVvZjlxS1NhUmY5T3JOejEyR1c3cVA5WDgwYnhsRTJyLXNmdmFZRDNWcWtQQ3BLT2RVS0d2SUNGeG9GVmdBYm52ek9DRFNSNEFHeXNlU3ViUzJzTUJOYm9PUTRRUFJnN2ZqLU9tUnpMeGEtdkJnVDk3XzBPVFBXR0pYbG8teGpOZTYyQXc?oc=5",
+          "published": "Fri, 18 Dec 2026 00:28:00 GMT",
+          "source": "StockTitan"
         }
       ]
     }
