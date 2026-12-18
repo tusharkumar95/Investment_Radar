@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-18T08:35:50.808716+00:00",
+  "testedAt": "2026-12-18T17:46:51.107780+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
@@ -14,16 +14,22 @@
           "source": "TradingView"
         },
         {
-          "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - Toronto Star",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOXE3QTFQWVM2LTdLcTUxUlJteHFnNmwzemN1ZjIwU2FZZmNKOG16TVhERzdRZERSQ05zc21PcnYyYTN3NDdEcnZQUGd3bVhVZHl5ek5qcVJOLVV0OTZqYWM0MEZNcG5YSGtpcHdHZkhRLVBJWVZZdVIxcm9CS3ZQOUZSd0FySl9UamJDX0R0VVg5VGRHNVJ3LVlQb2ZTaWw0M0FoYS1DUXVlMDBDOHJFT1dqdnlTeFRZMGhhRVR1ZjhITkJLODR4dmVWR2dGV2JCM25XSDBNcWJLMmNkdTVFV0Jzbw?oc=5",
-          "published": "Thu, 17 Dec 2026 12:00:00 GMT",
-          "source": "Toronto Star"
+          "title": "Press Release - Mining.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QZlhRU2FteEpqTlhmNkJYamRfbWhFYzV2N0tFNVllSWE5SEdDVFNEYktpM0hjQjM2TC1yLW5YcXJKN1RzVEtCVkwxS1hSaDRZU0FDYXZ2R2NJUGVFRERRaXpWWFk2dnJRdG51Rkdrc05zZw?oc=5",
+          "published": "Fri, 18 Dec 2026 15:52:07 GMT",
+          "source": "Mining.com"
         },
         {
           "title": "Loblaw Increases Stake in EQB to 24.97% with Strategic $242 Million Investment - FF News",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3pvV1ZTZ1B2TURLUjdiR3k5cC1GUVB6LUpZNFdCUFlIQVctYTR5YVh6M2dxYXhJbDBvWWRyV2hBR3FlSk1KU2xlSTYtN0FNbTJlLVViSTE0ZTAxaE9vNG9FOG1WUDcwNEU1a05hc2JlWUVhaUdXVnlqZ2lKcGJfYXNSVFlnN215MDVxenppd1FFUURZQXVNTWlR?oc=5",
           "published": "Thu, 17 Dec 2026 18:56:28 GMT",
           "source": "FF News"
+        },
+        {
+          "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG11TUFEM01KdW1oeTRfVzAyV1lfOTNzYWJjMlR0a0ZjdUVwZHpPSE1GenF6dmgzd3luYzhIOThXaHhqaVJPTVNrbUdaUU93SkgycUJzVUVTZ1NWQ3hpeTFXbzE0cGxTTWRTSEYxOHBTWGoxTzNjR3VFODBxbUJyNE82am5vYm80RHFfaXN6d0JMaS1LZFpGOU1hZGVVSXE5UU9yeXFpa0o4X25nQThjRGVxSjlZMGxTc1dSMmtRMnZ6a0drTW1wMG1PblhFZw?oc=5",
+          "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+          "source": "GlobeNewswire"
         },
         {
           "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
@@ -72,8 +78,52 @@
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 7,
+      "items": [
+        {
+          "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
+          "published": "Mon, 14 Dec 2026 19:48:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaGg3M1h5UjU5bDhNMGhleDNWR0ctR3FzOTBqQ1NlOVRGWDZNMjloQkFYRzF4WUFEa2lSMk1QTDRNVUNVc1dwQVVmU195WERLVm9xMTltMkRUVjNTUFJBZXZRRzl1QlRzRnVoRmpOR25nM3h4X0dWd2NscTVHdWEyUFNUSVU3NENNWFIzUndzN0JTSmJPRTV0OHdTUkIzbHNJV0hpX29HZ1QzQXlMYnRXY2d1MHg5a1NmTlltTWk3VjhRWmUyaXU3UDMxUHQ2eGhBR0RGUTZES2w3MTB3YklTelB6OFJfaVE?oc=5",
+          "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
+          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "FNX Announces Closing of First Tranche of Private Placement - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkktN2Z1M1BGZ2hBWjRGRnNHUE5XQXlqZXhDWHdUVFk4NnA1QWtETG0tUTVlVlJYUFhTdngwcjRDejJxMUtzYnYzNnFKaElfWVJsR20yRUdQbGd0UkdwYmFjXzlwWkhTeHRvSHlZODZ6aGFTejBlTWhuLW5YVXd0THlZZmNDbWFtZ3h4TUw5WGgwRElPTkYxQzlFOU9fek1ONlZUVERlNkJ4V1Fka3JCUjNueFEtSWtzU0pPMmFHRFkzaEpQNHhFaENsNHUtUFVrOTUyb09aUQ?oc=5",
+          "published": "Thu, 17 Dec 2026 22:42:36 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
+          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
+          "source": "StockTitan"
+        },
+        {
+          "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc. - GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lEbURwbDcwTWFXTnFSZngzWnB2UTViWC1ManZGS203bmlLTWpHRVBxWTBGQnJBNnp3aE5QQ19NMHp3UFkyaGFnb0pEUU1LMi1iNEU1Y2ZwckxhT2F4WThweWQwODVNU2pOUmtSM0JGVU5nWC1QU1VDOXBobmxwSENISTNvVFRQRDMzLTBRY0FtN1RYaTV1TGRZQUNZN2kzX2FkeExqdEtuamxsSVVjcV9BbnNuYTZFcnBHNUtfR3k0SzFCcTVJbUNsUTVxYUl1SGc?oc=5",
+          "published": "Mon, 14 Dec 2026 16:38:29 GMT",
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Vireo Growth CEO Sets Up to US$1M Share Purchase Plan - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlYyMXU0QlhiUEppSi1wbW41VXhqRG1RUDllajVKSmlpcnk5NmstVVJ5aXZnTFVvZjlxS1NhUmY5T3JOejEyR1c3cVA5WDgwYnhsRTJyLXNmdmFZRDNWcWtQQ3BLT2RVS0d2SUNGeG9GVmdBYm52ek9DRFNSNEFHeXNlU3ViUzJzTUJOYm9PUTRRUFJnN2ZqLU9tUnpMeGEtdkJnVDk3XzBPVFBXR0pYbG8teGpOZTYyQXc?oc=5",
+          "published": "Fri, 18 Dec 2026 00:28:00 GMT",
+          "source": "StockTitan"
+        }
+      ]
     }
   ]
 }
