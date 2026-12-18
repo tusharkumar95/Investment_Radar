@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T17:59:12.500299+00:00",
+  "updated": "2026-12-18T21:01:32.763793+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -211,6 +211,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Toronto Star "
+    },
+    {
+      "id": "lead:b00630dfba913abd15",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - The Manila Times",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUVl6SUhlNUFmN0dSbVY4dVZFVi1pVDZqYVN5QlU4UjF3Zk9kWkRmX0sxUm9Sc2ZtYW92Z2hBRGNBWU9tNE5qblBydlBlTHFrbzNxWVUtU0ZQcGN5bEZvVVNBNDZoZEpJMWVUV0otRHJWcHJUZWcyTU9LakR6US1SNkIzdWp6SDAwR0FpYWRyMEsxcEl3X21hcU9LRDZyVlZrTUF6alhiLTVyc0hpUFh3ZVh4Qk4tb0xPalJRYXpwbkwxaUhveENvS1RqRGYwQdIB0wFBVV95cUxPYmFXQmFMNWJYcTZYSkNxd20zZzc3RTdPUHJkX2F3MmRSQUVUb2FJVjl1WVI4eFNqX1NPeHBpUUxvZUloaGY4WVRQUm1mbFFVVFAzelNzV1VQLW96bko5X2NvYndrTFFZTWVfem4tMGd5TmZIR0xiWUxKVDFWb0FaVGE0N2F5RkdPZXZBR2ZETnBsYlRQN21BcUNETWEySVdzYTRoaFNrUUlVRUlCM1E2R19wcjZ4eVBXREM0aDlqczdScDlpMDdQVmJCUWJsVVhxaDBz",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    The Manila Times "
     },
     {
       "id": "lead:488ffc66508dfe7664",
@@ -761,8 +772,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
-      "relevant": 3
+      "items": 9,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -778,15 +789,13 @@
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
-      "ok": true,
-      "items": 6,
-      "relevant": 1
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -808,9 +817,8 @@
     },
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
-      "ok": true,
-      "items": 1,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -846,10 +854,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 10,
-    "leadCount": 67,
+    "available": 7,
+    "leadCount": 68,
     "usFilingCount": 0,
-    "needsReview": 67
+    "needsReview": 68
   },
   "officialSources": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-18T17:59:19.597280+00:00",
+  "updated": "2026-12-18T21:01:41.485204+00:00",
   "day": "2026-12-18",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -405,7 +405,492 @@
     }
   ],
   "multipleBuyers": [],
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "owner:5e07cd7b2fbb93c34257",
+      "symbol": "MOON.V",
+      "name": "Blue Moon Metals Inc.",
+      "lane": "Verified ownership",
+      "investor": "The Elmet Group Co.",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-19",
+      "transactionDate": "2026-10-16",
+      "valueCAD": 35000000.0,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://bluemoonmetals.com/blue-moon-metals-closes-c35-million-private-placement-with-the-elmet-group-and-board-appointment/",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": "2026-12-18",
+          "price": 3.34
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 3.34,
+      "lastPriceDate": "2026-12-18",
+      "priceChangePct": 0.0,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:b65a8417e34a60f959f2",
+      "symbol": "FDY.TO",
+      "name": "Faraday Copper Corp.",
+      "lane": "Verified ownership",
+      "investor": "Nemesia S.à.r.l.",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-30",
+      "transactionDate": "2026-10-28",
+      "valueCAD": 4336500.0,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.newswire.ca/news-releases/nemesia-sarl-acquires-shares-of-faraday-copper-corp-and-is-impacted-by-passive-dilution-890124103.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": "2026-12-18",
+          "price": 3.14
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 3.14,
+      "lastPriceDate": "2026-12-18",
+      "priceChangePct": 0.0,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:ee5b7fae6a544b10ea73",
+      "symbol": "LTC.V",
+      "name": "Lotus Creek Exploration Inc.",
+      "lane": "Verified ownership",
+      "investor": "Hartree Partners, LP",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-28",
+      "transactionDate": "2026-10-27",
+      "valueCAD": 3708195.98,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.newswire.ca/news-releases/hartree-partners-lp-provides-early-warning-disclosure-with-respect-to-securities-of-lotus-creek-exploration-inc--831972190.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": "2026-12-18",
+          "price": 4.62
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 4.62,
+      "lastPriceDate": "2026-12-18",
+      "priceChangePct": 0.0,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:7976550a16b8e5ffd32e",
+      "symbol": "TNR",
+      "name": "TNR Gold Corp.",
+      "lane": "Verified ownership",
+      "investor": "Altius Minerals Corporation (via Altius Resources Inc.)",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-06",
+      "transactionDate": "2026-07-17",
+      "valueCAD": 1710625.0,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://altiusminerals.com/investor-information/press-releases/",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": null,
+      "lastPriceDate": null,
+      "priceChangePct": null,
+      "quoteStatus": "No confirmed CAD close"
+    },
+    {
+      "id": "owner:689e89913bda0250d9db",
+      "symbol": "GBU.V",
+      "name": "Gabriel Resources Ltd.",
+      "lane": "Verified ownership",
+      "investor": "Electrum Global Holdings L.P.",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-19",
+      "transactionDate": "2026-10-16",
+      "valueCAD": 1646258.46,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.newswire.ca/news-releases/electrum-global-holdings-l-p-acquires-units-of-gabriel-resources-ltd-in-private-placement-808136732.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 0.01,
+      "lastPriceDate": "2026-12-17",
+      "priceChangePct": null,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:d556531b422c6175a679",
+      "symbol": "LAB.V",
+      "name": "Labrador Gold Corp.",
+      "lane": "Verified ownership",
+      "investor": "Matachewan Consolidated Mines, Limited",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-20",
+      "transactionDate": "2026-10-19",
+      "valueCAD": 1066895.25,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/20/3385050/0/en/early-warning-disclosure-by-matachewan-consolidated-mines-limited-and-mcchip-resources-inc.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": "2026-12-18",
+          "price": 0.045
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-18",
+      "priceChangePct": 0.0,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:3ccb7e15ba56fbc8b58a",
+      "symbol": "LAB.V",
+      "name": "Labrador Gold Corp.",
+      "lane": "Verified ownership",
+      "investor": "McChip Resources Inc.",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-20",
+      "transactionDate": "2026-10-19",
+      "valueCAD": 1066895.2,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/20/3385050/0/en/early-warning-disclosure-by-matachewan-consolidated-mines-limited-and-mcchip-resources-inc.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": "2026-12-18",
+          "price": 0.045
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-18",
+      "priceChangePct": 0.0,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:c84a8f3a36bf3034fabb",
+      "symbol": "NCP.V",
+      "name": "Nickel Creek Platinum Corp.",
+      "lane": "Verified ownership",
+      "investor": "Electrum Strategic Opportunities Fund L.P.",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-30",
+      "transactionDate": "2026-10-28",
+      "valueCAD": 405000.0,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.newswire.ca/news-releases/electrum-strategic-opportunities-fund-l-p-acquires-units-of-nickel-creek-platinum-corp--866017722.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 0.5,
+      "lastPriceDate": "2026-12-17",
+      "priceChangePct": null,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:65c7d8e44e7ed52046d8",
+      "symbol": "LAB.V",
+      "name": "Labrador Gold Corp.",
+      "lane": "Verified ownership",
+      "investor": "Matachewan Consolidated Mines, Limited",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-26",
+      "transactionDate": "2026-10-23",
+      "valueCAD": 363162.5,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/26/3388626/0/en/early-warning-disclosure-by-matachewan-consolidated-mines-limited-and-mcchip-resources-inc.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": "2026-12-18",
+          "price": 0.045
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-18",
+      "priceChangePct": 0.0,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:07f286772b60d3d75d42",
+      "symbol": "LAB.V",
+      "name": "Labrador Gold Corp.",
+      "lane": "Verified ownership",
+      "investor": "McChip Resources Inc.",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-26",
+      "transactionDate": "2026-10-23",
+      "valueCAD": 363162.5,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/26/3388626/0/en/early-warning-disclosure-by-matachewan-consolidated-mines-limited-and-mcchip-resources-inc.html",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": "2026-12-18",
+          "price": 0.045
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-18",
+      "priceChangePct": 0.0,
+      "quoteStatus": "Available"
+    },
+    {
+      "id": "owner:decc716404c842794c48",
+      "symbol": "V",
+      "name": "Verdera Energy Corp.",
+      "lane": "Verified ownership",
+      "investor": "PowerOne Capital Corp. (joint actor of Pat DiCapo)",
+      "started": "2026-12-18",
+      "disclosureDate": "2026-10-07",
+      "transactionDate": null,
+      "valueCAD": 320800.0,
+      "reason": "Verified named investment purchase",
+      "sourceUrl": "https://www.marketscreener.com/news/powerone-capital-corp-acquires-shares-of-verdera-energy-corp-ce785dded880f72d",
+      "checkpoints": [
+        {
+          "offset": 0,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 5,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 10,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 15,
+          "day": null,
+          "price": null
+        },
+        {
+          "offset": 30,
+          "day": null,
+          "price": null
+        }
+      ],
+      "lastPrice": null,
+      "lastPriceDate": null,
+      "priceChangePct": null,
+      "quoteStatus": "No confirmed CAD close"
+    }
+  ],
   "investorWatch": [
     {
       "name": "Matachewan Consolidated Mines, Limited",
@@ -470,7 +955,7 @@
         "Blue Moon Metals Inc."
       ],
       "latestDisclosure": "2026-10-19",
-      "candidateArticles": 14,
+      "candidateArticles": 15,
       "status": "Verified transactions found"
     },
     {
@@ -765,6 +1250,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    Toronto Star "
+    },
+    {
+      "id": "lead:b00630dfba913abd15",
+      "title": "Early Warning Press Release in Respect of Golconda Gold Ltd. - The Manila Times",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUVl6SUhlNUFmN0dSbVY4dVZFVi1pVDZqYVN5QlU4UjF3Zk9kWkRmX0sxUm9Sc2ZtYW92Z2hBRGNBWU9tNE5qblBydlBlTHFrbzNxWVUtU0ZQcGN5bEZvVVNBNDZoZEpJMWVUV0otRHJWcHJUZWcyTU9LakR6US1SNkIzdWp6SDAwR0FpYWRyMEsxcEl3X21hcU9LRDZyVlZrTUF6alhiLTVyc0hpUFh3ZVh4Qk4tb0xPalJRYXpwbkwxaUhveENvS1RqRGYwQdIB0wFBVV95cUxPYmFXQmFMNWJYcTZYSkNxd20zZzc3RTdPUHJkX2F3MmRSQUVUb2FJVjl1WVI4eFNqX1NPeHBpUUxvZUloaGY4WVRQUm1mbFFVVFAzelNzV1VQLW96bko5X2NvYndrTFFZTWVfem4tMGd5TmZIR0xiWUxKVDFWb0FaVGE0N2F5RkdPZXZBR2ZETnBsYlRQN21BcUNETWEySVdzYTRoaFNrUUlVRUlCM1E2R19wcjZ4eVBXREM0aDlqczdScDlpMDdQVmJCUWJsVVhxaDBz",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Press Release in Respect of Golconda Gold Ltd.    The Manila Times "
     },
     {
       "id": "lead:488ffc66508dfe7664",
@@ -1315,8 +1811,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
-      "relevant": 3
+      "items": 9,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1332,15 +1828,13 @@
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
-      "ok": true,
-      "items": 6,
-      "relevant": 1
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -1362,9 +1856,8 @@
     },
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
-      "ok": true,
-      "items": 1,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -1420,11 +1913,11 @@
     "companies": 8,
     "distinctBuyers": 9,
     "multipleBuyerSignals": 0,
-    "tracked": 0,
+    "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 67,
+    "disclosureLeads": 68,
     "usFilingNotices": 0,
-    "sourcesOnline": 10,
+    "sourcesOnline": 7,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
