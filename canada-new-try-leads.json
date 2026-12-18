@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T01:52:51.510493+00:00",
+  "updated": "2026-12-18T17:59:12.500299+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -785,7 +785,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 3,
+      "items": 6,
       "relevant": 1
     },
     {
@@ -803,7 +803,7 @@
     {
       "name": "News search: \"Altius\" \"acquired shares\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "relevant": 0
     },
     {
