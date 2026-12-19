@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T21:01:32.763793+00:00",
+  "updated": "2026-12-19T01:49:03.581939+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -739,17 +739,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " PRESS RELEASE FOR EARLY WARNING REPORT REGARDING PPX MINING CORP.    TradingView "
-    },
-    {
-      "id": "lead:258e1f0d949848b597",
-      "title": "Nov 13, 2026, 08:03 ET \n                        GBH INC. EXCHANGES INTEREST IN VERSABANK PURSUANT TO REORGANIZATION\n                       \n                       GBH Inc. (\"GBH\") announced today that it has acquired 8,058,698 shares of common stock of Versa B",
-      "date": "2026-11-13",
-      "url": "https://www.newswire.ca/news-releases/gbh-inc-exchanges-interest-in-versabank-pursuant-to-reorganization-826951713.html",
-      "discoveredVia": "Canada NewsWire / Acquisitions",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
     }
   ],
   "usFilings": [],
@@ -773,7 +762,7 @@
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 9,
-      "relevant": 4
+      "relevant": 3
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -789,13 +778,15 @@
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 5,
+      "relevant": 0
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -817,8 +808,9 @@
     },
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -854,10 +846,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 7,
-    "leadCount": 68,
+    "available": 10,
+    "leadCount": 67,
     "usFilingCount": 0,
-    "needsReview": 68
+    "needsReview": 67
   },
   "officialSources": [
     {
