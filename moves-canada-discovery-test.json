@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-19T00:47:01.669498+00:00",
+  "testedAt": "2026-12-19T08:16:42.256413+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -20,12 +20,6 @@
           "source": "Mining.com"
         },
         {
-          "title": "Loblaw Increases Stake in EQB to 24.97% with Strategic $242 Million Investment - FF News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3pvV1ZTZ1B2TURLUjdiR3k5cC1GUVB6LUpZNFdCUFlIQVctYTR5YVh6M2dxYXhJbDBvWWRyV2hBR3FlSk1KU2xlSTYtN0FNbTJlLVViSTE0ZTAxaE9vNG9FOG1WUDcwNEU1a05hc2JlWUVhaUdXVnlqZ2lKcGJfYXNSVFlnN215MDVxenppd1FFUURZQXVNTWlR?oc=5",
-          "published": "Thu, 17 Dec 2026 18:56:28 GMT",
-          "source": "FF News"
-        },
-        {
           "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - GlobeNewswire",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG11TUFEM01KdW1oeTRfVzAyV1lfOTNzYWJjMlR0a0ZjdUVwZHpPSE1GenF6dmgzd3luYzhIOThXaHhqaVJPTVNrbUdaUU93SkgycUJzVUVTZ1NWQ3hpeTFXbzE0cGxTTWRTSEYxOHBTWGoxTzNjR3VFODBxbUJyNE82am5vYm80RHFfaXN6d0JMaS1LZFpGOU1hZGVVSXE5UU9yeXFpa0o4X25nQThjRGVxSjlZMGxTc1dSMmtRMnZ6a0drTW1wMG1PblhFZw?oc=5",
           "published": "Thu, 17 Dec 2026 12:00:00 GMT",
@@ -42,6 +36,12 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
           "published": "Mon, 14 Dec 2026 21:30:00 GMT",
           "source": "StockTitan"
+        },
+        {
+          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z3VjRUaGVKRzlqMGg2X2s5dXJJV3RRZkJXS3l1QUFLY1JmLV9kQ21HckJKY09BRXpaMlpSOGFOVmlMNGFLaHY1TXNfZHhUU0JabEcyeXBNekxEcGlfMUZ3bF92VGpYS3dZemVQbVJKZDZTMjl3WC15RVVuaGhYTF9qRzJlaU9aQzBGNTRHcUljM1ZSTlp5WTI3NTFZN3dNTDM4VjJDeFRKRjlrd19NbGZRZjllNDFMYk5fXw?oc=5",
+          "published": "Sat, 19 Dec 2026 01:40:00 GMT",
+          "source": "TradingView"
         },
         {
           "title": "Joseph Khunaysir - Shareholder News Release - TradingView",
@@ -66,13 +66,19 @@
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
           "published": "Mon, 14 Dec 2026 19:48:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
+          "published": "Sat, 19 Dec 2026 01:54:03 GMT",
+          "source": "The Globe and Mail"
         }
       ]
     },
@@ -112,10 +118,10 @@
           "source": "StockTitan"
         },
         {
-          "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc. - GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lEbURwbDcwTWFXTnFSZngzWnB2UTViWC1ManZGS203bmlLTWpHRVBxWTBGQnJBNnp3aE5QQ19NMHp3UFkyaGFnb0pEUU1LMi1iNEU1Y2ZwckxhT2F4WThweWQwODVNU2pOUmtSM0JGVU5nWC1QU1VDOXBobmxwSENISTNvVFRQRDMzLTBRY0FtN1RYaTV1TGRZQUNZN2kzX2FkeExqdEtuamxsSVVjcV9BbnNuYTZFcnBHNUtfR3k0SzFCcTVJbUNsUTVxYUl1SGc?oc=5",
-          "published": "Mon, 14 Dec 2026 16:38:29 GMT",
-          "source": "GlobeNewswire"
+          "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc. - The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQUtJNm5EZ3NEUTlYbGtNaFVhakgybEFyTElkVEJUS25GYklOWlg4T240bnlZTmcxMkhNODN4SlN3YS1DQm5JQlFUY2Fqd200TlNvcXNkQ05JdnVNeG9HVEZZQU9LdkZzMTBOaXdjTVk4d1BjNm1PZm5JcEFLcy1yQzNIZEEtWERwNjIwVWVkbEQ1TWtncmFneFdZN0ZfQmZ1M3Fma3JKLXlqV1pvT2FvSlM2YVl5ek1TeUh4Rmk4bmdsSm1HSVVMaXVGV25zUkE1ZVQ0T9IB2gFBVV95cUxOVnRBQUpsWFpTUXROT1p0OFA2UTJNa2N0enZ1ZjdxTjdNNHI0akhBV19ON25WOVZSSnIyeWs2bTJ6b3hNS3ZwYmJQOXdrTFZDekNjenBEaEJCa0ctX1JTNjE4X0ljYmZ4WDBaQ1JlUzZhMEdsc0xYdFBJMW0zaGw4TERCaFFnVE9hMVNHandvcW1SRmoybEh1dllwTm16eUpWOHFIMkNjSHctTWtRX3BlTEpZb3Q1OGVETFlNVWRQODV1WWhQQ1NCemR6ME05RmVCenJOREdsaHBVZw?oc=5",
+          "published": "Mon, 14 Dec 2026 17:13:49 GMT",
+          "source": "The Manila Times"
         },
         {
           "title": "Vireo Growth CEO Sets Up to US$1M Share Purchase Plan - StockTitan",
