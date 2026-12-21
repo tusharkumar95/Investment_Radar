@@ -3572,7 +3572,8 @@
       "2026-12-16": 225.14,
       "2026-12-14": 226.72,
       "2026-12-17": 230.65,
-      "2026-12-18": 240.86
+      "2026-12-18": 240.86,
+      "2026-12-21": 244.98
     },
     "India:PAYTM": {
       "2026-12-02": 1747.0,
@@ -3776,7 +3777,7 @@
       "2026-12-18": 57.5
     }
   },
-  "updatedAt": "2026-12-21T21:11:59.063992+00:00",
+  "updatedAt": "2026-12-21T22:11:45.379092+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -3848,7 +3849,7 @@
     "India:QUICKHEAL": "QUICKHEAL.NS",
     "India:SANGANI": "SANGANI.NS"
   },
-  "quotesUpdatedAt": "2026-12-21T21:12:18.030873+00:00",
+  "quotesUpdatedAt": "2026-12-21T22:11:55.835461+00:00",
   "quoteFailures": [
     "India:ACOL",
     "India:AIRPRO",

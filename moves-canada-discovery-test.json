@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-21T21:11:57.166452+00:00",
+  "testedAt": "2026-12-21T22:11:44.392380+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "items": [
         {
           "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
@@ -18,12 +18,6 @@
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG11TUFEM01KdW1oeTRfVzAyV1lfOTNzYWJjMlR0a0ZjdUVwZHpPSE1GenF6dmgzd3luYzhIOThXaHhqaVJPTVNrbUdaUU93SkgycUJzVUVTZ1NWQ3hpeTFXbzE0cGxTTWRTSEYxOHBTWGoxTzNjR3VFODBxbUJyNE82am5vYm80RHFfaXN6d0JMaS1LZFpGOU1hZGVVSXE5UU9yeXFpa0o4X25nQThjRGVxSjlZMGxTc1dSMmtRMnZ6a0drTW1wMG1PblhFZw?oc=5",
           "published": "Thu, 17 Dec 2026 12:00:00 GMT",
           "source": "GlobeNewswire"
-        },
-        {
-          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
-          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
-          "source": "StockTitan"
         },
         {
           "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - TradingView",
@@ -79,7 +73,7 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "items": [
         {
           "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
@@ -92,12 +86,6 @@
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaGg3M1h5UjU5bDhNMGhleDNWR0ctR3FzOTBqQ1NlOVRGWDZNMjloQkFYRzF4WUFEa2lSMk1QTDRNVUNVc1dwQVVmU195WERLVm9xMTltMkRUVjNTUFJBZXZRRzl1QlRzRnVoRmpOR25nM3h4X0dWd2NscTVHdWEyUFNUSVU3NENNWFIzUndzN0JTSmJPRTV0OHdTUkIzbHNJV0hpX29HZ1QzQXlMYnRXY2d1MHg5a1NmTlltTWk3VjhRWmUyaXU3UDMxUHQ2eGhBR0RGUTZES2w3MTB3YklTelB6OFJfaVE?oc=5",
           "published": "Wed, 16 Dec 2026 08:00:00 GMT",
           "source": "The Globe and Mail"
-        },
-        {
-          "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
-          "published": "Mon, 14 Dec 2026 21:30:00 GMT",
-          "source": "StockTitan"
         },
         {
           "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares - TradingView",
