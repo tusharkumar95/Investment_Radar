@@ -1,35 +1,23 @@
 {
-  "testedAt": "2026-12-19T08:16:42.256413+00:00",
+  "testedAt": "2026-12-21T21:11:57.166452+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "items": [
         {
-          "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
-          "published": "Mon, 14 Dec 2026 19:48:00 GMT",
+          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
+          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
           "source": "TradingView"
-        },
-        {
-          "title": "Press Release - Mining.com",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QZlhRU2FteEpqTlhmNkJYamRfbWhFYzV2N0tFNVllSWE5SEdDVFNEYktpM0hjQjM2TC1yLW5YcXJKN1RzVEtCVkwxS1hSaDRZU0FDYXZ2R2NJUGVFRERRaXpWWFk2dnJRdG51Rkdrc05zZw?oc=5",
-          "published": "Fri, 18 Dec 2026 15:52:07 GMT",
-          "source": "Mining.com"
         },
         {
           "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - GlobeNewswire",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG11TUFEM01KdW1oeTRfVzAyV1lfOTNzYWJjMlR0a0ZjdUVwZHpPSE1GenF6dmgzd3luYzhIOThXaHhqaVJPTVNrbUdaUU93SkgycUJzVUVTZ1NWQ3hpeTFXbzE0cGxTTWRTSEYxOHBTWGoxTzNjR3VFODBxbUJyNE82am5vYm80RHFfaXN6d0JMaS1LZFpGOU1hZGVVSXE5UU9yeXFpa0o4X25nQThjRGVxSjlZMGxTc1dSMmtRMnZ6a0drTW1wMG1PblhFZw?oc=5",
           "published": "Thu, 17 Dec 2026 12:00:00 GMT",
           "source": "GlobeNewswire"
-        },
-        {
-          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
-          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
-          "source": "TradingView"
         },
         {
           "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
@@ -47,6 +35,12 @@
           "title": "Joseph Khunaysir - Shareholder News Release - TradingView",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHdsOWpEVHRmZTd5RmFvV0VHbWl3X0g3a29FQWFidGNfZHdtR2lMdnBGT3lFeW43c2dHYW5qcUhSbDZPaGtVejRvbEhwaDZ4cUhRWXVMUWNfTzJFd1ZJWV83Y19MRnh1NlREajhmTVBSMU9DRHFFS3daa1JIT2ZDOTdHd0wwSmNXSDM4THJWNHZoc296akV4SjNRblliNUxlb2toZA?oc=5",
           "published": "Fri, 18 Dec 2026 00:23:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "PowerOne Capital Corp. Acquires Securities of Edison Lithium Corp. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ?oc=5",
+          "published": "Mon, 21 Dec 2026 14:05:00 GMT",
           "source": "TradingView"
         },
         {
@@ -69,28 +63,28 @@
       "count": 2,
       "items": [
         {
-          "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
-          "published": "Mon, 14 Dec 2026 19:48:00 GMT",
-          "source": "TradingView"
-        },
-        {
           "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
-          "published": "Sat, 19 Dec 2026 01:54:03 GMT",
+          "published": "Sat, 19 Dec 2026 01:59:03 GMT",
           "source": "The Globe and Mail"
+        },
+        {
+          "title": "PowerOne Capital Corp. Acquires Securities of Edison Lithium Corp. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ?oc=5",
+          "published": "Mon, 21 Dec 2026 14:05:00 GMT",
+          "source": "TradingView"
         }
       ]
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 7,
+      "count": 4,
       "items": [
         {
-          "title": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdG5OLUE2bXRFVF9RbUVuTGw0X0pKUU9ITXktUXhVeTdsN2VOendQa24tdjZZRF8wQ0hnUElzVGtUckE3TXgwN0duMHJGT043RlhTQ0F4Mkg5WWsyaVEyNm85YmNOZXpkR2dIeXVxSG1ycUh6VnBaNnluX0ZTd2FZa3NnSzdCc3ZqbzlTWlEyeHd6aFpRUEczOWNVel9nbS1XaTVmS05FSWEtTzN5N2tiblpHYVU3ZUhlOFM3bVRnX0lLcG5CUGdSOFVYZkt1cXRQVVNzSllhd1lBY25YR0lPZ0Rn?oc=5",
-          "published": "Mon, 14 Dec 2026 19:48:00 GMT",
+          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
+          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
           "source": "TradingView"
         },
         {
@@ -100,34 +94,16 @@
           "source": "The Globe and Mail"
         },
         {
-          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
-          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "FNX Announces Closing of First Tranche of Private Placement - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkktN2Z1M1BGZ2hBWjRGRnNHUE5XQXlqZXhDWHdUVFk4NnA1QWtETG0tUTVlVlJYUFhTdngwcjRDejJxMUtzYnYzNnFKaElfWVJsR20yRUdQbGd0UkdwYmFjXzlwWkhTeHRvSHlZODZ6aGFTejBlTWhuLW5YVXd0THlZZmNDbWFtZ3h4TUw5WGgwRElPTkYxQzlFOU9fek1ONlZUVERlNkJ4V1Fka3JCUjNueFEtSWtzU0pPMmFHRFkzaEpQNHhFaENsNHUtUFVrOTUyb09aUQ?oc=5",
-          "published": "Thu, 17 Dec 2026 22:42:36 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
           "title": "Matador Technologies CEO Buys 5 Million Shares - StockTitan",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2N4d2NLbzJqVG1XbElpWGdCLUNKOG84eVN1U3FURlRPc3hHOHVKMWNtaGM0cHhlZUNhbEVGNmZEQWtyeHhLVDk3ejdfNnk4TmxCbENaUDZ0R0c5ckJ6UFVtQV9hSFR3anE3TU5WdmpCYlZoNTl0QVFfSTlqa2dQcVdFcW1KOWh4WkctVWlBMFFJeTZxcDVaTUcyc190b0tVRTZmbUxuZ3ZlNGlscEJqd0ZjSzlfSUwtSkE?oc=5",
           "published": "Mon, 14 Dec 2026 21:30:00 GMT",
           "source": "StockTitan"
         },
         {
-          "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc. - The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQUtJNm5EZ3NEUTlYbGtNaFVhakgybEFyTElkVEJUS25GYklOWlg4T240bnlZTmcxMkhNODN4SlN3YS1DQm5JQlFUY2Fqd200TlNvcXNkQ05JdnVNeG9HVEZZQU9LdkZzMTBOaXdjTVk4d1BjNm1PZm5JcEFLcy1yQzNIZEEtWERwNjIwVWVkbEQ1TWtncmFneFdZN0ZfQmZ1M3Fma3JKLXlqV1pvT2FvSlM2YVl5ek1TeUh4Rmk4bmdsSm1HSVVMaXVGV25zUkE1ZVQ0T9IB2gFBVV95cUxOVnRBQUpsWFpTUXROT1p0OFA2UTJNa2N0enZ1ZjdxTjdNNHI0akhBV19ON25WOVZSSnIyeWs2bTJ6b3hNS3ZwYmJQOXdrTFZDekNjenBEaEJCa0ctX1JTNjE4X0ljYmZ4WDBaQ1JlUzZhMEdsc0xYdFBJMW0zaGw4TERCaFFnVE9hMVNHandvcW1SRmoybEh1dllwTm16eUpWOHFIMkNjSHctTWtRX3BlTEpZb3Q1OGVETFlNVWRQODV1WWhQQ1NCemR6ME05RmVCenJOREdsaHBVZw?oc=5",
-          "published": "Mon, 14 Dec 2026 17:13:49 GMT",
-          "source": "The Manila Times"
-        },
-        {
-          "title": "Vireo Growth CEO Sets Up to US$1M Share Purchase Plan - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlYyMXU0QlhiUEppSi1wbW41VXhqRG1RUDllajVKSmlpcnk5NmstVVJ5aXZnTFVvZjlxS1NhUmY5T3JOejEyR1c3cVA5WDgwYnhsRTJyLXNmdmFZRDNWcWtQQ3BLT2RVS0d2SUNGeG9GVmdBYm52ek9DRFNSNEFHeXNlU3ViUzJzTUJOYm9PUTRRUFJnN2ZqLU9tUnpMeGEtdkJnVDk3XzBPVFBXR0pYbG8teGpOZTYyQXc?oc=5",
-          "published": "Fri, 18 Dec 2026 00:28:00 GMT",
-          "source": "StockTitan"
+          "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY1ROU3FFUVhGYkJtWndJQU5UZlY2LXZGTjJJa2dTNkJTWm03SjJ2TjhxVFdzOHdzdjRmT21OeHBZanh2MUxta2p6ZHZ2MkJEOG4xY25HLU1vb0FDT0VBRG5FTWtJTHVGLVRPOTduU194dW84RDlpVmQ5Wk42Z1U2YmF2Qkpld1AxYjlsUTdiaTFSX01vSDF4d01UNmh3S3UwLUVjSVluNzN3WUg2TTMyWEFadXFxNXBnTHlXWV9RUFpUX2RULVZGZXBCR0lkdkg4Rm9rMGYxNU9ubGs2RkV5Zk1lYnJYeFlnZ2EtODdtYWpXdlpBYjZfR3h2T1h1Sjd2QjYyN1pPcHN5Q0lrZ0E?oc=5",
+          "published": "Fri, 18 Dec 2026 02:35:00 GMT",
+          "source": "TradingView"
         }
       ]
     }
