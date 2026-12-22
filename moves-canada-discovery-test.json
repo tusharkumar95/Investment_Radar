@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-22T02:47:25.483878+00:00",
+  "testedAt": "2026-12-22T09:19:12.985055+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "items": [
         {
           "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
@@ -24,12 +24,6 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z3VjRUaGVKRzlqMGg2X2s5dXJJV3RRZkJXS3l1QUFLY1JmLV9kQ21HckJKY09BRXpaMlpSOGFOVmlMNGFLaHY1TXNfZHhUU0JabEcyeXBNekxEcGlfMUZ3bF92VGpYS3dZemVQbVJKZDZTMjl3WC15RVVuaGhYTF9qRzJlaU9aQzBGNTRHcUljM1ZSTlp5WTI3NTFZN3dNTDM4VjJDeFRKRjlrd19NbGZRZjllNDFMYk5fXw?oc=5",
           "published": "Sat, 19 Dec 2026 01:40:00 GMT",
           "source": "TradingView"
-        },
-        {
-          "title": "Komavli Files Early Warning Report as Cascade Copper Stake Falls Below 10% - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHU3aUpkcUdpUjVseV9DQ0NWYzN2OG91YzQ2TWZPM21rb1hXMlIyNTRkSGpQZUNDSHE0SDJVTW4xUXZRY0ktdVMyQ0RZY2gyc245bGhjYTUyNXVUTGtzbDRBMDU0RHVmMi1ITGM5ekpFbHdyTDE1M1hDRHB0VE5aLUFkN0hrOU9ETlVxQkduWS1jX1ZxOFpZT2UwQ0p3Y25xWXJDakFmbGlISHpkWmRPb0FkNnl5cXVyOEFYeUczWWs4UGs?oc=5",
-          "published": "Sat, 19 Dec 2026 09:42:17 GMT",
-          "source": "TipRanks"
         },
         {
           "title": "Joseph Khunaysir - Shareholder News Release - TradingView",
@@ -76,16 +70,16 @@
       "count": 3,
       "items": [
         {
-          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaGg3M1h5UjU5bDhNMGhleDNWR0ctR3FzOTBqQ1NlOVRGWDZNMjloQkFYRzF4WUFEa2lSMk1QTDRNVUNVc1dwQVVmU195WERLVm9xMTltMkRUVjNTUFJBZXZRRzl1QlRzRnVoRmpOR25nM3h4X0dWd2NscTVHdWEyUFNUSVU3NENNWFIzUndzN0JTSmJPRTV0OHdTUkIzbHNJV0hpX29HZ1QzQXlMYnRXY2d1MHg5a1NmTlltTWk3VjhRWmUyaXU3UDMxUHQ2eGhBR0RGUTZES2w3MTB3YklTelB6OFJfaVE?oc=5",
-          "published": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
           "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
           "published": "Wed, 16 Dec 2026 00:15:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaGg3M1h5UjU5bDhNMGhleDNWR0ctR3FzOTBqQ1NlOVRGWDZNMjloQkFYRzF4WUFEa2lSMk1QTDRNVUNVc1dwQVVmU195WERLVm9xMTltMkRUVjNTUFJBZXZRRzl1QlRzRnVoRmpOR25nM3h4X0dWd2NscTVHdWEyUFNUSVU3NENNWFIzUndzN0JTSmJPRTV0OHdTUkIzbHNJV0hpX29HZ1QzQXlMYnRXY2d1MHg5a1NmTlltTWk3VjhRWmUyaXU3UDMxUHQ2eGhBR0RGUTZES2w3MTB3YklTelB6OFJfaVE?oc=5",
+          "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+          "source": "The Globe and Mail"
         },
         {
           "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares - TradingView",
