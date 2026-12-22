@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-22T03:38:46.527352+00:00",
-  "day": "2026-12-21",
+  "updated": "2026-12-22T19:49:34.836305+00:00",
+  "day": "2026-12-22",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -445,9 +445,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.17,
-      "lastPriceDate": "2026-12-21",
-      "priceChangePct": -5.09,
+      "lastPrice": 3.38,
+      "lastPriceDate": "2026-12-22",
+      "priceChangePct": 1.2,
       "quoteStatus": "Available"
     },
     {
@@ -490,7 +490,7 @@
         }
       ],
       "lastPrice": 3.27,
-      "lastPriceDate": "2026-12-21",
+      "lastPriceDate": "2026-12-22",
       "priceChangePct": 4.14,
       "quoteStatus": "Available"
     },
@@ -533,9 +533,9 @@
           "price": null
         }
       ],
-      "lastPrice": 4.6,
-      "lastPriceDate": "2026-12-21",
-      "priceChangePct": -0.43,
+      "lastPrice": 4.63,
+      "lastPriceDate": "2026-12-22",
+      "priceChangePct": 0.22,
       "quoteStatus": "Available"
     },
     {
@@ -621,9 +621,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.005,
+      "lastPrice": 0.01,
       "lastPriceDate": "2026-12-21",
-      "priceChangePct": -50.0,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -666,7 +666,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-21",
+      "lastPriceDate": "2026-12-22",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -710,7 +710,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-21",
+      "lastPriceDate": "2026-12-22",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -754,7 +754,7 @@
         }
       ],
       "lastPrice": 0.465,
-      "lastPriceDate": "2026-12-21",
+      "lastPriceDate": "2026-12-22",
       "priceChangePct": -7.0,
       "quoteStatus": "Available"
     },
@@ -798,7 +798,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-21",
+      "lastPriceDate": "2026-12-22",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -842,7 +842,7 @@
         }
       ],
       "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-21",
+      "lastPriceDate": "2026-12-22",
       "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
@@ -1063,6 +1063,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Report Issued Pursuant to National Instrument 62‐103 Acquisition of Securities of Docebo Inc. by Intercap Inc.    PR Newswire Canada "
+    },
+    {
+      "id": "lead:bf71443e6cdf9c8d0d",
+      "title": "Reliance Worldwide Corporation Implements 100% Share Acquisition Scheme at US$3.38 Cash Per Share - TipRanks",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX0VZdVZWSzVBVUNVUGFNSjBMcU5YeF9LZGpmMUR3dmRPOWdpVnlIMXdCVm5DMU1WT0FfZlg1WS03UWppSFc0TUFMNHJlaW4weURzQWJzS01qeXE4LXRscFpTRHM1N3FFTTg3VExmQkZCaTJzdk1FS0dhbVpzUkpNSVhPWmkwTlViTkdENDZ3X1o2WTBHU0otUkd4ak5sd3R3OXVGLUUzUDRla2ZLM3FBUk8za2tjcjZDS1FFMlhIUVkxQlRIVjVwM0pvZ1cwcXQtZ0lQU04tOG96bW9KVnB3dw",
+      "discoveredVia": "Google News discovery — \"Brookfield\" \"share acquisition\" when:30d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Reliance Worldwide Corporation Implements 100% Share Acquisition Scheme at US$3.38 Cash Per Share    TipRanks "
     },
     {
       "id": "lead:fc368c28f2598953f0",
@@ -1746,7 +1757,7 @@
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 9,
-      "relevant": 4
+      "relevant": 3
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1769,7 +1780,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 4,
+      "items": 6,
       "relevant": 1
     },
     {
@@ -1780,9 +1791,8 @@
     },
     {
       "name": "News search: \"Fairfax\" \"acquires shares\" \"TSX\" when:30d",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Altius\" \"acquired shares\" when:30d",
@@ -1793,13 +1803,13 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 1,
-      "relevant": 0
+      "items": 3,
+      "relevant": 1
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "relevant": 0
     },
     {
@@ -1852,9 +1862,9 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 62,
+    "disclosureLeads": 63,
     "usFilingNotices": 0,
-    "sourcesOnline": 10,
+    "sourcesOnline": 9,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
