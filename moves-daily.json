@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T22:11:45.379092+00:00",
+  "updated": "2026-12-22T02:47:26.668011+00:00",
   "retentionDays": 7,
   "dates": [
     "2026-12-21",
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -1604,6 +1605,23 @@
           "status": "Multiple buyers disclosed; not an investment recommendation"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "india": [],
+      "canada": [],
+      "canadaReported": [],
+      "canadaLeads": [
+        {
+          "id": "lead:2026-12-19:0",
+          "day": "2026-12-19",
+          "headline": "Komavli Files Early Warning Report as Cascade Copper Stake Falls Below 10% - TipRanks",
+          "source": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHU3aUpkcUdpUjVseV9DQ0NWYzN2OG91YzQ2TWZPM21rb1hXMlIyNTRkSGpQZUNDSHE0SDJVTW4xUXZRY0ktdVMyQ0RZY2gyc245bGhjYTUyNXVUTGtzbDRBMDU0RHVmMi1ITGM5ekpFbHdyTDE1M1hDRHB0VE5aLUFkN0hrOU9ETlVxQkduWS1jX1ZxOFpZT2UwQ0p3Y25xWXJDakFmbGlISHpkWmRPb0FkNnl5cXVyOEFYeUczWWs4UGs?oc=5",
+          "verification": "Unverified — open original filing before acting"
+        }
+      ],
+      "alerts": []
     },
     {
       "date": "2026-12-18",
@@ -10331,7 +10349,7 @@
       ],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-16:0",
+          "id": "lead:2026-12-16:1",
           "day": "2026-12-16",
           "headline": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
           "source": "TradingView",
@@ -18857,7 +18875,7 @@
       ],
       "canadaLeads": [
         {
-          "id": "lead:2026-12-14:1",
+          "id": "lead:2026-12-14:2",
           "day": "2026-12-14",
           "headline": "Donato Sferra Files Early Warning Report in Respect of Matador Technologies Inc. - TradingView",
           "source": "TradingView",
@@ -18865,7 +18883,7 @@
           "verification": "Unverified — open original filing before acting"
         },
         {
-          "id": "lead:2026-12-14:2",
+          "id": "lead:2026-12-14:3",
           "day": "2026-12-14",
           "headline": "Early Warning News Release for Michael Wekerle Pursuant to National Instrument 62-103 - TradingView",
           "source": "TradingView",
@@ -21580,10 +21598,10 @@
       "url": "https://marketclerk.com/api/v1/insiders.json?country=CA&days=90&limit=200",
       "count": 200,
       "error": null,
-      "asOf": "2026-12-21T22:11:44.829Z"
+      "asOf": "2026-12-22T02:47:25.779Z"
     },
     "canadaReportedAttribution": "https://marketclerk.com",
-    "canadaDiscoveryUpdated": "2026-12-21T22:11:44.392906+00:00",
+    "canadaDiscoveryUpdated": "2026-12-22T02:47:25.484361+00:00",
     "lastSevenDays": "Includes disclosure days in the previous seven calendar days, not just the current refresh"
   }
 }
