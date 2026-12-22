@@ -2,6 +2,128 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-22:India:URAVIDEF",
+      "day": "2026-12-22",
+      "market": "India",
+      "symbol": "URAVIDEF",
+      "company": "URAVI DEFENCE & TECH LTD",
+      "buyers": 2,
+      "investors": [
+        "JOLLY ANKIT SHAH",
+        "RAMESH J BABANI HUF"
+      ],
+      "value": 9954605.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 90.255,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-22T19:30:36.779626+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-22:India:TAC",
+      "day": "2026-12-22",
+      "market": "India",
+      "symbol": "TAC",
+      "company": "TAC Infosec Limited",
+      "buyers": 2,
+      "investors": [
+        "BIRCHWOOD MULTI STGY FND OPENENDED PCC LTD - BIRCHWOOD GLOBAL ALPHA FUND",
+        "VENUS INVESTMENTS VCC - VENUS STELLAR FUND"
+      ],
+      "value": 100506482.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 295.43,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-22T19:30:36.779626+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-22:India:SHREESIDHI",
+      "day": "2026-12-22",
+      "market": "India",
+      "symbol": "SHREESIDHI",
+      "company": "Shree Siddhivinayak G I L",
+      "buyers": 4,
+      "investors": [
+        "AJAY UTHAMAN",
+        "NEETU NAHAR",
+        "SAPHIRE DEVELOPERS PRIVATE LIMITED",
+        "SETU SECURITIES PVT LTD"
+      ],
+      "value": 42966000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 55.8,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-22T19:30:36.779626+00:00",
+      "firstBuyerCount": 4,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-22:India:DASRA",
+      "day": "2026-12-22",
+      "market": "India",
+      "symbol": "DASRA",
+      "company": "Dasra Healthcare Limited",
+      "buyers": 2,
+      "investors": [
+        "HARISH JINDAL",
+        "KAMAL KUMAR KABRA"
+      ],
+      "value": 38880000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 180.0,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-22T19:30:36.779626+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-22:India:ADD",
+      "day": "2026-12-22",
+      "market": "India",
+      "symbol": "ADD",
+      "company": "Alps Digital Devices Ltd",
+      "buyers": 2,
+      "investors": [
+        "MINT FOCUSED GROWTH FUND PCC- CELL 1",
+        "VENKATA NAGARAJU PADALA"
+      ],
+      "value": 75866112.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 120.805,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-22T19:30:36.779626+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-22:India:AARNAV",
+      "day": "2026-12-22",
+      "market": "India",
+      "symbol": "AARNAV",
+      "company": "Aarnav Fashions Limited",
+      "buyers": 2,
+      "investors": [
+        "AGARWAL AARNAV SUMIT",
+        "JASH SUMIT AGARWAL"
+      ],
+      "value": 24334370.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 37.495,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-22T19:30:36.779626+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-21:India:PAPADMALJI",
       "day": "2026-12-21",
       "market": "India",
@@ -3699,7 +3821,7 @@
       "2026-12-17": 153.95,
       "2026-12-18": 146.26,
       "2026-12-21": 139.2,
-      "2026-12-22": 140.13
+      "2026-12-22": 140.66
     },
     "India:SHILPAMED": {
       "2026-12-08": 919.2,
@@ -3751,7 +3873,7 @@
       "2026-12-17": 163.59,
       "2026-12-18": 162.2,
       "2026-12-21": 164.4,
-      "2026-12-22": 169.0
+      "2026-12-22": 167.7
     },
     "India:IEML": {
       "2026-12-14": 30.8,
@@ -3793,7 +3915,7 @@
       "2026-12-17": 37.76,
       "2026-12-18": 38.07,
       "2026-12-21": 37.51,
-      "2026-12-22": 34.61
+      "2026-12-22": 34.26
     },
     "India:BAJAJHCARE": {
       "2026-12-15": 414.05,
@@ -3809,7 +3931,7 @@
       "2026-12-17": 250.61,
       "2026-12-18": 242.99,
       "2026-12-21": 230.75,
-      "2026-12-22": 224.1
+      "2026-12-22": 226.12
     },
     "India:YATRA": {
       "2026-12-15": 102.07,
@@ -3824,7 +3946,7 @@
       "2026-12-17": 145.51,
       "2026-12-18": 149.09,
       "2026-12-21": 148.26,
-      "2026-12-22": 142.62
+      "2026-12-22": 141.91
     },
     "India:SANSERA": {
       "2026-12-16": 5271.7002,
@@ -3843,7 +3965,7 @@
       "2026-12-17": 193.24,
       "2026-12-18": 188.65,
       "2026-12-21": 197.74,
-      "2026-12-22": 197.16
+      "2026-12-22": 198.5
     },
     "India:HONASA": {
       "2026-12-17": 558.85,
@@ -3870,9 +3992,12 @@
     "India:SANGANI": {
       "2026-12-18": 57.5,
       "2026-12-21": 57.5
+    },
+    "India:URAVIDEF": {
+      "2026-12-22": 88.31
     }
   },
-  "updatedAt": "2026-12-22T09:19:13.668245+00:00",
+  "updatedAt": "2026-12-22T19:30:36.779626+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -3942,13 +4067,16 @@
     "India:MITSU": "MITSU.NS",
     "India:NARMADA": "NARMADA.NS",
     "India:QUICKHEAL": "QUICKHEAL.NS",
-    "India:SANGANI": "SANGANI.NS"
+    "India:SANGANI": "SANGANI.NS",
+    "India:URAVIDEF": "URAVIDEF.NS"
   },
-  "quotesUpdatedAt": "2026-12-22T09:19:23.976873+00:00",
+  "quotesUpdatedAt": "2026-12-22T19:30:49.397971+00:00",
   "quoteFailures": [
     "India:ACOL",
+    "India:ADD",
     "India:AIRPRO",
     "India:AJPACK",
+    "India:DASRA",
     "India:ENCOMPAS",
     "India:GREENASIA",
     "India:IEML-RE1",

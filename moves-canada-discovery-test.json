@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-22T09:19:12.985055+00:00",
+  "testedAt": "2026-12-22T19:30:35.187238+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "items": [
         {
           "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
@@ -14,10 +14,10 @@
           "source": "TradingView"
         },
         {
-          "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzNaMUdsNk5BT243VGlqNHZPRGdRV2tiT3JKZmgzSGk0bDE0S3FQVDNuSk1aNHE3Q3laN2VWbU5FQUJxNEdUdmlCUWZqOGhPTjQyNHFvOExjc1Ffa2daeGZOcXJfNHhMdVBxZUN0Z01CZjhZSmVneVBEejhsWXo5Sk8yRU15ZmhtN1l3RVpwU3U4b2VfclpwN3lKYzBrSlI3WUowMA?oc=5",
+          "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG11TUFEM01KdW1oeTRfVzAyV1lfOTNzYWJjMlR0a0ZjdUVwZHpPSE1GenF6dmgzd3luYzhIOThXaHhqaVJPTVNrbUdaUU93SkgycUJzVUVTZ1NWQ3hpeTFXbzE0cGxTTWRTSEYxOHBTWGoxTzNjR3VFODBxbUJyNE82am5vYm80RHFfaXN6d0JMaS1LZFpGOU1hZGVVSXE5UU9yeXFpa0o4X25nQThjRGVxSjlZMGxTc1dSMmtRMnZ6a0drTW1wMG1PblhFZw?oc=5",
           "published": "Thu, 17 Dec 2026 12:00:00 GMT",
-          "source": "Yahoo Finance"
+          "source": "GlobeNewswire"
         },
         {
           "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - TradingView",
@@ -42,6 +42,12 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjF6WHpzd2lyb1NnSENqek5hY2E1X0dYTVE3WTN6Y2s3Y0c4VTVCT1FjYXNFbXRwWkhkYkVXak9CdEpUN1dTM0JXTHo5bkVYcUk1QXVRbkQ5LVU1azZlUnFQc3RqZDMzcnNPaHpaRWNCa1ptZkNxMGo2SXVOTnNiV3VCS1N6RlBVdGN5RExxblVDX2NQVTljOGk5WjNSUldhNkQzVGdWNTdRVG84aTdYTw?oc=5",
           "published": "Tue, 15 Dec 2026 23:59:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Loblaw stock raises EQB holding to 24.97% in new filing - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObl81Z3BOUFlDQkhRMzJ0c0pjY0xfTmtQejhKWFd2WW9NcHBvemRUNElxWDZ0anNDU2NNUUVUbW5remlUMmdmSnNrWTNQY2VtaWdiVWk5LWZEUVVlbUVia0RBTlREWjB4cVF4REZxUVdaSGU5UEg3YVR6QkFNT2tIRW1UNVUwa08waHNhdGhORlI4QjhNbGVVVlRDV25LNzNwR3VwdHVMbmpIeUptRVVibXctbmtRRnVScDRBLVpLY2xyNDg?oc=5",
+          "published": "Thu, 17 Dec 2026 12:40:50 GMT",
+          "source": "AD HOC NEWS"
         }
       ]
     },
