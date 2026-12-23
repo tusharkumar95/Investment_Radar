@@ -1,9 +1,18 @@
 {
-  "updated": "2026-12-23T01:32:30.949772+00:00",
-  "candidateCount": 18,
-  "needsReview": 17,
+  "updated": "2026-12-23T08:57:43.958826+00:00",
+  "candidateCount": 19,
+  "needsReview": 18,
   "possibleDuplicates": 1,
   "records": [
+    {
+      "headline": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
+      "published": "Wed, 23 Dec 2026 05:04:00 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
     {
       "headline": "Komavli Files Early Warning Report as Cascade Copper Stake Falls Below 10% - TipRanks",
       "published": "Sat, 19 Dec 2026 09:42:17 GMT",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:32:31.089648+00:00",
+  "updated": "2026-12-23T08:57:44.166820+00:00",
   "source": "Market Clerk",
   "attributionUrl": "https://marketclerk.com",
   "license": "CC BY 4.0 — attribute and link back",
@@ -9,7 +9,7 @@
     "url": "https://marketclerk.com/api/v1/insiders.json?country=CA&days=90&limit=200",
     "count": 200,
     "error": null,
-    "asOf": "2026-12-23T01:32:31.160Z"
+    "asOf": "2026-12-23T08:57:44.354Z"
   },
   "records": [
     {
