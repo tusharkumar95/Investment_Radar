@@ -2,6 +2,93 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-23:India:SVATANTRA",
+      "day": "2026-12-23",
+      "market": "India",
+      "symbol": "SVATANTRA",
+      "company": "Svatantra Microfin Ltd",
+      "buyers": 3,
+      "investors": [
+        "AUTHUM INVESTMENT & INFRASTRUCTURE LIMITED",
+        "HN SAFAL INFRA DEVELOPERS PRIVATE LIMITED",
+        "PRESCIENT WEALTH MANAGEMENT PRIVATE LIMITED"
+      ],
+      "value": 2257326000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 112.05,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-23T19:11:50.320701+00:00",
+      "firstBuyerCount": 3,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-23:India:SILLVERTON",
+      "day": "2026-12-23",
+      "market": "India",
+      "symbol": "SILLVERTON",
+      "company": "Sillverton Industries Ltd",
+      "buyers": 2,
+      "investors": [
+        "GANPATI MARKETING PRIVATE LIMITED",
+        "KEYA VIMAL SALOT"
+      ],
+      "value": 712669350.52,
+      "currency": "INR",
+      "disclosedAvgPrice": 72.56,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-23T19:11:50.320701+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-23:India:RPEL",
+      "day": "2026-12-23",
+      "market": "India",
+      "symbol": "RPEL",
+      "company": "Raghav Productivity Enh L",
+      "buyers": 8,
+      "investors": [
+        "ABU DHABI INVESTMENT AUTHORITY - WAY",
+        "ASHOKA INDIA EQUITY INVESTMENT TRUST PLC",
+        "ASHOKA WHITEOAK ICAV - ASHOKA WHITEOAK INDIA OPPORTUNITIES FUND",
+        "FACTORY MUTUAL INSURANCE COMPANY",
+        "INDIA ACORN FUND LTD",
+        "INDIA ACORN ICAV ASHOKA INDIA ESG FUND",
+        "TATA AIA LIFE INSURANCE COMPANY LIMITED",
+        "WHITEOAK CAPITAL MUTUAL FUND"
+      ],
+      "value": 2550006640.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 1720.0,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-23T19:11:50.320701+00:00",
+      "firstBuyerCount": 8,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-23:India:ENCOMPAS",
+      "day": "2026-12-23",
+      "market": "India",
+      "symbol": "ENCOMPAS",
+      "company": "Encompass Design India L",
+      "buyers": 2,
+      "investors": [
+        "ORION INDIA OPPORTUNITIES FUND -SERIES I",
+        "REWARD ADVISORY SERVICES PRIVATE LIMITED"
+      ],
+      "value": 50800000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 181.5,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-23T19:11:50.320701+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-22:India:URAVIDEF",
       "day": "2026-12-22",
       "market": "India",
@@ -3851,7 +3938,7 @@
       "2026-12-18": 146.26,
       "2026-12-21": 139.2,
       "2026-12-22": 140.66,
-      "2026-12-23": 147.87
+      "2026-12-23": 148.46
     },
     "India:SHILPAMED": {
       "2026-12-08": 919.2,
@@ -3908,7 +3995,7 @@
       "2026-12-18": 162.2,
       "2026-12-21": 164.4,
       "2026-12-22": 167.7,
-      "2026-12-23": 167.57
+      "2026-12-23": 169.0
     },
     "India:IEML": {
       "2026-12-14": 30.8,
@@ -3955,7 +4042,7 @@
       "2026-12-18": 38.07,
       "2026-12-21": 37.51,
       "2026-12-22": 34.26,
-      "2026-12-23": 36.58
+      "2026-12-23": 36.13
     },
     "India:BAJAJHCARE": {
       "2026-12-15": 414.05,
@@ -3990,7 +4077,7 @@
       "2026-12-18": 149.09,
       "2026-12-21": 148.26,
       "2026-12-22": 141.91,
-      "2026-12-23": 142.13
+      "2026-12-23": 145.06
     },
     "India:SANSERA": {
       "2026-12-16": 5271.7002,
@@ -4012,7 +4099,7 @@
       "2026-12-18": 188.65,
       "2026-12-21": 197.74,
       "2026-12-22": 198.5,
-      "2026-12-23": 205.4
+      "2026-12-23": 205.49
     },
     "India:HONASA": {
       "2026-12-17": 558.85,
@@ -4048,9 +4135,18 @@
     "India:URAVIDEF": {
       "2026-12-22": 88.31,
       "2026-12-23": 90.3
+    },
+    "India:RPEL": {
+      "2026-12-23": 1999.6
+    },
+    "India:SILLVERTON": {
+      "2026-12-23": 73.39
+    },
+    "India:SVATANTRA": {
+      "2026-12-23": 112.45
     }
   },
-  "updatedAt": "2026-12-23T08:57:45.580086+00:00",
+  "updatedAt": "2026-12-23T19:11:50.320701+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -4121,9 +4217,12 @@
     "India:NARMADA": "NARMADA.NS",
     "India:QUICKHEAL": "QUICKHEAL.NS",
     "India:SANGANI": "SANGANI.NS",
-    "India:URAVIDEF": "URAVIDEF.NS"
+    "India:URAVIDEF": "URAVIDEF.NS",
+    "India:RPEL": "RPEL.NS",
+    "India:SILLVERTON": "SILLVERTON.NS",
+    "India:SVATANTRA": "SVATANTRA.NS"
   },
-  "quotesUpdatedAt": "2026-12-23T08:58:10.693866+00:00",
+  "quotesUpdatedAt": "2026-12-23T19:12:08.663971+00:00",
   "quoteFailures": [
     "India:ACOL",
     "India:ADD",
