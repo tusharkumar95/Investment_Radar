@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-22T21:51:52.843704+00:00",
+  "updated": "2026-12-23T03:00:43.137204+00:00",
   "day": "2026-12-22",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -955,7 +955,7 @@
         "Blue Moon Metals Inc."
       ],
       "latestDisclosure": "2026-10-19",
-      "candidateArticles": 13,
+      "candidateArticles": 10,
       "status": "Verified transactions found"
     },
     {
@@ -977,7 +977,7 @@
         "Verdera Energy Corp."
       ],
       "latestDisclosure": "2026-10-07",
-      "candidateArticles": 0,
+      "candidateArticles": 1,
       "status": "Verified transactions found"
     },
     {
@@ -988,7 +988,7 @@
         "Verdera Energy Corp."
       ],
       "latestDisclosure": "2026-10-07",
-      "candidateArticles": 0,
+      "candidateArticles": 1,
       "status": "Verified transactions found"
     },
     {
@@ -1052,6 +1052,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Postmedia Network Canada Corp. (TSX:PNC.A) Says CEO Andrew MacLeod Will Acquire 13.4 Million Shares From Chatham, Lifting His Voting-Class Stake to About 97%    kalkine.ca "
+    },
+    {
+      "id": "lead:274906eb339977f85b",
+      "title": "PowerOne Capital Corp. Acquires Securities of Edison Lithium Corp. - TradingView",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " PowerOne Capital Corp. Acquires Securities of Edison Lithium Corp.    TradingView "
     },
     {
       "id": "lead:d65d9cb7b66cc65b8a",
@@ -1701,39 +1712,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " SNAPS Holding Company Files Early Warning Report in Respect of Novra Technologies Inc.    TradingView "
-    },
-    {
-      "id": "lead:b4a54c8700a054ac79",
-      "title": "Nov 17, 2026, 08:02 ET \n                          Agrion Announces $800,000 Non-Brokered Private Placement and Debt Settlement\n                         \n                         Agrion International Limited (\"Agrion\" or the \"Company\") (CSE: AGRI) (OTC: EWGFF) ",
-      "date": "2026-11-17",
-      "url": "https://www.newswire.ca/news-releases/agrion-announces-800-000-non-brokered-private-placement-and-debt-settlement-882832042.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:608a914e9699b29d36",
-      "title": "Nov 17, 2026, 16:20 ET \n                          FIELDS OF GOLD COMPLETES FIRST TRANCHE OF NON-BROKERED FLOW-THROUGH PRIVATE PLACEMENT\n                         \n                         Fields of Gold Corp. (\"Fields of Gold\" or the \"Company\") (CSE: FOG) annou",
-      "date": "2026-11-17",
-      "url": "https://www.newswire.ca/news-releases/fields-of-gold-completes-first-tranche-of-non-brokered-flow-through-private-placement-889958646.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:5f01718b56e8637e30",
-      "title": "AJB Investment Fund II, LP Files Early Warning Report in Relation to Acquisition of Common Shares of Jewett-Cameron Trading Co Ltd. - The Globe and Mail",
-      "date": "2026-11-17",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSDc0Nmt6bC1zMTNWVWhhXzJWMVFEZ3BjZU9BZGZVaEtaZnh4VVlFWEZJSXFhUmhBeWpRdjFzQ2h6Vy11Zy1xdHBmTzlNaGpRWkYxQm9RT2lTWFdDVFZLNm5obnNkdnJGdkxoS1FyV1BkellMb2dnQl95UDc2X2dEM3gxNURseUxrWURWdzZnTWFZM3lfMUo5dENKSEhldjRGNDM0TG8xZEhRLW1TMUxBQWJGMlhPelFIZHNsS1phQVdaaVdiT2RVdWxsZ1RPaUQzendqSmdFdjV5T1ZzQ1poS0NxWTh5a0p1RmxfbzFES3o5REQ4bXBkQmdOeHRndmJ5eDFKY05OejVNbm9JX0hwbTBhNXpZRW4zZ2gtcTFST0Z4NXBTdC1yTExnVC1TTDlGV0w0SA",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " AJB Investment Fund II, LP Files Early Warning Report in Relation to Acquisition of Common Shares of Jewett-Cameron Trading Co Ltd.    The Globe and Mail "
     }
   ],
   "usFilings": [],
@@ -1756,8 +1734,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 9,
-      "relevant": 3
+      "items": 10,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1863,7 +1841,7 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 63,
+    "disclosureLeads": 61,
     "usFilingNotices": 0,
     "sourcesOnline": 10,
     "sourcesChecked": 18,
