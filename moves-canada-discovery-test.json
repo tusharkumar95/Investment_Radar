@@ -1,16 +1,16 @@
 {
-  "testedAt": "2026-12-22T20:30:07.382868+00:00",
+  "testedAt": "2026-12-23T01:32:30.925415+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "items": [
         {
-          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
-          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
+          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z3VjRUaGVKRzlqMGg2X2s5dXJJV3RRZkJXS3l1QUFLY1JmLV9kQ21HckJKY09BRXpaMlpSOGFOVmlMNGFLaHY1TXNfZHhUU0JabEcyeXBNekxEcGlfMUZ3bF92VGpYS3dZemVQbVJKZDZTMjl3WC15RVVuaGhYTF9qRzJlaU9aQzBGNTRHcUljM1ZSTlp5WTI3NTFZN3dNTDM4VjJDeFRKRjlrd19NbGZRZjllNDFMYk5fXw?oc=5",
+          "published": "Sat, 19 Dec 2026 01:40:00 GMT",
           "source": "TradingView"
         },
         {
@@ -20,27 +20,21 @@
           "source": "GlobeNewswire"
         },
         {
-          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z3VjRUaGVKRzlqMGg2X2s5dXJJV3RRZkJXS3l1QUFLY1JmLV9kQ21HckJKY09BRXpaMlpSOGFOVmlMNGFLaHY1TXNfZHhUU0JabEcyeXBNekxEcGlfMUZ3bF92VGpYS3dZemVQbVJKZDZTMjl3WC15RVVuaGhYTF9qRzJlaU9aQzBGNTRHcUljM1ZSTlp5WTI3NTFZN3dNTDM4VjJDeFRKRjlrd19NbGZRZjllNDFMYk5fXw?oc=5",
-          "published": "Sat, 19 Dec 2026 01:40:00 GMT",
-          "source": "TradingView"
-        },
-        {
           "title": "Joseph Khunaysir - Shareholder News Release - TradingView",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHdsOWpEVHRmZTd5RmFvV0VHbWl3X0g3a29FQWFidGNfZHdtR2lMdnBGT3lFeW43c2dHYW5qcUhSbDZPaGtVejRvbEhwaDZ4cUhRWXVMUWNfTzJFd1ZJWV83Y19MRnh1NlREajhmTVBSMU9DRHFFS3daa1JIT2ZDOTdHd0wwSmNXSDM4THJWNHZoc296akV4SjNRblliNUxlb2toZA?oc=5",
           "published": "Fri, 18 Dec 2026 00:23:00 GMT",
           "source": "TradingView"
         },
         {
+          "title": "Komavli Files Early Warning Report as Cascade Copper Stake Falls Below 10% - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHU3aUpkcUdpUjVseV9DQ0NWYzN2OG91YzQ2TWZPM21rb1hXMlIyNTRkSGpQZUNDSHE0SDJVTW4xUXZRY0ktdVMyQ0RZY2gyc245bGhjYTUyNXVUTGtzbDRBMDU0RHVmMi1ITGM5ekpFbHdyTDE1M1hDRHB0VE5aLUFkN0hrOU9ETlVxQkduWS1jX1ZxOFpZT2UwQ0p3Y25xWXJDakFmbGlISHpkWmRPb0FkNnl5cXVyOEFYeUczWWs4UGs?oc=5",
+          "published": "Sat, 19 Dec 2026 09:42:17 GMT",
+          "source": "TipRanks"
+        },
+        {
           "title": "PowerOne Capital Corp. Acquires Securities of Edison Lithium Corp. - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ?oc=5",
           "published": "Mon, 21 Dec 2026 14:05:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Green Rise Foods Inc. Completes Plan of Arrangement - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjF6WHpzd2lyb1NnSENqek5hY2E1X0dYTVE3WTN6Y2s3Y0c4VTVCT1FjYXNFbXRwWkhkYkVXak9CdEpUN1dTM0JXTHo5bkVYcUk1QXVRbkQ5LVU1azZlUnFQc3RqZDMzcnNPaHpaRWNCa1ptZkNxMGo2SXVOTnNiV3VCS1N6RlBVdGN5RExxblVDX2NQVTljOGk5WjNSUldhNkQzVGdWNTdRVG84aTdYTw?oc=5",
-          "published": "Tue, 15 Dec 2026 23:59:00 GMT",
           "source": "TradingView"
         },
         {
@@ -54,7 +48,7 @@
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "items": [
         {
           "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
@@ -67,6 +61,18 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ?oc=5",
           "published": "Mon, 21 Dec 2026 14:05:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Eloro Resources Ltd. Announces Acquisition of Shares of Cartier Silver Corporation - TMX Newsfile",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHFacGJiOHIzX25WVV9YdUlsUXAzQVIxYkhhSjhXd0owOHZHZWdpZ0JBcXV6MExzUEwzWVA0djM1THE3SHhFTlZXVUQ1YlJqZ3NMRzdldWNtQWRpSXBlbXNtYWRKQmhxNHB2ZThZT1hjRkY2ZUk0RHR5SEpkTTZmWHJWVW1WR3YtN0xzMWRLaFJqV21jbjgtRjZGb1Y5UjZsOUdNcUFWcm1nOVVxU0VzbEJKM3JwVGlvdXp2cGxYMGM0ZG81?oc=5",
+          "published": "Tue, 22 Dec 2026 22:35:00 GMT",
+          "source": "TMX Newsfile"
+        },
+        {
+          "title": "Wendt Partners Secures SOC 2 Type 2 and ISO 27001 for Third Straight Year - FinancialContent",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdUZreFN5U0dROWJnZ3VUeGk1YTN4ZHA4cERfcXR2ZWtINE14TW1EdkxiX1VUU1JRcUJQLUhldnY5dWFoalltWHU3TlFhNDVWa0JuMm13QlcwZDkxa2hobXcwaHYyRmJqWHVHQjV3ZFR5M1dqenNDUTRKaE1pbl9mMVJRdG4zc2p1RWJhZ2szcVNFSmVadWgwMXhvSFpsWDFiWWlNRi1Td19veURNenRLb1hUSDByZFlxVDVEeDBORnpRX2JXQkRuaGFibVBDTm9VbFNjRENLTWJVNUk?oc=5",
+          "published": "Tue, 22 Dec 2026 22:13:00 GMT",
+          "source": "FinancialContent"
         }
       ]
     },
@@ -76,16 +82,16 @@
       "count": 3,
       "items": [
         {
-          "title": "Early Warning News Release in Respect of Auro Metals Inc. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXdaUjRaWllqN2tqSkV3QkVaRW4yVngxNXljeGVxeC1tSjhaQS03dy03R21nNFh0SC0zY3p2anZLNGt2UnhkUmlUa2NkREVNQUE0UTA1Vl9uRnc2SEU2cjlDYlQyMnBlUjQteEtTNWwtbWJqT1I1TUVoUklTRXNwZ1RhQ081RUtHMUlxdGlOSmhLTnE4UHYzaDVua1UxNWhXNFBINUlIaFI4REpOeEF1RWhndXZEOW5DZjJN?oc=5",
-          "published": "Wed, 16 Dec 2026 00:15:00 GMT",
-          "source": "TradingView"
-        },
-        {
           "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaGg3M1h5UjU5bDhNMGhleDNWR0ctR3FzOTBqQ1NlOVRGWDZNMjloQkFYRzF4WUFEa2lSMk1QTDRNVUNVc1dwQVVmU195WERLVm9xMTltMkRUVjNTUFJBZXZRRzl1QlRzRnVoRmpOR25nM3h4X0dWd2NscTVHdWEyUFNUSVU3NENNWFIzUndzN0JTSmJPRTV0OHdTUkIzbHNJV0hpX29HZ1QzQXlMYnRXY2d1MHg5a1NmTlltTWk3VjhRWmUyaXU3UDMxUHQ2eGhBR0RGUTZES2w3MTB3YklTelB6OFJfaVE?oc=5",
           "published": "Wed, 16 Dec 2026 08:00:00 GMT",
           "source": "The Globe and Mail"
+        },
+        {
+          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbmtCRjVoWmdCNXZlcXBNZ1l5X05kcWpUYkdUemtKYmFYNGY2bk5sN2xwVk1UZzRhQ1ZyMFJhT001dThDTE9NWFpCQVd5ZVZoMlBvbVdKUEY3LUlReEdDSjhYbWQycFFvYWNpT1JNV3VUbV83TWlNa0k3NXpsVVVuZ2lSQ0w2aURMNmxxNDFSR3pzazJlbHVZS0hVVkdWOWswaVU0aTg0MnhFdlhYaW8yYlhhYXBmZGt2NGZrRmFFWlpEcjFrcnZGeElHTnBDTmlsUDBQVEhoMU80alpvdVdKMXFDX0hSSllCMkthNXozQnNJZEFiendrUkkyMUp1Zi1pbS1GU1lQWEhtODBxLXlTNnNNaWQta3BrQTc3dXVnSHR1MkZfcWZQclBpeFlVek5aZGcwTVliZWQxcXU5XzdBMGFVUEtzakZObWZnV1BxSThfdVdkRkUtUXYxYTZ6UEpCY0lTTVJR?oc=5",
+          "published": "Tue, 22 Dec 2026 22:30:00 GMT",
+          "source": "TradingView"
         },
         {
           "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares - TradingView",
