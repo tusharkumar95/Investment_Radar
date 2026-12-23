@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-23T19:28:52.774012+00:00",
+  "updated": "2026-12-23T21:52:57.148779+00:00",
   "day": "2026-12-23",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -427,7 +427,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 3.32
+          "price": 3.34
         },
         {
           "offset": 10,
@@ -445,9 +445,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.32,
+      "lastPrice": 3.34,
       "lastPriceDate": "2026-12-23",
-      "priceChangePct": -0.6,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -471,7 +471,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 3.37
+          "price": 3.39
         },
         {
           "offset": 10,
@@ -489,9 +489,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.37,
+      "lastPrice": 3.39,
       "lastPriceDate": "2026-12-23",
-      "priceChangePct": 7.32,
+      "priceChangePct": 7.96,
       "quoteStatus": "Available"
     },
     {
@@ -515,7 +515,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 4.63
+          "price": 4.57
         },
         {
           "offset": 10,
@@ -533,9 +533,9 @@
           "price": null
         }
       ],
-      "lastPrice": 4.63,
+      "lastPrice": 4.57,
       "lastPriceDate": "2026-12-23",
-      "priceChangePct": 0.22,
+      "priceChangePct": -1.08,
       "quoteStatus": "Available"
     },
     {
@@ -1019,7 +1019,7 @@
       "totalDisclosedCAD": 0,
       "companies": [],
       "latestDisclosure": null,
-      "candidateArticles": 0,
+      "candidateArticles": 1,
       "status": "Monitored — no confirmed purchase in ledger"
     },
     {
@@ -1052,6 +1052,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc    TradingView "
+    },
+    {
+      "id": "lead:083d007190baffe8b8",
+      "title": "Brookfield Corp Acquires 122,824 BREIT Class I Shares at $10.27 - kalkine.com",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXBkaFBUR05pWWxjVUxNaXdMTzZERkM1b0FFU3lTZE5oTmtHMFdfamRRaFJvTENIdEJ4YTgtb3pkVXREMXNqNEpLeDNjWGMwWkRFSUtTTkhPenU3eEJwQzNUX3BFRURqb3hqdmU4NV9yTDFPaGs5SWN6aEMxdGxZMUs2R0pJcW5GbFRDdjVoSlJGUi1Kd28yRDV3ZjlTX2cw",
+      "discoveredVia": "Google News discovery — \"Brookfield\" \"share acquisition\" when:30d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Brookfield Corp Acquires 122,824 BREIT Class I Shares at $10.27    kalkine.com "
     },
     {
       "id": "lead:81ccb7289f0203f5ca",
@@ -1793,8 +1804,8 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 3,
-      "relevant": 1
+      "items": 4,
+      "relevant": 2
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -1852,7 +1863,7 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 62,
+    "disclosureLeads": 63,
     "usFilingNotices": 0,
     "sourcesOnline": 10,
     "sourcesChecked": 18,

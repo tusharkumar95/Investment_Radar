@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:28:45.747141+00:00",
+  "updated": "2026-12-23T21:52:50.074764+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -13,6 +13,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc    TradingView "
+    },
+    {
+      "id": "lead:083d007190baffe8b8",
+      "title": "Brookfield Corp Acquires 122,824 BREIT Class I Shares at $10.27 - kalkine.com",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXBkaFBUR05pWWxjVUxNaXdMTzZERkM1b0FFU3lTZE5oTmtHMFdfamRRaFJvTENIdEJ4YTgtb3pkVXREMXNqNEpLeDNjWGMwWkRFSUtTTkhPenU3eEJwQzNUX3BFRURqb3hqdmU4NV9yTDFPaGs5SWN6aEMxdGxZMUs2R0pJcW5GbFRDdjVoSlJGUi1Kd28yRDV3ZjlTX2cw",
+      "discoveredVia": "Google News discovery — \"Brookfield\" \"share acquisition\" when:30d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Brookfield Corp Acquires 122,824 BREIT Class I Shares at $10.27    kalkine.com "
     },
     {
       "id": "lead:81ccb7289f0203f5ca",
@@ -754,8 +765,8 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 3,
-      "relevant": 1
+      "items": 4,
+      "relevant": 2
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -792,9 +803,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 62,
+    "leadCount": 63,
     "usFilingCount": 0,
-    "needsReview": 62
+    "needsReview": 63
   },
   "officialSources": [
     {
