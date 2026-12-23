@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-23T19:11:49.059959+00:00",
+  "testedAt": "2026-12-23T20:07:12.083931+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -20,6 +20,12 @@
           "source": "Mining.com"
         },
         {
+          "title": "Loblaw Increases Stake in EQB to 24.97% with Strategic $242 Million Investment - FF News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3pvV1ZTZ1B2TURLUjdiR3k5cC1GUVB6LUpZNFdCUFlIQVctYTR5YVh6M2dxYXhJbDBvWWRyV2hBR3FlSk1KU2xlSTYtN0FNbTJlLVViSTE0ZTAxaE9vNG9FOG1WUDcwNEU1a05hc2JlWUVhaUdXVnlqZ2lKcGJfYXNSVFlnN215MDVxenppd1FFUURZQXVNTWlR?oc=5",
+          "published": "Thu, 17 Dec 2026 18:56:28 GMT",
+          "source": "FF News"
+        },
+        {
           "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - GlobeNewswire",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG11TUFEM01KdW1oeTRfVzAyV1lfOTNzYWJjMlR0a0ZjdUVwZHpPSE1GenF6dmgzd3luYzhIOThXaHhqaVJPTVNrbUdaUU93SkgycUJzVUVTZ1NWQ3hpeTFXbzE0cGxTTWRTSEYxOHBTWGoxTzNjR3VFODBxbUJyNE82am5vYm80RHFfaXN6d0JMaS1LZFpGOU1hZGVVSXE5UU9yeXFpa0o4X25nQThjRGVxSjlZMGxTc1dSMmtRMnZ6a0drTW1wMG1PblhFZw?oc=5",
           "published": "Thu, 17 Dec 2026 12:00:00 GMT",
@@ -30,12 +36,6 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z3VjRUaGVKRzlqMGg2X2s5dXJJV3RRZkJXS3l1QUFLY1JmLV9kQ21HckJKY09BRXpaMlpSOGFOVmlMNGFLaHY1TXNfZHhUU0JabEcyeXBNekxEcGlfMUZ3bF92VGpYS3dZemVQbVJKZDZTMjl3WC15RVVuaGhYTF9qRzJlaU9aQzBGNTRHcUljM1ZSTlp5WTI3NTFZN3dNTDM4VjJDeFRKRjlrd19NbGZRZjllNDFMYk5fXw?oc=5",
           "published": "Sat, 19 Dec 2026 01:40:00 GMT",
           "source": "TradingView"
-        },
-        {
-          "title": "Komavli Files Early Warning Report as Cascade Copper Stake Falls Below 10% - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHU3aUpkcUdpUjVseV9DQ0NWYzN2OG91YzQ2TWZPM21rb1hXMlIyNTRkSGpQZUNDSHE0SDJVTW4xUXZRY0ktdVMyQ0RZY2gyc245bGhjYTUyNXVUTGtzbDRBMDU0RHVmMi1ITGM5ekpFbHdyTDE1M1hDRHB0VE5aLUFkN0hrOU9ETlVxQkduWS1jX1ZxOFpZT2UwQ0p3Y25xWXJDakFmbGlISHpkWmRPb0FkNnl5cXVyOEFYeUczWWs4UGs?oc=5",
-          "published": "Sat, 19 Dec 2026 09:42:17 GMT",
-          "source": "TipRanks"
         },
         {
           "title": "Joseph Khunaysir - Shareholder News Release - TradingView",
@@ -63,16 +63,16 @@
       "count": 4,
       "items": [
         {
-          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
-          "published": "Sat, 19 Dec 2026 01:59:03 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag?oc=5",
           "published": "Wed, 23 Dec 2026 05:04:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
+          "published": "Sat, 19 Dec 2026 01:59:03 GMT",
+          "source": "The Globe and Mail"
         },
         {
           "title": "Press Release - Mining.com",
