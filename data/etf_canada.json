@@ -1,6 +1,6 @@
 {
   "market": "Canada",
-  "updatedAt": "2026-12-22T19:23:23.720886+00:00",
+  "updatedAt": "2026-12-23T19:02:26.952708+00:00",
   "count": 28,
   "etfs": [
     {
@@ -9,7 +9,7 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 186.29,
+      "price": 187.86,
       "aum": 36518113280.0,
       "expenseRatio": null,
       "yield": 0.8699999999999999,
@@ -78,7 +78,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 55.975,
+      "price": 56.52,
       "aum": 35879579648.0,
       "expenseRatio": null,
       "yield": 2.02,
@@ -192,7 +192,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 50.19,
+      "price": 50.55,
       "aum": 24509331456.0,
       "expenseRatio": null,
       "yield": 2.41,
@@ -306,7 +306,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 52.29,
+      "price": 52.86,
       "aum": 23492808704.0,
       "expenseRatio": null,
       "yield": 2.17,
@@ -416,7 +416,7 @@
       "market": "Canada",
       "category": "BMO Asset Management Inc",
       "currency": "CAD",
-      "price": 46.93,
+      "price": 47.375,
       "aum": 18628833280.0,
       "expenseRatio": null,
       "yield": 2.0599999,
@@ -530,7 +530,7 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 71.14,
+      "price": 71.8,
       "aum": 18085292032.0,
       "expenseRatio": null,
       "yield": 2.07,
@@ -688,7 +688,7 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 47.41,
+      "price": 47.75,
       "aum": 11553788928.0,
       "expenseRatio": null,
       "yield": 2.32,
@@ -802,7 +802,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 27.63,
+      "price": 27.65,
       "aum": 10866855936.0,
       "expenseRatio": null,
       "yield": 3.5099998,
@@ -851,7 +851,7 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 73.62,
+      "price": 74.25,
       "aum": 9104669696.0,
       "expenseRatio": null,
       "yield": 3.2099999999999995,
@@ -1010,7 +1010,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 45.3,
+      "price": 45.72,
       "aum": 6638072832.0,
       "expenseRatio": null,
       "yield": 3.11,
@@ -1104,14 +1104,14 @@
       "market": "Canada",
       "category": "BMO Investments Inc.",
       "currency": "CAD",
-      "price": 63.31,
+      "price": 63.82,
       "aum": 6292141056.0,
       "expenseRatio": null,
       "yield": 1.77,
       "threeYearReturn": 17.472170000000002,
       "fiveYearReturn": 11.888680599999999,
       "beta3Y": 0.49,
-      "inception": 1788134400,
+      "inception": 1319155200,
       "issuer": "BMO Investments Inc.",
       "holdings": [
         {
@@ -1214,7 +1214,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 66.46,
+      "price": 67.13,
       "aum": 5689229824.0,
       "expenseRatio": null,
       "yield": 0.23999999000000002,
@@ -1324,7 +1324,7 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 45.87,
+      "price": 45.76,
       "aum": 4551899136.0,
       "expenseRatio": null,
       "yield": 1.66,
@@ -1343,47 +1343,47 @@
       "sectors": [
         {
           "sector": "Technology",
-          "weight": 31.98
+          "weight": 30.71
         },
         {
           "sector": "Financial Services",
-          "weight": 20.47
+          "weight": 21.33
         },
         {
           "sector": "Consumer Cyclical",
-          "weight": 9.62
+          "weight": 9.7
         },
         {
           "sector": "Industrials",
-          "weight": 7.32
+          "weight": 7.57
         },
         {
           "sector": "Basic Materials",
-          "weight": 7.25
+          "weight": 6.84
         },
         {
           "sector": "Communication Services",
-          "weight": 6.53
-        },
-        {
-          "sector": "Energy",
-          "weight": 4.39
+          "weight": 6.41
         },
         {
           "sector": "Healthcare",
-          "weight": 4.14
+          "weight": 4.37
+        },
+        {
+          "sector": "Energy",
+          "weight": 4.33
         },
         {
           "sector": "Consumer Defensive",
-          "weight": 3.42
+          "weight": 3.67
         },
         {
           "sector": "Utilities",
-          "weight": 2.66
+          "weight": 2.75
         },
         {
           "sector": "Real Estate",
-          "weight": 2.23
+          "weight": 2.32
         }
       ]
     },
@@ -1393,7 +1393,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 39.83,
+      "price": 40.2,
       "aum": 4462106624.0,
       "expenseRatio": null,
       "yield": 3.4099999999999997,
@@ -1507,7 +1507,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 46.64,
+      "price": 46.94,
       "aum": 1278382336.0,
       "expenseRatio": null,
       "yield": 2.91,
@@ -1617,7 +1617,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 16.12,
+      "price": 16.22,
       "aum": 1049490496.0,
       "expenseRatio": null,
       "yield": 4.42,
@@ -1691,7 +1691,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 61.92,
+      "price": 62.1,
       "aum": 395471072.0,
       "expenseRatio": null,
       "yield": 2.0299999,
@@ -1878,7 +1878,7 @@
       "market": "Canada",
       "category": "Harvest Portfolios Group Inc.",
       "currency": "CAD",
-      "price": 8.4,
+      "price": 8.45,
       "aum": 15534914.0,
       "expenseRatio": null,
       "yield": 0.0,
@@ -1964,7 +1964,7 @@
       "market": "Canada",
       "category": "BMO Asset Management Inc",
       "currency": "CAD",
-      "price": 115.07,
+      "price": 115.98,
       "aum": null,
       "expenseRatio": null,
       "yield": 0.7900001,
@@ -2078,7 +2078,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 39.25,
+      "price": 39.3,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.73,
@@ -2192,7 +2192,7 @@
       "market": "Canada",
       "category": "TD Asset Management Inc",
       "currency": "CAD",
-      "price": 58.4,
+      "price": 58.86,
       "aum": null,
       "expenseRatio": null,
       "yield": 0.06999999999999999,
@@ -2290,7 +2290,7 @@
       "market": "Canada",
       "category": "ETF",
       "currency": "CAD",
-      "price": 47.82,
+      "price": 48.2,
       "aum": null,
       "expenseRatio": null,
       "yield": 0.0,
@@ -2308,7 +2308,7 @@
       "market": "Canada",
       "category": "BMO Asset Management Inc",
       "currency": "CAD",
-      "price": 68.74,
+      "price": 69.1,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.5700001000000001,
@@ -2422,7 +2422,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 76.8,
+      "price": 77.44,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.06,
@@ -2460,7 +2460,7 @@
         {
           "symbol": "ANT",
           "weight": 0.07531,
-          "ticker": "Anthropic, PBC Class A Common Stock"
+          "ticker": "Anthropic, PBC"
         },
         {
           "symbol": "FERG",
@@ -2536,7 +2536,7 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 56.75,
+      "price": 57.15,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.24,
@@ -2557,9 +2557,9 @@
           "ticker": "iShares Core MSCI EAFE IMI Index ETF"
         },
         {
-          "symbol": "XEC",
+          "symbol": "XEC.TO",
           "weight": 12.09896,
-          "ticker": "XEC"
+          "ticker": "iShares Core MSCI Emerging Markets IMI Index ETF"
         },
         {
           "symbol": "ITOT",
