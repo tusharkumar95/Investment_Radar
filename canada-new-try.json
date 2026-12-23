@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-23T03:00:43.137204+00:00",
-  "day": "2026-12-22",
+  "updated": "2026-12-23T19:28:52.774012+00:00",
+  "day": "2026-12-23",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -426,8 +426,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 3.32
         },
         {
           "offset": 10,
@@ -445,9 +445,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.38,
-      "lastPriceDate": "2026-12-22",
-      "priceChangePct": 1.2,
+      "lastPrice": 3.32,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": -0.6,
       "quoteStatus": "Available"
     },
     {
@@ -470,8 +470,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 3.37
         },
         {
           "offset": 10,
@@ -489,9 +489,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.24,
-      "lastPriceDate": "2026-12-22",
-      "priceChangePct": 3.18,
+      "lastPrice": 3.37,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": 7.32,
       "quoteStatus": "Available"
     },
     {
@@ -514,8 +514,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 4.63
         },
         {
           "offset": 10,
@@ -533,9 +533,9 @@
           "price": null
         }
       ],
-      "lastPrice": 4.64,
-      "lastPriceDate": "2026-12-22",
-      "priceChangePct": 0.43,
+      "lastPrice": 4.63,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": 0.22,
       "quoteStatus": "Available"
     },
     {
@@ -602,8 +602,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 0.005
         },
         {
           "offset": 10,
@@ -621,9 +621,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.01,
-      "lastPriceDate": "2026-12-21",
-      "priceChangePct": 0.0,
+      "lastPrice": 0.005,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": -50.0,
       "quoteStatus": "Available"
     },
     {
@@ -646,8 +646,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 0.045
         },
         {
           "offset": 10,
@@ -665,9 +665,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-22",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
     {
@@ -690,8 +690,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 0.045
         },
         {
           "offset": 10,
@@ -709,9 +709,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-22",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
     {
@@ -734,8 +734,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 0.465
         },
         {
           "offset": 10,
@@ -754,7 +754,7 @@
         }
       ],
       "lastPrice": 0.465,
-      "lastPriceDate": "2026-12-22",
+      "lastPriceDate": "2026-12-23",
       "priceChangePct": -7.0,
       "quoteStatus": "Available"
     },
@@ -778,8 +778,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 0.045
         },
         {
           "offset": 10,
@@ -797,9 +797,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-22",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
     {
@@ -822,8 +822,8 @@
         },
         {
           "offset": 5,
-          "day": null,
-          "price": null
+          "day": "2026-12-23",
+          "price": 0.045
         },
         {
           "offset": 10,
@@ -841,9 +841,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.04,
-      "lastPriceDate": "2026-12-22",
-      "priceChangePct": -20.0,
+      "lastPrice": 0.045,
+      "lastPriceDate": "2026-12-23",
+      "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
     {
@@ -1042,6 +1042,17 @@
     }
   ],
   "leads": [
+    {
+      "id": "lead:504016c38b76e3526b",
+      "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc    TradingView "
+    },
     {
       "id": "lead:81ccb7289f0203f5ca",
       "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Says CEO Andrew MacLeod Will Acquire 13.4 Million Shares From Chatham, Lifting His Voting-Class Stake to About 97% - kalkine.ca",
@@ -1734,7 +1745,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 10,
+      "items": 9,
       "relevant": 4
     },
     {
@@ -1841,7 +1852,7 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 61,
+    "disclosureLeads": 62,
     "usFilingNotices": 0,
     "sourcesOnline": 10,
     "sourcesChecked": 18,

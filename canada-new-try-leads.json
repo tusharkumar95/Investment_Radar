@@ -1,8 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T03:00:35.608155+00:00",
+  "updated": "2026-12-23T19:28:45.747141+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:504016c38b76e3526b",
+      "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc    TradingView "
+    },
     {
       "id": "lead:81ccb7289f0203f5ca",
       "title": "Postmedia Network Canada Corp. (TSX:PNC.A) Says CEO Andrew MacLeod Will Acquire 13.4 Million Shares From Chatham, Lifting His Voting-Class Stake to About 97% - kalkine.ca",
@@ -695,7 +706,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 10,
+      "items": 9,
       "relevant": 4
     },
     {
@@ -781,9 +792,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 61,
+    "leadCount": 62,
     "usFilingCount": 0,
-    "needsReview": 61
+    "needsReview": 62
   },
   "officialSources": [
     {
