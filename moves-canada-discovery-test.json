@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-23T20:07:12.083931+00:00",
+  "testedAt": "2026-12-24T01:39:28.210120+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -60,7 +60,7 @@
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "items": [
         {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
@@ -85,20 +85,20 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ?oc=5",
           "published": "Mon, 21 Dec 2026 14:05:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
+          "published": "Thu, 24 Dec 2026 00:48:00 GMT",
+          "source": "TradingView"
         }
       ]
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "items": [
-        {
-          "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa09sQnN1RG1xM1dOd2Z2dEIzck15a2Q0My1OTVNwQWxScUdpYWxNMHIwOUxjY0xsbE4tbDRkMFlBR0xMVFBQOWlCOTZ5UGVhWnZZdjNCYUNqTy1FVFFpUzBBYlhzMHNTQ1ZLcWZqaTI1cW5GWmN6b21FTGtjLWZqWk9QSk1SM25uak5oM0NRRHI2TFd0YnI0Y1RwdzRzNXJCMUttQWs2QjA4Zjg4cFBkcEtxSF9CNERlVnJIeV9pNHYyNzFFNlJHMk9JZ2VxQk9yUW0xM0NaV202dDNVM1ZJeW5iR1Nqc0h5UDdN?oc=5",
-          "published": "Wed, 16 Dec 2026 22:07:09 GMT",
-          "source": "The Globe and Mail"
-        },
         {
           "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - Investing News Network",
           "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVF9kcTdHUk5VbHZiWlBCcjk0WXhWelZDM2NtRWg4cGFOZGJMaS1RLTg5N1hTNzJfbkJ4VE81aVlRVUNlanBHaXhOVFBwNjR1QkQ3RUZjdHc1NzJmQnIwRVdnd2ZCZXN6MVkxLWFUMEowTThITVZadC1iemc0cVJyNzl6N3ZTR0xBV09jREZUekhVc09PdFBNVU13NDRBLXZveVpsc1czQWFRV2dfX0g3NVBybjlSbnlsWlg5dUdjdjM5ZnVNelQ5R05jODNjWUdzR3FqTW5DQktsVFl0UzBuTG5FTzhlcWp5RWRxMktNNURCOFBpZGczVHJhLWd5a0JKeWlPQ0w5R2ZlcTctZHhBQ1VpZk9DNVhuZjlwS0pLREx1ZDZPSFFDSEJUR3pCang2c1VXcl9B?oc=5",
