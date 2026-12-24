@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T19:25:33.794437+00:00",
+  "updated": "2026-12-24T21:54:48.712920+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -13,6 +13,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l.    PR Newswire Canada "
+    },
+    {
+      "id": "lead:461b55f09bfc3196d1",
+      "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - PR Newswire Canada",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHNEWkdQU0QxU0I5UEVLUThuY0FCcFBpVlR1OVhVX013NW1kWlkzOFNaLU5BcldlMUtnb1A4dFNtN3VwUkxXTGMxMTlrQmtqdkRkSXdJV3RlcjBRelhjMWtGWHFSTkxUcU9pdVhVTnYwR014Nzk1eGFLVnNlVWJqSnVHdVRmeXNyT19FRWdfR3FDR2NFbnZpOU9GTm0taElNdWg5R0F4anhhNVk",
+      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD.    PR Newswire Canada "
     },
     {
       "id": "lead:504016c38b76e3526b",
@@ -730,8 +741,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 8,
-      "relevant": 2
+      "items": 9,
+      "relevant": 3
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -792,9 +803,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 62,
+    "leadCount": 63,
     "usFilingCount": 0,
-    "needsReview": 62
+    "needsReview": 63
   },
   "officialSources": [
     {
