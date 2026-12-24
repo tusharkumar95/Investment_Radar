@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T21:52:50.074764+00:00",
+  "updated": "2026-12-24T02:58:59.904050+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -673,28 +673,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:9ef0efa1977931cfb2",
-      "title": "Nov 18, 2026, 19:39 ET \n                          DEFINITY FINANCIAL CORPORATION ANNOUNCES $500 MILLION PRIVATE PLACEMENT OF NOTES\n                         \n                         Definity Financial Corporation (TSX: DFY) announced today that it intends to i",
-      "date": "2026-11-18",
-      "url": "https://www.newswire.ca/news-releases/definity-financial-corporation-announces-500-million-private-placement-of-notes-850689127.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
-    },
-    {
-      "id": "lead:4a6981ce1ba1c07ff7",
-      "title": "SNAPS Holding Company Files Early Warning Report in Respect of Novra Technologies Inc. - TradingView",
-      "date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOVZmM1Q4QlQzZzllX0RIa0thczRGN2pjRmhCdUdDSzg3MVZDYkRPaW5XZ0dmRnhCdnBvVGZ4c0s1emFaR1N5RWJZeklhZnlVSFFwQXZNMTBveGF2cjZER2hBZ045c19FX1Z0Y09YeFpsWU1kNEtzbnVtRjVBUkdIX2JwU3NjbDVGaUVCaXdvWnJwOUttdmVPV1hsSTVsbU5rbVRYOVZkVzh2TlBpNEZZMnRlWDYzTXg2cDVsSWZYdFV3T0xlTHJldkZFQjF3eXgwOE1qOGlTRUs3TWJiaGNoMzl3",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " SNAPS Holding Company Files Early Warning Report in Respect of Novra Technologies Inc.    TradingView "
     }
   ],
   "usFilings": [],
@@ -741,7 +719,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 5,
+      "items": 6,
       "relevant": 1
     },
     {
@@ -803,9 +781,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 63,
+    "leadCount": 61,
     "usFilingCount": 0,
-    "needsReview": 63
+    "needsReview": 61
   },
   "officialSources": [
     {
