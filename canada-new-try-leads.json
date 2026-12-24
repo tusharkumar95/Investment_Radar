@@ -1,8 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T02:58:59.904050+00:00",
+  "updated": "2026-12-24T19:25:33.794437+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:fcee06e0891848b192",
+      "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - PR Newswire Canada",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcXlIZElXMkJ5MDZuei1LX25Sa1ZMVndoZWZ5TEt4ZGhPMzA2ZU1DamRmMlVJM3ltZTFQZnd3TVlLamptM2xvNTlHOXhhYVlOOHJwcTVWRDY5eTktd2lhZGNoMEZSMGpqS1BtWkhTZE42V2ttcjNFUXFQVjVMYm5RRklrU09ac1lwWU1vSjFHUnh6QThSV3ZYYXJHT3g5clI3VThGNUNuTjZfZ2tzd2pBVmFKRkphS2lmeG9kbUNBTUlTOGxqdnlKNmpZUnNSeDlxaEY2Z0VYeHNXNG9iNU9TN1YtSDI3MzR0RTMzMzRaRGRudUlMaV9r",
+      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l.    PR Newswire Canada "
+    },
     {
       "id": "lead:504016c38b76e3526b",
       "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
@@ -695,7 +706,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 9,
+      "items": 8,
       "relevant": 4
     },
     {
@@ -719,8 +730,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 6,
-      "relevant": 1
+      "items": 8,
+      "relevant": 2
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -781,9 +792,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 61,
+    "leadCount": 62,
     "usFilingCount": 0,
-    "needsReview": 61
+    "needsReview": 62
   },
   "officialSources": [
     {

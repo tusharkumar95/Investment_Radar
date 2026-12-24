@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-24T02:59:07.690933+00:00",
-  "day": "2026-12-23",
+  "updated": "2026-12-24T19:25:40.597523+00:00",
+  "day": "2026-12-24",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -445,9 +445,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.34,
-      "lastPriceDate": "2026-12-23",
-      "priceChangePct": 0.0,
+      "lastPrice": 3.25,
+      "lastPriceDate": "2026-12-24",
+      "priceChangePct": -2.69,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.39,
-      "lastPriceDate": "2026-12-23",
-      "priceChangePct": 7.96,
+      "lastPrice": 3.42,
+      "lastPriceDate": "2026-12-24",
+      "priceChangePct": 8.92,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": null
         }
       ],
-      "lastPrice": 4.57,
-      "lastPriceDate": "2026-12-23",
-      "priceChangePct": -1.08,
+      "lastPrice": 4.6,
+      "lastPriceDate": "2026-12-24",
+      "priceChangePct": -0.43,
       "quoteStatus": "Available"
     },
     {
@@ -603,7 +603,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 0.005
+          "price": 0.01
         },
         {
           "offset": 10,
@@ -621,9 +621,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.005,
+      "lastPrice": 0.01,
       "lastPriceDate": "2026-12-23",
-      "priceChangePct": -50.0,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -647,7 +647,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 10,
@@ -665,9 +665,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-23",
-      "priceChangePct": -10.0,
+      "lastPrice": 0.04,
+      "lastPriceDate": "2026-12-24",
+      "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
     {
@@ -691,7 +691,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 10,
@@ -709,9 +709,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-23",
-      "priceChangePct": -10.0,
+      "lastPrice": 0.04,
+      "lastPriceDate": "2026-12-24",
+      "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
     {
@@ -735,7 +735,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 0.465
+          "price": 0.47
         },
         {
           "offset": 10,
@@ -753,9 +753,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.465,
+      "lastPrice": 0.47,
       "lastPriceDate": "2026-12-23",
-      "priceChangePct": -7.0,
+      "priceChangePct": -6.0,
       "quoteStatus": "Available"
     },
     {
@@ -779,7 +779,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 10,
@@ -797,9 +797,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-23",
-      "priceChangePct": -10.0,
+      "lastPrice": 0.04,
+      "lastPriceDate": "2026-12-24",
+      "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
     {
@@ -823,7 +823,7 @@
         {
           "offset": 5,
           "day": "2026-12-23",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 10,
@@ -841,9 +841,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-23",
-      "priceChangePct": -10.0,
+      "lastPrice": 0.04,
+      "lastPriceDate": "2026-12-24",
+      "priceChangePct": -20.0,
       "quoteStatus": "Available"
     },
     {
@@ -1042,6 +1042,17 @@
     }
   ],
   "leads": [
+    {
+      "id": "lead:fcee06e0891848b192",
+      "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - PR Newswire Canada",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcXlIZElXMkJ5MDZuei1LX25Sa1ZMVndoZWZ5TEt4ZGhPMzA2ZU1DamRmMlVJM3ltZTFQZnd3TVlLamptM2xvNTlHOXhhYVlOOHJwcTVWRDY5eTktd2lhZGNoMEZSMGpqS1BtWkhTZE42V2ttcjNFUXFQVjVMYm5RRklrU09ac1lwWU1vSjFHUnh6QThSV3ZYYXJHT3g5clI3VThGNUNuTjZfZ2tzd2pBVmFKRkphS2lmeG9kbUNBTUlTOGxqdnlKNmpZUnNSeDlxaEY2Z0VYeHNXNG9iNU9TN1YtSDI3MzR0RTMzMzRaRGRudUlMaV9r",
+      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l.    PR Newswire Canada "
+    },
     {
       "id": "lead:504016c38b76e3526b",
       "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
@@ -1734,7 +1745,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 9,
+      "items": 8,
       "relevant": 4
     },
     {
@@ -1758,8 +1769,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 6,
-      "relevant": 1
+      "items": 8,
+      "relevant": 2
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -1841,7 +1852,7 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 61,
+    "disclosureLeads": 62,
     "usFilingNotices": 0,
     "sourcesOnline": 10,
     "sourcesChecked": 18,
