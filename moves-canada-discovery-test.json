@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-24T09:06:25.656820+00:00",
+  "testedAt": "2026-12-24T19:01:32.091777+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "items": [
         {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
@@ -14,27 +14,21 @@
           "source": "TradingView"
         },
         {
+          "title": "Joseph Khunaysir - Shareholder News Release - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVo1c3I1dkpzUEE2ekRuRGdsdUc3YzJud1BSbFE1UmZTaWFnaF9OdTN3YWNLdXdkbHVubG81S0U0a1BSME9KTkxGbzNXS01JTVFuMENwcnhXZUxaWGJXQk9OU0xPc2gxOWlRbnNoRTd4UlZOWkhCcjVwQUdmWGhEQXVQaFpPQ3ZwYTJMdXdzSVhsc1Ro?oc=5",
+          "published": "Fri, 18 Dec 2026 00:23:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
           "title": "Press Release - Mining.com",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QZlhRU2FteEpqTlhmNkJYamRfbWhFYzV2N0tFNVllSWE5SEdDVFNEYktpM0hjQjM2TC1yLW5YcXJKN1RzVEtCVkwxS1hSaDRZU0FDYXZ2R2NJUGVFRERRaXpWWFk2dnJRdG51Rkdrc05zZw?oc=5",
           "published": "Fri, 18 Dec 2026 15:52:07 GMT",
           "source": "Mining.com"
         },
         {
-          "title": "Loblaw Companies Limited Announces 24.97% Ownership in EQB Inc. - GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG11TUFEM01KdW1oeTRfVzAyV1lfOTNzYWJjMlR0a0ZjdUVwZHpPSE1GenF6dmgzd3luYzhIOThXaHhqaVJPTVNrbUdaUU93SkgycUJzVUVTZ1NWQ3hpeTFXbzE0cGxTTWRTSEYxOHBTWGoxTzNjR3VFODBxbUJyNE82am5vYm80RHFfaXN6d0JMaS1LZFpGOU1hZGVVSXE5UU9yeXFpa0o4X25nQThjRGVxSjlZMGxTc1dSMmtRMnZ6a0drTW1wMG1PblhFZw?oc=5",
-          "published": "Thu, 17 Dec 2026 12:00:00 GMT",
-          "source": "GlobeNewswire"
-        },
-        {
           "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - TradingView",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z3VjRUaGVKRzlqMGg2X2s5dXJJV3RRZkJXS3l1QUFLY1JmLV9kQ21HckJKY09BRXpaMlpSOGFOVmlMNGFLaHY1TXNfZHhUU0JabEcyeXBNekxEcGlfMUZ3bF92VGpYS3dZemVQbVJKZDZTMjl3WC15RVVuaGhYTF9qRzJlaU9aQzBGNTRHcUljM1ZSTlp5WTI3NTFZN3dNTDM4VjJDeFRKRjlrd19NbGZRZjllNDFMYk5fXw?oc=5",
           "published": "Sat, 19 Dec 2026 01:40:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Joseph Khunaysir - Shareholder News Release - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHdsOWpEVHRmZTd5RmFvV0VHbWl3X0g3a29FQWFidGNfZHdtR2lMdnBGT3lFeW43c2dHYW5qcUhSbDZPaGtVejRvbEhwaDZ4cUhRWXVMUWNfTzJFd1ZJWV83Y19MRnh1NlREajhmTVBSMU9DRHFFS3daa1JIT2ZDOTdHd0wwSmNXSDM4THJWNHZoc296akV4SjNRblliNUxlb2toZA?oc=5",
-          "published": "Fri, 18 Dec 2026 00:23:00 GMT",
           "source": "TradingView"
         },
         {
@@ -44,10 +38,10 @@
           "source": "TradingView"
         },
         {
-          "title": "Loblaw stock raises EQB holding to 24.97% in new filing - AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObl81Z3BOUFlDQkhRMzJ0c0pjY0xfTmtQejhKWFd2WW9NcHBvemRUNElxWDZ0anNDU2NNUUVUbW5remlUMmdmSnNrWTNQY2VtaWdiVWk5LWZEUVVlbUVia0RBTlREWjB4cVF4REZxUVdaSGU5UEg3YVR6QkFNT2tIRW1UNVUwa08waHNhdGhORlI4QjhNbGVVVlRDV25LNzNwR3VwdHVMbmpIeUptRVVibXctbmtRRnVScDRBLVpLY2xyNDg?oc=5",
-          "published": "Thu, 17 Dec 2026 12:40:50 GMT",
-          "source": "AD HOC NEWS"
+          "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
+          "published": "Thu, 24 Dec 2026 00:48:00 GMT",
+          "source": "TradingView"
         }
       ]
     },
@@ -58,22 +52,8 @@
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": true,
-      "count": 2,
-      "items": [
-        {
-          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - Investing News Network",
-          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVF9kcTdHUk5VbHZiWlBCcjk0WXhWelZDM2NtRWg4cGFOZGJMaS1RLTg5N1hTNzJfbkJ4VE81aVlRVUNlanBHaXhOVFBwNjR1QkQ3RUZjdHc1NzJmQnIwRVdnd2ZCZXN6MVkxLWFUMEowTThITVZadC1iemc0cVJyNzl6N3ZTR0xBV09jREZUekhVc09PdFBNVU13NDRBLXZveVpsc1czQWFRV2dfX0g3NVBybjlSbnlsWlg5dUdjdjM5ZnVNelQ5R05jODNjWUdzR3FqTW5DQktsVFl0UzBuTG5FTzhlcWp5RWRxMktNNURCOFBpZGczVHJhLWd5a0JKeWlPQ0w5R2ZlcTctZHhBQ1VpZk9DNVhuZjlwS0pLREx1ZDZPSFFDSEJUR3pCang2c1VXcl9B?oc=5",
-          "published": "Wed, 23 Dec 2026 03:16:57 GMT",
-          "source": "Investing News Network"
-        },
-        {
-          "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY1ROU3FFUVhGYkJtWndJQU5UZlY2LXZGTjJJa2dTNkJTWm03SjJ2TjhxVFdzOHdzdjRmT21OeHBZanh2MUxta2p6ZHZ2MkJEOG4xY25HLU1vb0FDT0VBRG5FTWtJTHVGLVRPOTduU194dW84RDlpVmQ5Wk42Z1U2YmF2Qkpld1AxYjlsUTdiaTFSX01vSDF4d01UNmh3S3UwLUVjSVluNzN3WUg2TTMyWEFadXFxNXBnTHlXWV9RUFpUX2RULVZGZXBCR0lkdkg4Rm9rMGYxNU9ubGs2RkV5Zk1lYnJYeFlnZ2EtODdtYWpXdlpBYjZfR3h2T1h1Sjd2QjYyN1pPcHN5Q0lrZ0E?oc=5",
-          "published": "Fri, 18 Dec 2026 02:35:00 GMT",
-          "source": "TradingView"
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }

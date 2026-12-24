@@ -2,6 +2,134 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-24:India:UJINPHARMA",
+      "day": "2026-12-24",
+      "market": "India",
+      "symbol": "UJINPHARMA",
+      "company": "Ujin Pharma Limited",
+      "buyers": 4,
+      "investors": [
+        "GLOBAL MERCANTILE PRIVATE LIMITED",
+        "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+        "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+        "SANJAY POPATLAL JAIN"
+      ],
+      "value": 289133537.7,
+      "currency": "INR",
+      "disclosedAvgPrice": 168.3675,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-24T19:01:33.028899+00:00",
+      "firstBuyerCount": 4,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-24:India:SHALPAINTS",
+      "day": "2026-12-24",
+      "market": "India",
+      "symbol": "SHALPAINTS",
+      "company": "Shalimar Paints Ltd",
+      "buyers": 2,
+      "investors": [
+        "L7 HITECH PRIVATE LIMITED",
+        "SEJALBEN RAKESHKUMAR RATHOD"
+      ],
+      "value": 305526660.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 105.835,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-24T19:01:33.028899+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-24:India:MOTISONS",
+      "day": "2026-12-24",
+      "market": "India",
+      "symbol": "MOTISONS",
+      "company": "Motisons Jewellers Ltd",
+      "buyers": 2,
+      "investors": [
+        "NEO APEX SHARE BROKING SERVICES LLP",
+        "SETU SECURITIES PVT LTD"
+      ],
+      "value": 62858535.74,
+      "currency": "INR",
+      "disclosedAvgPrice": 7.07,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-24T19:01:33.028899+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-24:India:MOMSBELIEF",
+      "day": "2026-12-24",
+      "market": "India",
+      "symbol": "MOMSBELIEF",
+      "company": "Rays of Belief Limited",
+      "buyers": 3,
+      "investors": [
+        "HRTI PRIVATE LIMITED",
+        "RUSHABH VINAY NISAR HUF",
+        "SETU SECURITIES PVT LTD"
+      ],
+      "value": 48085487.68,
+      "currency": "INR",
+      "disclosedAvgPrice": 185.9667,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-24T19:01:33.028899+00:00",
+      "firstBuyerCount": 3,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-24:India:HARITIND",
+      "day": "2026-12-24",
+      "market": "India",
+      "symbol": "HARITIND",
+      "company": "Harit Industries Limited",
+      "buyers": 6,
+      "investors": [
+        "BARRACKS RETAIL INDIA PRIVATE LIMITED",
+        "GENZ INVESTMENT ADVISORS PRIVATE LIMITED",
+        "M7 GLOBAL FUND PCC - CELL DEWCAP FUND",
+        "NAVIGANT CORPORATE ADVISORS LIMITED",
+        "NOVA GLOBAL OPPORTUNITIES FUND PCC - TOUCHSTONE",
+        "ZEAL GLOBAL OPPORTUNITIES FUND"
+      ],
+      "value": 390766080.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 113.7667,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-24T19:01:33.028899+00:00",
+      "firstBuyerCount": 6,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-24:India:APPLCONTNR",
+      "day": "2026-12-24",
+      "market": "India",
+      "symbol": "APPLCONTNR",
+      "company": "APPL Containers Limited",
+      "buyers": 3,
+      "investors": [
+        "MADHUSILICA PVT.LTD.",
+        "RAMESHCHANDRA VINAYCHAND SHAH",
+        "SIXTH SENSE SECURITIES PRIVATE LIMITED"
+      ],
+      "value": 416537730.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 851.5633,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-24T19:01:33.028899+00:00",
+      "firstBuyerCount": 3,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-23:India:SVATANTRA",
       "day": "2026-12-23",
       "market": "India",
@@ -3968,7 +4096,7 @@
       "2026-12-21": 139.2,
       "2026-12-22": 140.66,
       "2026-12-23": 148.46,
-      "2026-12-24": 148.49
+      "2026-12-24": 147.18
     },
     "India:SHILPAMED": {
       "2026-12-08": 919.2,
@@ -4030,7 +4158,7 @@
       "2026-12-21": 164.4,
       "2026-12-22": 167.7,
       "2026-12-23": 169.0,
-      "2026-12-24": 171.02
+      "2026-12-24": 172.35
     },
     "India:IEML": {
       "2026-12-14": 30.8,
@@ -4082,7 +4210,7 @@
       "2026-12-21": 37.51,
       "2026-12-22": 34.26,
       "2026-12-23": 36.13,
-      "2026-12-24": 35.16
+      "2026-12-24": 34.08
     },
     "India:BAJAJHCARE": {
       "2026-12-15": 414.05,
@@ -4102,7 +4230,7 @@
       "2026-12-21": 230.75,
       "2026-12-22": 226.12,
       "2026-12-23": 237.42,
-      "2026-12-24": 247.1
+      "2026-12-24": 248.31
     },
     "India:YATRA": {
       "2026-12-15": 102.07,
@@ -4121,7 +4249,7 @@
       "2026-12-21": 148.26,
       "2026-12-22": 141.91,
       "2026-12-23": 145.06,
-      "2026-12-24": 145.14
+      "2026-12-24": 147.99
     },
     "India:SANSERA": {
       "2026-12-16": 5271.7002,
@@ -4146,7 +4274,7 @@
       "2026-12-21": 197.74,
       "2026-12-22": 198.5,
       "2026-12-23": 205.49,
-      "2026-12-24": 213.4
+      "2026-12-24": 212.71
     },
     "India:HONASA": {
       "2026-12-17": 558.85,
@@ -4195,14 +4323,26 @@
     },
     "India:SILLVERTON": {
       "2026-12-23": 73.39,
-      "2026-12-24": 73.03
+      "2026-12-24": 73.02
     },
     "India:SVATANTRA": {
       "2026-12-23": 112.45,
-      "2026-12-24": 112.7
+      "2026-12-24": 112.06
+    },
+    "India:APPLCONTNR": {
+      "2026-12-24": 974.0
+    },
+    "India:MOTISONS": {
+      "2026-12-24": 7.07
+    },
+    "India:SHALPAINTS": {
+      "2026-12-24": 105.03
+    },
+    "India:UJINPHARMA": {
+      "2026-12-24": 166.86
     }
   },
-  "updatedAt": "2026-12-24T09:06:26.717090+00:00",
+  "updatedAt": "2026-12-24T19:01:33.028899+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -4276,9 +4416,13 @@
     "India:URAVIDEF": "URAVIDEF.NS",
     "India:RPEL": "RPEL.NS",
     "India:SILLVERTON": "SILLVERTON.NS",
-    "India:SVATANTRA": "SVATANTRA.NS"
+    "India:SVATANTRA": "SVATANTRA.NS",
+    "India:APPLCONTNR": "APPLCONTNR.NS",
+    "India:MOTISONS": "MOTISONS.NS",
+    "India:SHALPAINTS": "SHALPAINTS.NS",
+    "India:UJINPHARMA": "UJINPHARMA.NS"
   },
-  "quotesUpdatedAt": "2026-12-24T09:06:41.068147+00:00",
+  "quotesUpdatedAt": "2026-12-24T19:01:59.460915+00:00",
   "quoteFailures": [
     "India:ACOL",
     "India:ADD",
@@ -4287,6 +4431,7 @@
     "India:DASRA",
     "India:ENCOMPAS",
     "India:GREENASIA",
+    "India:HARITIND",
     "India:IEML-RE1",
     "India:LAMOSAIC",
     "India:MAXENGS",
