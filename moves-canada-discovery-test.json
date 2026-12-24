@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-24T19:01:32.091777+00:00",
+  "testedAt": "2026-12-24T20:11:06.316361+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -47,13 +47,65 @@
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 5,
+      "items": [
+        {
+          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
+          "published": "Sat, 19 Dec 2026 01:59:03 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag?oc=5",
+          "published": "Wed, 23 Dec 2026 05:04:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Press Release - Mining.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MY1ozY2pWakZoaXJCcG5aNXN3QlA0Y3ByTzJ1Q29sMG1sOEtDYUI1blNlY2tsY2FDOGNURW5GbDA4TVhTaUphV1RyU09fQnRHUDUtNFpZcG5kOGlaNG1ia2Zyd0VaOXJWdFQ1T0FGOE1Sdw?oc=5",
+          "published": "Tue, 22 Dec 2026 23:46:05 GMT",
+          "source": "Mining.com"
+        },
+        {
+          "title": "PowerOne Capital Corp. Acquires Securities of Edison Lithium Corp. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ?oc=5",
+          "published": "Mon, 21 Dec 2026 14:05:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
+          "published": "Thu, 24 Dec 2026 00:48:00 GMT",
+          "source": "TradingView"
+        }
+      ]
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 3,
+      "items": [
+        {
+          "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
+          "published": "Thu, 24 Dec 2026 14:07:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbmtCRjVoWmdCNXZlcXBNZ1l5X05kcWpUYkdUemtKYmFYNGY2bk5sN2xwVk1UZzRhQ1ZyMFJhT001dThDTE9NWFpCQVd5ZVZoMlBvbVdKUEY3LUlReEdDSjhYbWQycFFvYWNpT1JNV3VUbV83TWlNa0k3NXpsVVVuZ2lSQ0w2aURMNmxxNDFSR3pzazJlbHVZS0hVVkdWOWswaVU0aTg0MnhFdlhYaW8yYlhhYXBmZGt2NGZrRmFFWlpEcjFrcnZGeElHTnBDTmlsUDBQVEhoMU80alpvdVdKMXFDX0hSSllCMkthNXozQnNJZEFiendrUkkyMUp1Zi1pbS1GU1lQWEhtODBxLXlTNnNNaWQta3BrQTc3dXVnSHR1MkZfcWZQclBpeFlVek5aZGcwTVliZWQxcXU5XzdBMGFVUEtzakZObWZnV1BxSThfdVdkRkUtUXYxYTZ6UEpCY0lTTVJR?oc=5",
+          "published": "Tue, 22 Dec 2026 22:30:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUDVobXFxWE1jUVZEVU9WTXBsXzk4OTlZRGk5TDJWcXNZSjV2V2drRFRUZlBvOVFZVDRVUDFrTV9uSFJtZGRBUkZRSHNiQlBhcW5jbVJzdU1PNjUzYWJwaEFFT3RfSVAzUlhDNV93dENGMkl3Z0pNMllLNlJEbmJfZWVMVWNDTTd1ckhmVi13aC1QYldRYkw4THJZUWdPZG90UnE3SkpyUlR4RXZVaHNNRTlCTDJTdDJZSXRnLVJZNlZ2clhoYlp6RDd2TjVja3I5RnZyaXpnQUpFQ2lEX3dhWGw1cHRTSlhTem5wMXVnajA1MV81UnVJQzRYaS1sVnpwYTVzMDBUMXhMSGpqWUE?oc=5",
+          "published": "Fri, 18 Dec 2026 02:35:00 GMT",
+          "source": "TradingView"
+        }
+      ]
     }
   ]
 }
