@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T21:54:48.712920+00:00",
+  "updated": "2026-12-25T02:51:45.130774+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -684,17 +684,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": ""
-    },
-    {
-      "id": "lead:6ed44d7b8b153fb03b",
-      "title": "Nov 19, 2026, 14:00 ET \n                          KDA GROUP ANNOUNCES CLOSING OF PRIVATE PLACEMENT\n                         \n                         KDA Group Inc. (TSXV: KDA) (\"KDA\" or the \"Corporation\"), a leader in innovative technological solutions for he",
-      "date": "2026-11-19",
-      "url": "https://www.newswire.ca/news-releases/kda-group-announces-closing-of-private-placement-829092516.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
     }
   ],
   "usFilings": [],
@@ -765,8 +754,8 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 4,
-      "relevant": 2
+      "items": 3,
+      "relevant": 1
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -803,9 +792,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 63,
+    "leadCount": 62,
     "usFilingCount": 0,
-    "needsReview": 63
+    "needsReview": 62
   },
   "officialSources": [
     {
