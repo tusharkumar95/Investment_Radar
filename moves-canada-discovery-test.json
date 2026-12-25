@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-25T01:30:33.893342+00:00",
+  "testedAt": "2026-12-25T09:17:57.474439+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -84,28 +84,8 @@
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": true,
-      "count": 3,
-      "items": [
-        {
-          "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
-          "published": "Thu, 24 Dec 2026 14:07:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbmtCRjVoWmdCNXZlcXBNZ1l5X05kcWpUYkdUemtKYmFYNGY2bk5sN2xwVk1UZzRhQ1ZyMFJhT001dThDTE9NWFpCQVd5ZVZoMlBvbVdKUEY3LUlReEdDSjhYbWQycFFvYWNpT1JNV3VUbV83TWlNa0k3NXpsVVVuZ2lSQ0w2aURMNmxxNDFSR3pzazJlbHVZS0hVVkdWOWswaVU0aTg0MnhFdlhYaW8yYlhhYXBmZGt2NGZrRmFFWlpEcjFrcnZGeElHTnBDTmlsUDBQVEhoMU80alpvdVdKMXFDX0hSSllCMkthNXozQnNJZEFiendrUkkyMUp1Zi1pbS1GU1lQWEhtODBxLXlTNnNNaWQta3BrQTc3dXVnSHR1MkZfcWZQclBpeFlVek5aZGcwTVliZWQxcXU5XzdBMGFVUEtzakZObWZnV1BxSThfdVdkRkUtUXYxYTZ6UEpCY0lTTVJR?oc=5",
-          "published": "Tue, 22 Dec 2026 22:30:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUDVobXFxWE1jUVZEVU9WTXBsXzk4OTlZRGk5TDJWcXNZSjV2V2drRFRUZlBvOVFZVDRVUDFrTV9uSFJtZGRBUkZRSHNiQlBhcW5jbVJzdU1PNjUzYWJwaEFFT3RfSVAzUlhDNV93dENGMkl3Z0pNMllLNlJEbmJfZWVMVWNDTTd1ckhmVi13aC1QYldRYkw4THJZUWdPZG90UnE3SkpyUlR4RXZVaHNNRTlCTDJTdDJZSXRnLVJZNlZ2clhoYlp6RDd2TjVja3I5RnZyaXpnQUpFQ2lEX3dhWGw1cHRTSlhTem5wMXVnajA1MV81UnVJQzRYaS1sVnpwYTVzMDBUMXhMSGpqWUE?oc=5",
-          "published": "Fri, 18 Dec 2026 02:35:00 GMT",
-          "source": "TradingView"
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
