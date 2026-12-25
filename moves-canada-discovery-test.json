@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-25T09:17:57.474439+00:00",
+  "testedAt": "2026-12-25T18:53:31.255150+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "items": [
         {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
@@ -21,8 +21,8 @@
         },
         {
           "title": "Press Release - Mining.com",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QZlhRU2FteEpqTlhmNkJYamRfbWhFYzV2N0tFNVllSWE5SEdDVFNEYktpM0hjQjM2TC1yLW5YcXJKN1RzVEtCVkwxS1hSaDRZU0FDYXZ2R2NJUGVFRERRaXpWWFk2dnJRdG51Rkdrc05zZw?oc=5",
-          "published": "Fri, 18 Dec 2026 15:52:07 GMT",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oSE85UkJzenJDTTFOcHJIVDN3WTByUlVvOWdqMm16bXIyVFAydGZPZ1VPR0xPU2h3TTVMdUlLZk9BU1RZcmVjUkxqQUZlR0l2U2FmdVNOYVFHY0ZJc1kyVkxCZE1iN1QwaGpUOWU2YTc3dw?oc=5",
+          "published": "Thu, 24 Dec 2026 14:22:56 GMT",
           "source": "Mining.com"
         },
         {
@@ -30,6 +30,12 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFZZdFJOUWMtYk5rVkpnVGRqc2tKNy11aWNwY2VSWlVDSWxNZXNnVW55UmlOOXhVcTl4Q2JwS3RGNFFmX0lhNlRLemczVjJnVXFCMUg3U0lIZjlyRWZmUm9NS1Voa1BXN2ZqS0xfTGQtN2lNV3ZQUU5IRkFmZ2tpd2sxbGNEM2JfNkFIWG1JM0VlRmM2NFBmTXV6LVdyVHVseXV0YlNMVGtjWG9uMEMtZ0RVSzk5U3gwRU9rR2c4MHRjUQ?oc=5",
           "published": "Mon, 21 Dec 2026 14:05:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjVrSUs5MGRONGE4TERUTVBUMFFIOEVGbXZjLUNNaS0zNDE2YXZQU2gyWXVaMldoOVJOSG5pQ3N1TWxDT2dZQ1dMNXp3Mk16eEpxMUhzTVpaeW9JM3JPRjVqQ0o5LWZxR1RSaTBzdlUyeVA0VHJVX29ENmNyVS1ITUZpdGxoR2dmRFBaR0xhRENfMmgtTF83dlFKSHEya3BudFdBRkp3Nmg4MUV2WFcySHlB?oc=5",
+          "published": "Wed, 23 Dec 2026 14:36:22 GMT",
+          "source": "Quantisnow"
         },
         {
           "title": "Eloro Resources Ltd. Announces Acquisition of Shares of Cartier Silver Corporation - TradingView",
@@ -84,8 +90,22 @@
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 2,
+      "items": [
+        {
+          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbmtCRjVoWmdCNXZlcXBNZ1l5X05kcWpUYkdUemtKYmFYNGY2bk5sN2xwVk1UZzRhQ1ZyMFJhT001dThDTE9NWFpCQVd5ZVZoMlBvbVdKUEY3LUlReEdDSjhYbWQycFFvYWNpT1JNV3VUbV83TWlNa0k3NXpsVVVuZ2lSQ0w2aURMNmxxNDFSR3pzazJlbHVZS0hVVkdWOWswaVU0aTg0MnhFdlhYaW8yYlhhYXBmZGt2NGZrRmFFWlpEcjFrcnZGeElHTnBDTmlsUDBQVEhoMU80alpvdVdKMXFDX0hSSllCMkthNXozQnNJZEFiendrUkkyMUp1Zi1pbS1GU1lQWEhtODBxLXlTNnNNaWQta3BrQTc3dXVnSHR1MkZfcWZQclBpeFlVek5aZGcwTVliZWQxcXU5XzdBMGFVUEtzakZObWZnV1BxSThfdVdkRkUtUXYxYTZ6UEpCY0lTTVJR?oc=5",
+          "published": "Tue, 22 Dec 2026 22:30:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
+          "published": "Thu, 24 Dec 2026 14:07:00 GMT",
+          "source": "TradingView"
+        }
+      ]
     }
   ]
 }
