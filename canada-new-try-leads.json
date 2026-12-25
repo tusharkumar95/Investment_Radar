@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T19:12:52.237564+00:00",
+  "updated": "2026-12-25T21:54:41.872114+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -706,8 +706,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
-      "relevant": 4
+      "items": 6,
+      "relevant": 3
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
