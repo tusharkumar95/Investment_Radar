@@ -1,7 +1,132 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T03:02:16.590Z",
+  "updatedAt": "2026-12-26T02:56:32.435Z",
   "cohorts": [
+    {
+      "date": "2026-12-25",
+      "markets": {
+        "Canada": {
+          "sourceUpdatedAt": "2026-12-25T17:55:01.182020+00:00",
+          "stocks": [
+            {
+              "rank": 1,
+              "ticker": "BHC.TO",
+              "name": "BAUSCH HEALTH COMPANIES INC",
+              "score": 89,
+              "verdict": "STRONG BUY",
+              "priceZone": "Exceptional",
+              "currency": "CAD",
+              "recordedPrice": 12.48,
+              "recordedAt": "2026-12-25T17:55:01.182020+00:00"
+            },
+            {
+              "rank": 2,
+              "ticker": "QSR.TO",
+              "name": "RESTAURANT BRANDS INTERNATIONAL",
+              "score": 84,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "CAD",
+              "recordedPrice": 115.23,
+              "recordedAt": "2026-12-25T17:55:01.182020+00:00"
+            },
+            {
+              "rank": 3,
+              "ticker": "HLF.TO",
+              "name": "HIGH LINER",
+              "score": 82,
+              "verdict": "BUY",
+              "priceZone": "Attractive",
+              "currency": "CAD",
+              "recordedPrice": 26.92,
+              "recordedAt": "2026-12-25T17:55:01.182020+00:00"
+            },
+            {
+              "rank": 4,
+              "ticker": "BTO.TO",
+              "name": "B2GOLD CORP.",
+              "score": 81,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "CAD",
+              "recordedPrice": 7.05,
+              "recordedAt": "2026-12-25T17:55:01.182020+00:00"
+            },
+            {
+              "rank": 5,
+              "ticker": "PLZ-UN.TO",
+              "name": "PLAZA RETAIL REIT",
+              "score": 81,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "CAD",
+              "recordedPrice": 5.38,
+              "recordedAt": "2026-12-25T17:55:01.182020+00:00"
+            }
+          ]
+        },
+        "India": {
+          "sourceUpdatedAt": "2026-12-25T17:57:03.970998+00:00",
+          "stocks": [
+            {
+              "rank": 1,
+              "ticker": "PNB.NS",
+              "name": "PUNJAB NATIONAL BANK",
+              "score": 88,
+              "verdict": "STRONG BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 142.49,
+              "recordedAt": "2026-12-25T17:57:03.970998+00:00"
+            },
+            {
+              "rank": 2,
+              "ticker": "BANKINDIA.NS",
+              "name": "BANK OF INDIA",
+              "score": 84,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 162.2,
+              "recordedAt": "2026-12-25T17:57:03.970998+00:00"
+            },
+            {
+              "rank": 3,
+              "ticker": "SBIN.NS",
+              "name": "STATE BANK OF INDIA",
+              "score": 82,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 1092,
+              "recordedAt": "2026-12-25T17:57:03.970998+00:00"
+            },
+            {
+              "rank": 4,
+              "ticker": "BANKBARODA.NS",
+              "name": "BANK OF BARODA",
+              "score": 81,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 294.5,
+              "recordedAt": "2026-12-25T17:57:03.970998+00:00"
+            },
+            {
+              "rank": 5,
+              "ticker": "AUROPHARMA.NS",
+              "name": "AUROBINDO PHARMA LTD",
+              "score": 79,
+              "verdict": "BUY",
+              "priceZone": "Below Fair Value",
+              "currency": "INR",
+              "recordedPrice": 1928.5,
+              "recordedAt": "2026-12-25T17:57:03.970998+00:00"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-24",
       "markets": {
@@ -4666,7 +4791,8 @@
       "2026-12-18": 148.7,
       "2026-12-21": 141.22,
       "2026-12-22": 141.73,
-      "2026-12-23": 142.62
+      "2026-12-23": 142.62,
+      "2026-12-24": 142.49
     },
     "India:SKYGOLD.NS": {
       "2026-10-30": 883.2,
@@ -4736,7 +4862,8 @@
       "2026-12-18": 206.5,
       "2026-12-21": 195.11,
       "2026-12-22": 193.7,
-      "2026-12-23": 196.76
+      "2026-12-23": 196.76,
+      "2026-12-24": 196.44
     },
     "Canada:MFC.TO": {
       "2026-11-02": 62.68,
@@ -5168,7 +5295,8 @@
       "2026-12-18": 316.7,
       "2026-12-21": 314.25,
       "2026-12-22": 309.1,
-      "2026-12-23": 313.9
+      "2026-12-23": 313.9,
+      "2026-12-24": 311.65
     },
     "Canada:LBS.TO": {
       "2026-11-10": 12.05,
@@ -5321,7 +5449,7 @@
       "2026-12-21": 1178.8,
       "2026-12-22": 1167.3,
       "2026-12-23": 1198.9,
-      "2026-12-24": 1176.0
+      "2026-12-24": 1176
     },
     "India:GESHIP.NS": {
       "2026-11-17": 1548.5,
@@ -5433,7 +5561,7 @@
       "2026-12-21": 549.5,
       "2026-12-22": 529.8,
       "2026-12-23": 540.5,
-      "2026-12-24": 572.0
+      "2026-12-24": 572
     },
     "India:TEXRAIL.NS": {
       "2026-11-25": 112.58,
@@ -5531,7 +5659,7 @@
       "2026-12-21": 1083,
       "2026-12-22": 1086.2,
       "2026-12-23": 1091.8,
-      "2026-12-24": 1092.0
+      "2026-12-24": 1092
     },
     "India:HDFCBANK.NS": {
       "2026-12-16": 879,
@@ -5549,14 +5677,15 @@
       "2026-12-21": 522,
       "2026-12-22": 514.25,
       "2026-12-23": 510.6,
-      "2026-12-24": 510.0
+      "2026-12-24": 510
     },
     "India:BANKBARODA.NS": {
       "2026-12-17": 291.15,
       "2026-12-18": 303,
       "2026-12-21": 288.95,
       "2026-12-22": 290.3,
-      "2026-12-23": 294.7
+      "2026-12-23": 294.7,
+      "2026-12-24": 294.5
     },
     "India:AXISBANK.NS": {
       "2026-12-22": 1395,
@@ -5565,9 +5694,9 @@
     },
     "India:BOSCHLTD.NS": {
       "2026-12-23": 3270,
-      "2026-12-24": 2900.0
+      "2026-12-24": 2900
     }
   },
-  "quotesUpdatedAt": "2026-12-25T03:02:32.393101+00:00",
+  "quotesUpdatedAt": "2026-12-26T02:56:49.799292+00:00",
   "quoteFailures": []
 }
