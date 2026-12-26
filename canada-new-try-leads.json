@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T21:54:41.872114+00:00",
+  "updated": "2026-12-26T02:42:33.824901+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -13,6 +13,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l.    PR Newswire Canada "
+    },
+    {
+      "id": "lead:933182185e403fa626",
+      "title": "Beyond Oil Closes C$12.73 Million First Tranche of Placement - StockTitan",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGNPVFRtY1pESm9CRFNnM2ZCTFNUeEx3ZHh4bUotNmRHS2FaWmVsMC0xcU9uWDllZjBrVy13eE13bjcwTEhoLW5oc1BuX3Q4Tm5Xc250NU43MXg3SjBlMEhNeDBobDRaek5rVVBnQXlNWFM5TWYwNWpCQ2ZsUVd2ZFNydFpjcjZBSDhkT2pQNjZybVA4MURwdUdBYlFjU3JxUC03X203S1FfVm40ak92SXpmbGZMSU1LTnMtZDBLRzA",
+      "discoveredVia": "Google News discovery — \"institutional investor\" \"shares\" \"private placement\" \"closed\" TSXV wh",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Beyond Oil Closes C$12.73 Million First Tranche of Placement    StockTitan "
     },
     {
       "id": "lead:461b55f09bfc3196d1",
@@ -189,6 +200,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": "  Stockholm, 15 December 2026  - Virtune AB (publ) today announces its intention to carry out a private placement of approximately SEK 1 billion to an institutional investor in Virtune Bitcoin Prime ETP (ISIN: SE0027598038).  The investment will be executed in kind, whereby the investor transfers Bi"
+    },
+    {
+      "id": "lead:28dddfbe9083ac3987",
+      "title": "Beyond Oil Closes C$12.73M Placement Tranche in Escrow - StockTitan",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUdYZHZLR0t4ZVRmMjdmcDQ4S3FJd1ZpUjV4b1JqS1JaOEVfdFpPamt1aHc2a1Vnc2ZoUzZGdDhjQmlPQXZybGxRb0lZYUZ0MktrV2wzY21Yb1czb2RQdGtJemVXUC1Cc1hOTzJSRHlWOGFESUx3QmdQdWVtRldPdXl6b19PQVdVU0U0RXU4bFNTT2tlOGlpU2dNaXg0TGNNZzRvT2RpWWlHeFg2b184cEU0Mkx4VlBfZUc0",
+      "discoveredVia": "Google News discovery — \"institutional investor\" \"shares\" \"private placement\" \"closed\" TSXV wh",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Beyond Oil Closes C$12.73M Placement Tranche in Escrow    StockTitan "
     },
     {
       "id": "lead:cea0d7cd2ecf17a5fc",
@@ -651,39 +673,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " On 20 November 2026, Michael Hansen, CEO of DFDS, purchased 6,500 DFDS shares. "
-    },
-    {
-      "id": "lead:c9d8d6a161c0255dbb",
-      "title": "Sagtec Global Limited Announces Additional Share Acquisition by CEO, Reinforcing Confidence in Long-Term Growth Strategy",
-      "date": "2026-11-20",
-      "url": "https://www.globenewswire.com/news-release/2026/11/20/3407455/0/en/sagtec-global-limited-announces-additional-share-acquisition-by-ceo-reinforcing-confidence-in-long-term-growth-strategy.html",
-      "discoveredVia": "GlobeNewswire / Insider Buy-Sell",
-      "type": "Potential / incomplete — verify status",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": "CEO Ng Chen Lok increases his Class A shareholding to over 9 million shares following an additional US$267,800 investment  CEO Ng Chen Lok increases his Class A shareholding to over 9 million shares following an additional US$267,800 investment "
-    },
-    {
-      "id": "lead:b896c35d68430a5a35",
-      "title": "Orosur Mining Inc. Director Purchase of Shares - TradingView",
-      "date": "2026-11-20",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSGxFbldTT2g4aWJobUtOVzViMnhXZE45Y2tkcDU2a1RUWU52TnBfVWVzUHcyQlhCZ2NDb2JEUU5LWl9vSnVmTUZ3WXU3eFlkLWtCWkJjdG96Z3JhSVdpcHlWS0M2cXRtZjVVMzNobVRGM3daaFV3VGVWQVVKMGFaTTJxVUJHNG9fVExMRmhSZEhqc0t2WWozaGswVzV0OHRZRXIwVEpWbHhBb3Ax",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Orosur Mining Inc. Director Purchase of Shares    TradingView "
-    },
-    {
-      "id": "lead:7a9337de08c336dd05",
-      "title": "Nov 20, 2026, 06:49 ET \n                        Euromax Announces Closing of Non-Brokered Private Placement\n                       \n                       Euromax Resources Ltd. (TSXV: EOX): (\"Euromax\" or the \"Company\"), announces today that, further to its ne",
-      "date": "2026-11-20",
-      "url": "https://www.newswire.ca/news-releases/euromax-announces-closing-of-non-brokered-private-placement-810584131.html",
-      "discoveredVia": "Canada NewsWire / Private placements",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": ""
     }
   ],
   "usFilings": [],
@@ -706,8 +695,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 6,
-      "relevant": 3
+      "items": 7,
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -724,13 +713,13 @@
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
       "ok": true,
-      "items": 0,
-      "relevant": 0
+      "items": 2,
+      "relevant": 2
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 9,
+      "items": 8,
       "relevant": 3
     },
     {
@@ -754,7 +743,7 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "relevant": 1
     },
     {
@@ -792,9 +781,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 62,
+    "leadCount": 61,
     "usFilingCount": 0,
-    "needsReview": 62
+    "needsReview": 61
   },
   "officialSources": [
     {
