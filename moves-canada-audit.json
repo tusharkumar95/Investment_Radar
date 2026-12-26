@@ -1,9 +1,18 @@
 {
-  "updated": "2026-12-26T01:27:51.993023+00:00",
-  "candidateCount": 16,
-  "needsReview": 15,
+  "updated": "2026-12-26T08:53:19.285702+00:00",
+  "candidateCount": 17,
+  "needsReview": 16,
   "possibleDuplicates": 1,
   "records": [
+    {
+      "headline": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - Yahoo! Finance Canada",
+      "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzktb2p4TnpkUEF6eDIxQ0I1OFFJTUpTSUp6ZGF4TDN6SzZWX1h1MndVQ1FDVXFPUTlWUkFzc1A1SVNkNGVNVWxGWWpRbEVWRXhfYW9abEVvV3ZhRVlOalAxQ1BQTko3YVZrYjNVZUV3VWlnamtwVnJJcUpZSWRfVjhvNHZHLXNaM3JGSEtoQkwwb3M?oc=5",
+      "reviewStatus": "needs_original_source_review",
+      "possibleMatches": [],
+      "verified": false,
+      "note": "Headline matching is only a review hint, not transaction verification."
+    },
     {
       "headline": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
       "published": "Wed, 23 Dec 2026 05:04:00 GMT",

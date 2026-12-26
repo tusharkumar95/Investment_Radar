@@ -1,12 +1,18 @@
 {
-  "testedAt": "2026-12-26T01:27:51.970795+00:00",
+  "testedAt": "2026-12-26T08:53:19.256348+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "items": [
+        {
+          "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzktb2p4TnpkUEF6eDIxQ0I1OFFJTUpTSUp6ZGF4TDN6SzZWX1h1MndVQ1FDVXFPUTlWUkFzc1A1SVNkNGVNVWxGWWpRbEVWRXhfYW9abEVvV3ZhRVlOalAxQ1BQTko3YVZrYjNVZUV3VWlnamtwVnJJcUpZSWRfVjhvNHZHLXNaM3JGSEtoQkwwb3M?oc=5",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
         {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag?oc=5",
@@ -14,9 +20,9 @@
           "source": "TradingView"
         },
         {
-          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
-          "published": "Sat, 19 Dec 2026 01:59:03 GMT",
+          "title": "High-Grade Gold Hit Over 15.95m Lifts Junior 16% - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPamhYdkgwMkJCYVVNVFpZV3NHa1JDOTR4WmVOR1JWV1hLVFBnOElxWnp0VW9Kd2h6OV9HYnA2NG15RWZBSThkS24wVTB6U2hOUy1xelhHU3JHN2p0TDdfa0hjWURJSWlFR1Y2OHhCV1N5YVpWWWJRNEpTVXB3QnZicDJwcDF2emlrSUw3R1VHQUxrc2tUZXlJaThSb2dkWEk3VV9VTHVON3JtWk5Eb1EtNGlUTXk5MG44ekhTel9pLTY0RXJnSVZRUlYzbDdyZw?oc=5",
+          "published": "Wed, 23 Dec 2026 05:30:48 GMT",
           "source": "The Globe and Mail"
         },
         {
@@ -54,14 +60,8 @@
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "items": [
-        {
-          "title": "1470370 B.C. Ltd. Announces Completion of Private Placement - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
-          "published": "Sat, 19 Dec 2026 01:59:03 GMT",
-          "source": "The Globe and Mail"
-        },
         {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag?oc=5",
