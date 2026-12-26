@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-25T20:03:00.788322+00:00",
+  "testedAt": "2026-12-26T01:27:51.970795+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -18,12 +18,6 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhEOVpnM3g2RDl6WW1ZbWJRSlJLYnM3cm91VG0wak9hUThnOG5uQi1NSGJtcXlBQ3ZtRExhTFlCMGx5X0x1clltZHJRWFRMcjdVbUdpUTc5bVJfdF9nRlFLanc1a3ZLSzVSTGsxVHozcEw4YmNTcTRLSExvOEtuZzl3RDhjVWthY2hXNmVKUVVzYlhGdEZEQVRJSHNLVXk4SnlVdDFwaXdnOGxoMXFEVHMtTEl5TS0wdVVRMnF6cGtGVUhBRHczLWk5YU5MUllDWGZkWg?oc=5",
           "published": "Sat, 19 Dec 2026 01:59:03 GMT",
           "source": "The Globe and Mail"
-        },
-        {
-          "title": "Press Release - Mining.com",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oSE85UkJzenJDTTFOcHJIVDN3WTByUlVvOWdqMm16bXIyVFAydGZPZ1VPR0xPU2h3TTVMdUlLZk9BU1RZcmVjUkxqQUZlR0l2U2FmdVNOYVFHY0ZJc1kyVkxCZE1iN1QwaGpUOWU2YTc3dw?oc=5",
-          "published": "Thu, 24 Dec 2026 14:22:56 GMT",
-          "source": "Mining.com"
         },
         {
           "title": "PowerOne Capital Corp. Acquires Securities of Edison Lithium Corp. - TradingView",
@@ -47,6 +41,12 @@
           "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
           "published": "Thu, 24 Dec 2026 00:48:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbmtCRjVoWmdCNXZlcXBNZ1l5X05kcWpUYkdUemtKYmFYNGY2bk5sN2xwVk1UZzRhQ1ZyMFJhT001dThDTE9NWFpCQVd5ZVZoMlBvbVdKUEY3LUlReEdDSjhYbWQycFFvYWNpT1JNV3VUbV83TWlNa0k3NXpsVVVuZ2lSQ0w2aURMNmxxNDFSR3pzazJlbHVZS0hVVkdWOWswaVU0aTg0MnhFdlhYaW8yYlhhYXBmZGt2NGZrRmFFWlpEcjFrcnZGeElHTnBDTmlsUDBQVEhoMU80alpvdVdKMXFDX0hSSllCMkthNXozQnNJZEFiendrUkkyMUp1Zi1pbS1GU1lQWEhtODBxLXlTNnNNaWQta3BrQTc3dXVnSHR1MkZfcWZQclBpeFlVek5aZGcwTVliZWQxcXU5XzdBMGFVUEtzakZObWZnV1BxSThfdVdkRkUtUXYxYTZ6UEpCY0lTTVJR?oc=5",
+          "published": "Tue, 22 Dec 2026 22:30:00 GMT",
           "source": "TradingView"
         }
       ]
