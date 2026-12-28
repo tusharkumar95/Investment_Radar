@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-28T22:49:03.554182+00:00",
+  "testedAt": "2026-12-28T23:55:39.359895+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "items": [
         {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
@@ -29,12 +29,6 @@
           "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
           "published": "Thu, 24 Dec 2026 00:48:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPLWM4anp1ZmJVRTBMckJHUEVEUUpTajhKd1FXemdNc3g2TlV5NTM3ck9vZ1QzRXB2clRGbFFyejVvTk8xVVp3OXpTM2tLOFg1TDRXTTJ6OExnR3BJZ09DdXVTSHd1NHg0Q3dJbUdVRmhydU1RaUxqczR4Znl5b0NYb0NtcF85OHcwNFQ4QlFOQnJ4ejIyZFItN2k2YkU3SHV6QVhPTk51eWVLQnd5MHNKa2wzZ1NPMGhiQWhpVjRLaV92MVhXYVFqc3RhWXBseDg1TFEyN3JtOWxJMURzb1JxSGRROXFfVmFHRHh1UlRvcGdYc0Z0WjRQblZudHluaEJ3?oc=5",
-          "published": "Thu, 24 Dec 2026 11:00:00 GMT",
           "source": "TradingView"
         },
         {

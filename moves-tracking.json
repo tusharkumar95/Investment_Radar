@@ -4011,7 +4011,8 @@
       "2026-12-21": 244.98,
       "2026-12-22": 249.71,
       "2026-12-23": 249.55,
-      "2026-12-24": 245.06
+      "2026-12-24": 245.06,
+      "2026-12-28": 239.07
     },
     "India:PAYTM": {
       "2026-12-02": 1747.0,
@@ -4356,7 +4357,7 @@
       "2026-12-28": 164.29
     }
   },
-  "updatedAt": "2026-12-28T22:49:04.885043+00:00",
+  "updatedAt": "2026-12-28T23:55:41.244365+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -4436,7 +4437,7 @@
     "India:SHALPAINTS": "SHALPAINTS.NS",
     "India:UJINPHARMA": "UJINPHARMA.NS"
   },
-  "quotesUpdatedAt": "2026-12-28T22:49:22.235326+00:00",
+  "quotesUpdatedAt": "2026-12-28T23:56:00.369254+00:00",
   "quoteFailures": [
     "India:ACOL",
     "India:ADD",
