@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T02:42:33.824901+00:00",
+  "updated": "2026-12-28T23:12:41.946799+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -46,6 +46,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc    TradingView "
+    },
+    {
+      "id": "lead:292b58311d0ea2f647",
+      "title": "Early Warning News Release for Qianshan Turing Fund L.P. - The Globe and Mail",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT3hCR1BQZFRpYzdGQkNPdFBtSTNJamFvYTZwYTA5cGZRZ3NERmh6b28zWWZGUFFZeFRNVGJWOXEtQmlxYUxfS3Ezdnp5U2lHVmdwZDA4T20xQTEzZHFWOVpkc2hhUVRYZ0c1bno5WVFRLUhPclF1M0JQYm5RWTEyaVU2RlNGa3lGdTZoQXFYb0R6NVVfZDZ6UDBwRXF1Vl9CckMxOXVjS0QwWEdGVVVLNTVNODM0VTJUZkhjbDhOSEtvdkd6YWxxOEc4WlJla2l2c0tRbURjTQ",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Early Warning News Release for Qianshan Turing Fund L.P.    The Globe and Mail "
     },
     {
       "id": "lead:083d007190baffe8b8",
@@ -695,7 +706,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 7,
+      "items": 8,
       "relevant": 4
     },
     {
@@ -713,8 +724,8 @@
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
       "ok": true,
-      "items": 2,
-      "relevant": 2
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
@@ -781,9 +792,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 61,
+    "leadCount": 62,
     "usFilingCount": 0,
-    "needsReview": 61
+    "needsReview": 62
   },
   "officialSources": [
     {
