@@ -1,8 +1,30 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T04:31:24.662202+00:00",
+  "updated": "2026-12-29T20:38:34.244176+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:220cda53117eb474d1",
+      "title": "IAN ROGERS FILES EARLY WARNING REPORT IN RESPECT OF LINCOLN GOLD MINING INC. - PR Newswire Canada",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1pQMGlmb3hWZnlURUl5Q0ZxN2dpYms0QTBxSWR3cUxWLWRPd2R4QlJlQTlQY095X04wS3lZX042ajlJS3laeGNWMGZPVHFYTy1Xbm96YTNCY2hyaldwNzI4SGhJZzBaMzQ2QTFzNlRoMFJIUkxIMmx5aVUyekpINE51dmlYcXJSM2VrcFdwVGpiRmN2Z29UQnlPN3lCakFuSmRNUTRqT254RURHTmpCcE5jZDhYTDJRMWwzS0xjc1R2UWZLTzhtbw",
+      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " IAN ROGERS FILES EARLY WARNING REPORT IN RESPECT OF LINCOLN GOLD MINING INC.    PR Newswire Canada "
+    },
+    {
+      "id": "lead:771a0ec75bbde1837f",
+      "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - PR Newswire Canada",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZE1NVW55OXQwWnBFQ01MQ25vNENwWm5YbmRZYW1mLW1KbklSUnl6ZVI1d0xkN3FoVUotc2hVQUJVb0V6LXdqQ3Y1NzhZRmoyaXA4eHp1LTBfWEROb21oMWlzWTNLMHVMcjJoT2FGSW52aWthaGZsaU1KQ0ZuLWZNaFBGUXFBT3VLY0ZTYkJ2ampIVDNkNXlVaGRNeUU2OFhTekZlVnROb2ZKd0k5NjM4",
+      "discoveredVia": "Google News discovery — \"early warning report\" \"completed\" site:newswire.ca when:14d",
+      "type": "Ownership disclosure — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD.    PR Newswire Canada "
+    },
     {
       "id": "lead:fcee06e0891848b192",
       "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - PR Newswire Canada",
@@ -717,8 +739,9 @@
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
@@ -729,8 +752,8 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 8,
-      "relevant": 3
+      "items": 9,
+      "relevant": 4
     },
     {
       "name": "News search: \"Sprott\" \"acquired shares\" \"TSXV\" when:30d",
@@ -753,8 +776,8 @@
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
       "ok": true,
-      "items": 2,
-      "relevant": 1
+      "items": 1,
+      "relevant": 0
     },
     {
       "name": "News search: \"Matachewan\" \"McChip\" \"Labrador Gold\" when:30d",
@@ -790,10 +813,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 9,
-    "leadCount": 62,
+    "available": 10,
+    "leadCount": 64,
     "usFilingCount": 0,
-    "needsReview": 62
+    "needsReview": 64
   },
   "officialSources": [
     {
