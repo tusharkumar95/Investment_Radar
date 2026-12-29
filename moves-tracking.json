@@ -2,6 +2,46 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-29:India:SHALPAINTS",
+      "day": "2026-12-29",
+      "market": "India",
+      "symbol": "SHALPAINTS",
+      "company": "Shalimar Paints Ltd",
+      "buyers": 2,
+      "investors": [
+        "HRTI PRIVATE LIMITED",
+        "L7 HITECH PRIVATE LIMITED"
+      ],
+      "value": 183012203.23,
+      "currency": "INR",
+      "disclosedAvgPrice": 127.065,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-29T20:14:37.499822+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-29:India:NECCLTD",
+      "day": "2026-12-29",
+      "market": "India",
+      "symbol": "NECCLTD",
+      "company": "North East Carry Corp Ltd",
+      "buyers": 2,
+      "investors": [
+        "NEO APEX SHARE BROKING SERVICES LLP",
+        "PRAJAL BHANDARI"
+      ],
+      "value": 25436362.46,
+      "currency": "INR",
+      "disclosedAvgPrice": 20.39,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-29T20:14:37.499822+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-24:India:UJINPHARMA",
       "day": "2026-12-24",
       "market": "India",
@@ -3488,7 +3528,8 @@
       "2026-12-21": 25.67,
       "2026-12-22": 24.97,
       "2026-12-23": 23.73,
-      "2026-12-24": 22.55
+      "2026-12-24": 22.55,
+      "2026-12-29": 21.35
     },
     "India:CONTROLPR": {
       "2026-11-12": 623.4,
@@ -4052,7 +4093,7 @@
       "2026-12-23": 249.55,
       "2026-12-24": 245.06,
       "2026-12-28": 239.07,
-      "2026-12-29": 237.01
+      "2026-12-29": 237.14
     },
     "India:PAYTM": {
       "2026-12-02": 1747.0,
@@ -4148,7 +4189,7 @@
       "2026-12-23": 148.46,
       "2026-12-24": 147.18,
       "2026-12-28": 145.9,
-      "2026-12-29": 140.05
+      "2026-12-29": 140.13
     },
     "India:SHILPAMED": {
       "2026-12-08": 919.2,
@@ -4220,7 +4261,7 @@
       "2026-12-23": 169.0,
       "2026-12-24": 172.35,
       "2026-12-28": 166.97,
-      "2026-12-29": 165.54
+      "2026-12-29": 165.45
     },
     "India:IEML": {
       "2026-12-14": 30.8,
@@ -4282,7 +4323,7 @@
       "2026-12-23": 36.13,
       "2026-12-24": 34.08,
       "2026-12-28": 34.39,
-      "2026-12-29": 37.19
+      "2026-12-29": 37.04
     },
     "India:BAJAJHCARE": {
       "2026-12-15": 414.05,
@@ -4306,7 +4347,7 @@
       "2026-12-23": 237.42,
       "2026-12-24": 248.31,
       "2026-12-28": 237.78,
-      "2026-12-29": 234.0
+      "2026-12-29": 239.82
     },
     "India:YATRA": {
       "2026-12-15": 102.07,
@@ -4360,7 +4401,7 @@
       "2026-12-23": 205.49,
       "2026-12-24": 212.71,
       "2026-12-28": 201.72,
-      "2026-12-29": 203.36
+      "2026-12-29": 203.79
     },
     "India:HONASA": {
       "2026-12-17": 558.85,
@@ -4425,18 +4466,18 @@
       "2026-12-23": 73.39,
       "2026-12-24": 73.02,
       "2026-12-28": 70.02,
-      "2026-12-29": 68.5
+      "2026-12-29": 68.71
     },
     "India:SVATANTRA": {
       "2026-12-23": 112.45,
       "2026-12-24": 112.06,
       "2026-12-28": 111.36,
-      "2026-12-29": 108.0
+      "2026-12-29": 108.01
     },
     "India:APPLCONTNR": {
       "2026-12-24": 974.0,
       "2026-12-28": 881.55,
-      "2026-12-29": 873.0
+      "2026-12-29": 868.95
     },
     "India:MOTISONS": {
       "2026-12-24": 7.07,
@@ -4451,10 +4492,10 @@
     "India:UJINPHARMA": {
       "2026-12-24": 166.86,
       "2026-12-28": 164.29,
-      "2026-12-29": 171.97
+      "2026-12-29": 170.68
     }
   },
-  "updatedAt": "2026-12-29T09:49:46.536237+00:00",
+  "updatedAt": "2026-12-29T20:14:37.499822+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -4534,7 +4575,7 @@
     "India:SHALPAINTS": "SHALPAINTS.NS",
     "India:UJINPHARMA": "UJINPHARMA.NS"
   },
-  "quotesUpdatedAt": "2026-12-29T09:50:05.008940+00:00",
+  "quotesUpdatedAt": "2026-12-29T20:14:47.747727+00:00",
   "quoteFailures": [
     "India:ACOL",
     "India:ADD",
