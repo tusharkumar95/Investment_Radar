@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T23:12:41.946799+00:00",
+  "updated": "2026-12-29T00:54:52.601869+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -673,17 +673,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " MOUNTLAKE TERRACE, Wash., Nov.  24, 2026  (GLOBE NEWSWIRE) -- FS Bancorp, Inc. (NASDAQ: FSBW) (“Company”), the holding company for 1st Security Bank of Washington (“Bank”) announced that its Board of Directors has authorized a share repurchase program of up to $15.0 million in shares of the Company"
-    },
-    {
-      "id": "lead:a787af73fd4bad66da",
-      "title": "MANAGERS' AND CLOSELY RELATED PARTIES' TRANSACTIONS WITH DFDS SHARES",
-      "date": "2026-11-23",
-      "url": "https://www.globenewswire.com/news-release/2026/11/23/3408507/0/en/managers-and-closely-related-parties-transactions-with-dfds-shares.html",
-      "discoveredVia": "GlobeNewswire / Insider Buy-Sell",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " On 20 November 2026, Michael Hansen, CEO of DFDS, purchased 6,500 DFDS shares. "
     }
   ],
   "usFilings": [],
@@ -792,9 +781,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 62,
+    "leadCount": 61,
     "usFilingCount": 0,
-    "needsReview": 62
+    "needsReview": 61
   },
   "officialSources": [
     {
