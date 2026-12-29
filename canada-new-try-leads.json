@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T00:54:52.601869+00:00",
+  "updated": "2026-12-29T04:31:24.662202+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -24,6 +24,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Beyond Oil Closes C$12.73 Million First Tranche of Placement    StockTitan "
+    },
+    {
+      "id": "lead:75a3bd0d0c667bdc09",
+      "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " BEACN Closes First Tranche of Non-Brokered Private Placement    TradingView "
     },
     {
       "id": "lead:461b55f09bfc3196d1",
@@ -695,8 +706,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
-      "relevant": 4
+      "items": 9,
+      "relevant": 5
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -706,9 +717,8 @@
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
@@ -780,10 +790,10 @@
   ],
   "status": {
     "sources": 18,
-    "available": 10,
-    "leadCount": 61,
+    "available": 9,
+    "leadCount": 62,
     "usFilingCount": 0,
-    "needsReview": 61
+    "needsReview": 62
   },
   "officialSources": [
     {

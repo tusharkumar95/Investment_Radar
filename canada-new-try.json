@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-29T00:55:00.162292+00:00",
+  "updated": "2026-12-29T04:31:31.774044+00:00",
   "day": "2026-12-28",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -1065,6 +1065,17 @@
       "summary": " Beyond Oil Closes C$12.73 Million First Tranche of Placement    StockTitan "
     },
     {
+      "id": "lead:75a3bd0d0c667bdc09",
+      "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " BEACN Closes First Tranche of Non-Brokered Private Placement    TradingView "
+    },
+    {
       "id": "lead:461b55f09bfc3196d1",
       "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - PR Newswire Canada",
       "date": "2026-12-24",
@@ -1734,8 +1745,8 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
-      "relevant": 4
+      "items": 9,
+      "relevant": 5
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
@@ -1745,9 +1756,8 @@
     },
     {
       "name": "News search: \"share acquisition\" \"acquiror\" site:newsfilecorp.com wh",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
@@ -1841,9 +1851,9 @@
     "multipleBuyerSignals": 0,
     "tracked": 11,
     "quoteErrors": [],
-    "disclosureLeads": 61,
+    "disclosureLeads": 62,
     "usFilingNotices": 0,
-    "sourcesOnline": 10,
+    "sourcesOnline": 9,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
