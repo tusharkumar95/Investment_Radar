@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-30T03:10:48.344103+00:00",
-  "day": "2026-12-29",
+  "updated": "2026-12-30T20:04:44.023105+00:00",
+  "day": "2026-12-30",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -445,9 +445,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.17,
-      "lastPriceDate": "2026-12-29",
-      "priceChangePct": -5.09,
+      "lastPrice": 3.08,
+      "lastPriceDate": "2026-12-30",
+      "priceChangePct": -7.78,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.15,
-      "lastPriceDate": "2026-12-29",
-      "priceChangePct": 0.32,
+      "lastPrice": 3.205,
+      "lastPriceDate": "2026-12-30",
+      "priceChangePct": 2.07,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": null
         }
       ],
-      "lastPrice": 4.55,
-      "lastPriceDate": "2026-12-29",
-      "priceChangePct": -1.52,
+      "lastPrice": 4.51,
+      "lastPriceDate": "2026-12-30",
+      "priceChangePct": -2.38,
       "quoteStatus": "Available"
     },
     {
@@ -608,7 +608,7 @@
         {
           "offset": 10,
           "day": "2026-12-29",
-          "price": 0.005
+          "price": 0.01
         },
         {
           "offset": 15,
@@ -622,7 +622,7 @@
         }
       ],
       "lastPrice": 0.005,
-      "lastPriceDate": "2026-12-29",
+      "lastPriceDate": "2026-12-30",
       "priceChangePct": -50.0,
       "quoteStatus": "Available"
     },
@@ -652,7 +652,7 @@
         {
           "offset": 10,
           "day": "2026-12-29",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 15,
@@ -666,7 +666,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-29",
+      "lastPriceDate": "2026-12-30",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -696,7 +696,7 @@
         {
           "offset": 10,
           "day": "2026-12-29",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 15,
@@ -710,7 +710,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-29",
+      "lastPriceDate": "2026-12-30",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -784,7 +784,7 @@
         {
           "offset": 10,
           "day": "2026-12-29",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 15,
@@ -798,7 +798,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-29",
+      "lastPriceDate": "2026-12-30",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -828,7 +828,7 @@
         {
           "offset": 10,
           "day": "2026-12-29",
-          "price": 0.045
+          "price": 0.05
         },
         {
           "offset": 15,
@@ -842,7 +842,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-29",
+      "lastPriceDate": "2026-12-30",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -1712,7 +1712,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
+      "items": 9,
       "relevant": 4
     },
     {

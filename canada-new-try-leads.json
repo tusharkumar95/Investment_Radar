@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T03:10:41.257933+00:00",
+  "updated": "2026-12-30T20:04:36.621629+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -673,7 +673,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 8,
+      "items": 9,
       "relevant": 4
     },
     {
