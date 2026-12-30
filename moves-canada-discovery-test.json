@@ -1,29 +1,67 @@
 {
-  "testedAt": "2026-12-30T02:01:46.278568+00:00",
+  "testedAt": "2026-12-30T09:40:50.385619+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 8,
+      "items": [
+        {
+          "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzktb2p4TnpkUEF6eDIxQ0I1OFFJTUpTSUp6ZGF4TDN6SzZWX1h1MndVQ1FDVXFPUTlWUkFzc1A1SVNkNGVNVWxGWWpRbEVWRXhfYW9abEVvV3ZhRVlOalAxQ1BQTko3YVZrYjNVZUV3VWlnamtwVnJJcUpZSWRfVjhvNHZHLXNaM3JGSEtoQkwwb3M?oc=5",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
+          "published": "Thu, 24 Dec 2026 00:48:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Tribe Property Technologies Announces Closing of Shares-for-Debt Transaction - PR Newswire Canada",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTXJvaGdPeU9IbmxWWDBra2oyUndxVEN1V3JGQk51ajdORVVJXzMtWkViZUkxM01Ddm9TSnhCZkNDdUV2TjFtaE0zcVpBWm15TXJHQU9OQzhmb25BMlF5SzdWQldTeEtYUzgzZDNxS1FTakRYeTYzLXFOZy12Mm9PSmJUWUtEWkozSVRiVVIyZjBCcTctTVEtSFdfZE5HMmgtRFpJbDZCZnZTSTB1Nkd4TUhBSmFDYnpvblBNaVBtMndoVF8wOFBPZA?oc=5",
+          "published": "Tue, 29 Dec 2026 21:01:00 GMT",
+          "source": "PR Newswire Canada"
+        },
+        {
+          "title": "Lincoln Gold Mining (TSXV: LMG) says Ian Rogers will file early-warnin\u2026 - Rich Picks Daily",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzVSTkxfQ0FhWDA5cmoyLURVN000dnIyTEd5WFA2YkpNS0JpQVlzcHQ2MThoSFQ3UHBPQTB1MmdJWTJFWUIxM0pwaFAyUkFYbVhQU3pIaG1IbGtfS3pyUXpiTHdaem9FYTR5cUNNYnZ1Ymd5WXV5NWZPaXUwdm5vT19hQml3WkJKQTRMRGJMVUJaMDZ2OXFIU0hNdmNBSFE?oc=5",
+          "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+          "source": "Rich Picks Daily"
+        },
+        {
+          "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition - Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjBMR1Fuem9YQnBTWllURzZVV1ExN0VzVmtZLWJaYW5fa2pLcFVzOFcxWS0tamxDb2QxTFBZM3J1STZ0ZG9rWkFhZDJBamNGa1pZNlotR1Fxelg3dWYtT1cwV3ctQk5pTDFJTnJGRUNraFI1NGRXWDRYNTNIV2dvaGsyeWx1NTZWallpZzdZSlVPUVdHQ0dSMG5sZk9hVnFzRm5XMU0ybUt6TGNHVVIwZThMYmg0V2ZydnJEczQzOU5XUkp3?oc=5",
+          "published": "Wed, 23 Dec 2026 14:30:00 GMT",
+          "source": "Business Wire"
+        },
+        {
+          "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPLWM4anp1ZmJVRTBMckJHUEVEUUpTajhKd1FXemdNc3g2TlV5NTM3ck9vZ1QzRXB2clRGbFFyejVvTk8xVVp3OXpTM2tLOFg1TDRXTTJ6OExnR3BJZ09DdXVTSHd1NHg0Q3dJbUdVRmhydU1RaUxqczR4Znl5b0NYb0NtcF85OHcwNFQ4QlFOQnJ4ejIyZFItN2k2YkU3SHV6QVhPTk51eWVLQnd5MHNKa2wzZ1NPMGhiQWhpVjRLaV92MVhXYVFqc3RhWXBseDg1TFEyN3JtOWxJMURzb1JxSGRROXFfVmFHRHh1UlRvcGdYc0Z0WjRQblZudHluaEJ3?oc=5",
+          "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "Fairfax Announces Acquisition of Additional Helios Fairfax Shares - The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlBzeGh6X2J4UFNuUUVRaUNWYVdaSElWY0g3cTdKU2NWWWNhVWhzTi14eFdlNVFMd1pTMWRJN2pic2tmVnpZbGpadXdDT25iejhzeTNqQ183UDZ2LVZYYzhDQVlLNVl1WHc4Y2g2YjlYeFZmbG4wdldScU5rdF95U09SbGVObjhaWDZXVkhBQjlVdHJ3dGJYZEpLOGFuYXA1VHVFeHNiRW9LSDNfbUhhVWZ2SjZDYXk1MXJEWi1yT04yMDFKZmpwSTBFRlpzaGVkMHd0eTRn0gHbAUFVX3lxTE1HMllDVHRybFIxMm1Wcm14bjJQVWFPTW81YnhuTU1sd2s3Q3lXSWhCMmszblJncjg2NTRWbXY2UkdFWVNfck9EajlKVGxmM3lsSm5mcWZ6eDRYRGYweXNRelNqRE1UZDJ6Qmo3ZFYtY2JBeEE3Nzg3cHV2X2IwTmxjVmFoVGZWWFVGeWxaM1dEOVZuVndlYkRrbHpoMGZtTEsyWHlEYmZ2ZzVfWGdaRTZraS11QkZMZHlFMkdQZS1hTnlGRWNuM0owc1pSOEZvdmRlaVpKbkdxblg3Yw?oc=5",
+          "published": "Tue, 29 Dec 2026 22:08:07 GMT",
+          "source": "The Manila Times"
+        },
+        {
+          "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
+          "published": "Thu, 24 Dec 2026 14:07:00 GMT",
+          "source": "TradingView"
+        }
+      ]
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 3,
+      "count": 1,
       "items": [
-        {
-          "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag?oc=5",
-          "published": "Wed, 23 Dec 2026 05:04:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "High-Grade Gold Hit Over 15.95m Lifts Junior 16% - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNckJ1c0x0allYakwwX2tZUTM4VzV0akd4ZGtZWC1pdG1lamVQekdCdUlFOVlzZjhKUkk3Z1NZYi1iengxaWlvLTJ2Uk1iazBmUUVzZ3BuVWc1MnRWdFI0RzlNOWdRR3I4S0ZBcmxfSTRSV1BQVnFENkdqTW0zT0t3MWNZSXg4UFV1R2FLZUt6UWZmMVRRSXF0S3ZIT2JwNkgyVVEtbHJLMXNlWW9MLTVrMWtiUFZacV9UQnB6VlhtY2xlNGVEeVB4bDdmNA?oc=5",
-          "published": "Wed, 23 Dec 2026 05:30:46 GMT",
-          "source": "The Globe and Mail"
-        },
         {
           "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
