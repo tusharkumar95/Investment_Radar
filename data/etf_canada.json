@@ -1,6 +1,6 @@
 {
   "market": "Canada",
-  "updatedAt": "2026-12-29T20:00:54.118868+00:00",
+  "updatedAt": "2026-12-30T19:37:02.751404+00:00",
   "count": 28,
   "etfs": [
     {
@@ -9,11 +9,11 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 189.17,
+      "price": 186.72,
       "aum": 36518113280.0,
       "expenseRatio": null,
       "yield": 0.8699999999999999,
-      "threeYearReturn": 20.33448,
+      "threeYearReturn": 20.16864,
       "fiveYearReturn": 13.22319,
       "beta3Y": 1.0,
       "inception": 1351814400,
@@ -78,11 +78,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 56.88,
+      "price": 56.37,
       "aum": 35879579648.0,
       "expenseRatio": null,
       "yield": 2.02,
-      "threeYearReturn": 22.466101,
+      "threeYearReturn": 22.303249,
       "fiveYearReturn": 13.95628,
       "beta3Y": 0.99,
       "inception": 982281600,
@@ -192,11 +192,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 50.84,
+      "price": 50.38,
       "aum": 24509331456.0,
       "expenseRatio": null,
       "yield": 2.41,
-      "threeYearReturn": 16.61767,
+      "threeYearReturn": 16.4573,
       "fiveYearReturn": 10.1546004,
       "beta3Y": 1.0,
       "inception": 1365552000,
@@ -306,11 +306,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 53.29,
+      "price": 53.1,
       "aum": 23492808704.0,
       "expenseRatio": null,
       "yield": 2.17,
-      "threeYearReturn": 21.93214,
+      "threeYearReturn": 21.76659,
       "fiveYearReturn": 13.537500999999999,
       "beta3Y": 0.94,
       "inception": 938476800,
@@ -416,11 +416,11 @@
       "market": "Canada",
       "category": "BMO Asset Management Inc",
       "currency": "CAD",
-      "price": 47.69,
+      "price": 47.24,
       "aum": 18628833280.0,
       "expenseRatio": null,
       "yield": 2.0599999,
-      "threeYearReturn": 22.440639,
+      "threeYearReturn": 22.267609999999998,
       "fiveYearReturn": 13.938229999999999,
       "beta3Y": 0.99,
       "inception": 1243555200,
@@ -428,75 +428,75 @@
       "holdings": [
         {
           "symbol": "RY",
-          "weight": 7.486800000000001,
+          "weight": 7.48505,
           "ticker": "Royal Bank of Canada"
         },
         {
           "symbol": "TD",
-          "weight": 5.50697,
+          "weight": 5.4719999999999995,
           "ticker": "The Toronto-Dominion Bank"
         },
         {
           "symbol": "SHOP",
-          "weight": 4.9394596,
+          "weight": 4.7568303,
           "ticker": "Shopify Inc."
         },
         {
           "symbol": "BMO.TO",
-          "weight": 3.186,
+          "weight": 3.1954499999999997,
           "ticker": "Bank of Montreal"
         },
         {
           "symbol": "ENB.TO",
-          "weight": 2.99582,
+          "weight": 3.03317,
           "ticker": "Enbridge Inc."
         },
         {
           "symbol": "BNS.TO",
-          "weight": 2.95961,
+          "weight": 2.9577998,
           "ticker": "The Bank of Nova Scotia"
         },
         {
           "symbol": "CNQ.TO",
-          "weight": 2.75691,
+          "weight": 2.7804598,
           "ticker": "Canadian Natural Resources Limited"
         },
         {
           "symbol": "CM.TO",
-          "weight": 2.7153,
+          "weight": 2.7284902,
           "ticker": "Canadian Imperial Bank of Commerce"
         },
         {
           "symbol": "BN",
-          "weight": 2.52761,
+          "weight": 2.56464,
           "ticker": "Brookfield Corporation Ltd."
         },
         {
           "symbol": "AEM.TO",
-          "weight": 2.50971,
+          "weight": 2.4777299999999998,
           "ticker": "Agnico Eagle Mines Limited"
         }
       ],
       "sectors": [
         {
           "sector": "Financial Services",
-          "weight": 34.48
+          "weight": 34.52
         },
         {
           "sector": "Energy",
-          "weight": 16.46
+          "weight": 16.66
         },
         {
           "sector": "Basic Materials",
-          "weight": 16.22
+          "weight": 16.09
         },
         {
           "sector": "Industrials",
-          "weight": 10.8
+          "weight": 10.79
         },
         {
           "sector": "Technology",
-          "weight": 8.14
+          "weight": 8.04
         },
         {
           "sector": "Consumer Cyclical",
@@ -504,19 +504,19 @@
         },
         {
           "sector": "Utilities",
-          "weight": 3.48
+          "weight": 3.55
         },
         {
           "sector": "Consumer Defensive",
-          "weight": 3.33
+          "weight": 3.28
         },
         {
           "sector": "Communication Services",
-          "weight": 1.69
+          "weight": 1.66
         },
         {
           "sector": "Real Estate",
-          "weight": 1.44
+          "weight": 1.43
         },
         {
           "sector": "Healthcare",
@@ -530,11 +530,11 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 72.24,
+      "price": 71.6,
       "aum": 18085292032.0,
       "expenseRatio": null,
       "yield": 2.07,
-      "threeYearReturn": 22.338369999999998,
+      "threeYearReturn": 22.17397,
       "fiveYearReturn": 14.00768,
       "beta3Y": 0.99,
       "inception": 1375401600,
@@ -639,11 +639,11 @@
       "market": "Canada",
       "category": "BMO Asset Management Inc",
       "currency": "CAD",
-      "price": 13.54,
+      "price": 13.52,
       "aum": 12988387328.0,
       "expenseRatio": null,
       "yield": 3.42,
-      "threeYearReturn": 3.0298700000000003,
+      "threeYearReturn": 2.75706,
       "fiveYearReturn": 0.53525,
       "beta3Y": 1.0,
       "inception": 1263859200,
@@ -688,11 +688,11 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 47.945,
+      "price": 47.57,
       "aum": 11553788928.0,
       "expenseRatio": null,
       "yield": 2.32,
-      "threeYearReturn": 17.777741,
+      "threeYearReturn": 17.60226,
       "fiveYearReturn": 10.7146196,
       "beta3Y": 1.17,
       "inception": 1448928000,
@@ -802,11 +802,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 27.65,
+      "price": 27.61,
       "aum": 10866855936.0,
       "expenseRatio": null,
       "yield": 3.5099998,
-      "threeYearReturn": 2.97809,
+      "threeYearReturn": 2.7674,
       "fiveYearReturn": 0.5507400299999999,
       "beta3Y": 1.0,
       "inception": 974678400,
@@ -851,11 +851,11 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 75.14,
+      "price": 74.71,
       "aum": 9104669696.0,
       "expenseRatio": null,
       "yield": 3.2099999999999995,
-      "threeYearReturn": 25.56291,
+      "threeYearReturn": 25.428089999999997,
       "fiveYearReturn": 16.41138,
       "beta3Y": 0.81,
       "inception": 1351814400,
@@ -965,7 +965,7 @@
       "aum": 7964632064.0,
       "expenseRatio": null,
       "yield": 3.42,
-      "threeYearReturn": 2.90105,
+      "threeYearReturn": 2.68718,
       "fiveYearReturn": 0.46014000000000005,
       "beta3Y": 1.0,
       "inception": 1322611200,
@@ -1010,11 +1010,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 46.4,
+      "price": 46.12,
       "aum": 6638072832.0,
       "expenseRatio": null,
       "yield": 3.11,
-      "threeYearReturn": 26.878481999999998,
+      "threeYearReturn": 26.69169,
       "fiveYearReturn": 17.99432,
       "beta3Y": 0.59,
       "inception": 1496793600,
@@ -1104,11 +1104,11 @@
       "market": "Canada",
       "category": "BMO Investments Inc.",
       "currency": "CAD",
-      "price": 64.36,
+      "price": 63.82,
       "aum": 6292141056.0,
       "expenseRatio": null,
       "yield": 1.77,
-      "threeYearReturn": 17.919189,
+      "threeYearReturn": 17.66589,
       "fiveYearReturn": 12.208939,
       "beta3Y": 0.49,
       "inception": 1319155200,
@@ -1116,71 +1116,71 @@
       "holdings": [
         {
           "symbol": "FTS.TO",
-          "weight": 4.403379999999999,
+          "weight": 4.42462,
           "ticker": "Fortis Inc."
         },
         {
-          "symbol": "L.TO",
-          "weight": 4.3327797,
-          "ticker": "Loblaw Companies Limited"
-        },
-        {
           "symbol": "GWO.TO",
-          "weight": 4.2905897,
+          "weight": 4.3126203,
           "ticker": "Great-West Lifeco Inc."
         },
         {
-          "symbol": "EMP-A.TO",
-          "weight": 3.8371798,
-          "ticker": "Empire Company Limited"
+          "symbol": "L.TO",
+          "weight": 4.2958003,
+          "ticker": "Loblaw Companies Limited"
         },
         {
           "symbol": "EMA.TO",
-          "weight": 3.82805,
+          "weight": 3.85669,
           "ticker": "Emera Incorporated"
         },
         {
-          "symbol": "IFC.TO",
-          "weight": 3.63394,
-          "ticker": "Intact Financial Corporation"
+          "symbol": "EMP-A.TO",
+          "weight": 3.6772598,
+          "ticker": "Empire Company Limited"
         },
         {
           "symbol": "QBR-B.TO",
-          "weight": 3.56951,
+          "weight": 3.6623,
           "ticker": "Quebecor Inc."
         },
         {
+          "symbol": "IFC.TO",
+          "weight": 3.62583,
+          "ticker": "Intact Financial Corporation"
+        },
+        {
           "symbol": "X.TO",
-          "weight": 3.4833700000000003,
+          "weight": 3.5081700000000002,
           "ticker": "TMX Group Limited"
         },
         {
-          "symbol": "MRU.TO",
-          "weight": 3.47895,
-          "ticker": "Metro Inc."
+          "symbol": "CCL.B",
+          "weight": 3.4254800000000003,
+          "ticker": "CCL.B"
         },
         {
-          "symbol": "CCL.B",
-          "weight": 3.41859,
-          "ticker": "CCL.B"
+          "symbol": "MRU.TO",
+          "weight": 3.42093,
+          "ticker": "Metro Inc."
         }
       ],
       "sectors": [
         {
           "sector": "Financial Services",
-          "weight": 26.02
+          "weight": 26.19
         },
         {
           "sector": "Consumer Defensive",
-          "weight": 18.21
+          "weight": 17.91
         },
         {
           "sector": "Utilities",
-          "weight": 16.39
+          "weight": 16.5
         },
         {
           "sector": "Industrials",
-          "weight": 10.25
+          "weight": 10.16
         },
         {
           "sector": "Consumer Cyclical",
@@ -1188,15 +1188,15 @@
         },
         {
           "sector": "Communication Services",
-          "weight": 7.37
+          "weight": 7.42
         },
         {
           "sector": "Basic Materials",
-          "weight": 5.03
+          "weight": 5.0
         },
         {
           "sector": "Energy",
-          "weight": 4.23
+          "weight": 4.32
         },
         {
           "sector": "Real Estate",
@@ -1204,7 +1204,7 @@
         },
         {
           "sector": "Technology",
-          "weight": 1.25
+          "weight": 1.26
         }
       ]
     },
@@ -1214,11 +1214,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 67.02,
+      "price": 65.96,
       "aum": 5689229824.0,
       "expenseRatio": null,
       "yield": 0.23999999000000002,
-      "threeYearReturn": 17.06071,
+      "threeYearReturn": 16.796030000000002,
       "fiveYearReturn": 10.17861,
       "beta3Y": 1.26,
       "inception": 1304380800,
@@ -1324,11 +1324,11 @@
       "market": "Canada",
       "category": "Vanguard Investments Canada Inc",
       "currency": "CAD",
-      "price": 45.96,
+      "price": 45.02,
       "aum": 4551899136.0,
       "expenseRatio": null,
       "yield": 1.66,
-      "threeYearReturn": 14.60477,
+      "threeYearReturn": 14.02737,
       "fiveYearReturn": 6.286899999999999,
       "beta3Y": 0.64,
       "inception": 1322611200,
@@ -1393,11 +1393,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 40.67,
+      "price": 40.4,
       "aum": 4462106624.0,
       "expenseRatio": null,
       "yield": 3.4099999999999997,
-      "threeYearReturn": 23.448469,
+      "threeYearReturn": 23.328951,
       "fiveYearReturn": 15.105079,
       "beta3Y": 0.68,
       "inception": 1302566400,
@@ -1507,11 +1507,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 47.39,
+      "price": 47.14,
       "aum": 1278382336.0,
       "expenseRatio": null,
       "yield": 2.91,
-      "threeYearReturn": 19.49687,
+      "threeYearReturn": 19.21882,
       "fiveYearReturn": 12.20593,
       "beta3Y": 0.66,
       "inception": 1157673600,
@@ -1617,11 +1617,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 16.385,
+      "price": 15.93,
       "aum": 1049490496.0,
       "expenseRatio": null,
       "yield": 4.42,
-      "threeYearReturn": 5.78058,
+      "threeYearReturn": 5.315849999999999,
       "fiveYearReturn": 0.03712,
       "beta3Y": 0.9,
       "inception": 1034812800,
@@ -1691,11 +1691,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 63.0,
+      "price": 63.05,
       "aum": 395471072.0,
       "expenseRatio": null,
       "yield": 2.0299999,
-      "threeYearReturn": 20.048750000000002,
+      "threeYearReturn": 19.820061,
       "fiveYearReturn": 13.52297,
       "beta3Y": 0.64,
       "inception": 1343088000,
@@ -1882,7 +1882,7 @@
       "aum": 15534914.0,
       "expenseRatio": null,
       "yield": 0.0,
-      "threeYearReturn": -4.4472499999999995,
+      "threeYearReturn": -4.6430502,
       "fiveYearReturn": -10.756459999999999,
       "beta3Y": 0.89,
       "inception": 1610323200,
@@ -1926,7 +1926,7 @@
         {
           "symbol": "BEP-UN.TO",
           "weight": 3.0065201,
-          "ticker": "Brookfield Renewable Partners L.P."
+          "ticker": "Brookfield Renewable Partners LP"
         },
         {
           "symbol": "MWH",
@@ -1964,11 +1964,11 @@
       "market": "Canada",
       "category": "BMO Asset Management Inc",
       "currency": "CAD",
-      "price": 116.83,
+      "price": 115.08,
       "aum": null,
       "expenseRatio": null,
       "yield": 0.7900001,
-      "threeYearReturn": 20.310819,
+      "threeYearReturn": 20.1658,
       "fiveYearReturn": 13.235638999999999,
       "beta3Y": 1.0,
       "inception": 1352851200,
@@ -2078,11 +2078,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 39.45,
+      "price": 38.82,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.73,
-      "threeYearReturn": 18.11514,
+      "threeYearReturn": 17.3726,
       "fiveYearReturn": 8.0737695,
       "beta3Y": 0.99,
       "inception": 1571702400,
@@ -2192,11 +2192,11 @@
       "market": "Canada",
       "category": "TD Asset Management Inc",
       "currency": "CAD",
-      "price": 58.97,
+      "price": 58.33,
       "aum": null,
       "expenseRatio": null,
       "yield": 0.06999999999999999,
-      "threeYearReturn": 23.51306,
+      "threeYearReturn": 23.25736,
       "fiveYearReturn": 13.849321,
       "beta3Y": 1.57,
       "inception": 1648512000,
@@ -2290,7 +2290,7 @@
       "market": "Canada",
       "category": "ETF",
       "currency": "CAD",
-      "price": 47.47,
+      "price": 47.25,
       "aum": null,
       "expenseRatio": null,
       "yield": 0.0,
@@ -2308,11 +2308,11 @@
       "market": "Canada",
       "category": "BMO Asset Management Inc",
       "currency": "CAD",
-      "price": 70.15,
+      "price": 69.55,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.5700001000000001,
-      "threeYearReturn": 17.08382,
+      "threeYearReturn": 16.896190999999998,
       "fiveYearReturn": 10.93435,
       "beta3Y": 0.17,
       "inception": 1363651200,
@@ -2422,11 +2422,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 77.96,
+      "price": 76.88,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.06,
-      "threeYearReturn": 19.65687,
+      "threeYearReturn": 19.48681,
       "fiveYearReturn": 12.68464,
       "beta3Y": 1.0,
       "inception": 1571702400,
@@ -2460,7 +2460,7 @@
         {
           "symbol": "ANT",
           "weight": 0.07531,
-          "ticker": "Anthropic, PBC"
+          "ticker": "Anthropic, PBC Class A Common Stock"
         },
         {
           "symbol": "FERG",
@@ -2536,11 +2536,11 @@
       "market": "Canada",
       "category": "BlackRock Asset Management Canada Ltd",
       "currency": "CAD",
-      "price": 57.44,
+      "price": 56.65,
       "aum": null,
       "expenseRatio": null,
       "yield": 1.24,
-      "threeYearReturn": 18.595439,
+      "threeYearReturn": 18.317919999999997,
       "fiveYearReturn": 11.49652,
       "beta3Y": 0.98,
       "inception": 1571702400,
@@ -2557,9 +2557,9 @@
           "ticker": "iShares Core MSCI EAFE IMI Index ETF"
         },
         {
-          "symbol": "XEC.TO",
+          "symbol": "XEC",
           "weight": 12.09896,
-          "ticker": "iShares Core MSCI Emerging Markets IMI Index ETF"
+          "ticker": "XEC"
         },
         {
           "symbol": "ITOT",
