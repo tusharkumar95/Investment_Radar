@@ -1,66 +1,16 @@
 {
-  "testedAt": "2026-12-29T21:28:09.634516+00:00",
+  "testedAt": "2026-12-30T02:01:46.278568+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
-      "ok": true,
-      "count": 8,
-      "items": [
-        {
-          "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzktb2p4TnpkUEF6eDIxQ0I1OFFJTUpTSUp6ZGF4TDN6SzZWX1h1MndVQ1FDVXFPUTlWUkFzc1A1SVNkNGVNVWxGWWpRbEVWRXhfYW9abEVvV3ZhRVlOalAxQ1BQTko3YVZrYjNVZUV3VWlnamtwVnJJcUpZSWRfVjhvNHZHLXNaM3JGSEtoQkwwb3M?oc=5",
-          "published": "Thu, 24 Dec 2026 21:00:00 GMT",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWt6YXMybG9OeWtDdmtXUFpZSXZTRkR0TXZwUUNha3JXa1F5RjJPM3VEOWU1S3NnMlRya3JIZXYxdl80VlpCNkR6dUljeEtEMUY3cHN2bTFCcGlmd3JrWkhidktTSzg2TllMZ3B5ZmIwdWlKRWNzeURHTjhYcnFBZ0dkWWoyeVRhTE1uVmNDWDNhbXRMMlNUeUJYVkcwWGhRR2g5QzBtT0dKM3R0NEVDa2dRS3FidGRQOFNoSEtjZkFEeldwbER1V2tOMVJTbGdHSWpXag?oc=5",
-          "published": "Wed, 23 Dec 2026 05:04:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "High-Grade Gold Hit Over 15.95m Lifts Junior 16% - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNckJ1c0x0allYakwwX2tZUTM4VzV0akd4ZGtZWC1pdG1lamVQekdCdUlFOVlzZjhKUkk3Z1NZYi1iengxaWlvLTJ2Uk1iazBmUUVzZ3BuVWc1MnRWdFI0RzlNOWdRR3I4S0ZBcmxfSTRSV1BQVnFENkdqTW0zT0t3MWNZSXg4UFV1R2FLZUt6UWZmMVRRSXF0S3ZIT2JwNkgyVVEtbHJLMXNlWW9MLTVrMWtiUFZacV9UQnB6VlhtY2xlNGVEeVB4bDdmNA?oc=5",
-          "published": "Wed, 23 Dec 2026 05:30:46 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Eloro Resources Ltd. Announces Acquisition of Shares of Cartier Silver Corporation - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0lOWGVVRzJNRGgzQWc3S0owakZ6MjN5cEtfYTFmc3BtXzgxbXg5WFdwM2Q2bWhVOUZVS0pfaWxuWW5zQkN4TWpUVnluVWJBU3haaEVCTGJncGRPbDNCLXFrR3phX05nZm8yNHFiUnFRRFVheE1nUDdMVldpM04tc3BfY2dZV25aYTJnVGNIaXQwY041U3FGdkcwdE5NY2t2VlFfaDJNRkc3ZllGakg5VlVvaDZHQzg3Q2VBRkJBU0ZzM2dJTUtjdlZMTnRsb2pMX0I2Y1dXaXFseFps?oc=5",
-          "published": "Tue, 22 Dec 2026 22:35:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
-          "published": "Thu, 24 Dec 2026 00:48:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPLWM4anp1ZmJVRTBMckJHUEVEUUpTajhKd1FXemdNc3g2TlV5NTM3ck9vZ1QzRXB2clRGbFFyejVvTk8xVVp3OXpTM2tLOFg1TDRXTTJ6OExnR3BJZ09DdXVTSHd1NHg0Q3dJbUdVRmhydU1RaUxqczR4Znl5b0NYb0NtcF85OHcwNFQ4QlFOQnJ4ejIyZFItN2k2YkU3SHV6QVhPTk51eWVLQnd5MHNKa2wzZ1NPMGhiQWhpVjRLaV92MVhXYVFqc3RhWXBseDg1TFEyN3JtOWxJMURzb1JxSGRROXFfVmFHRHh1UlRvcGdYc0Z0WjRQblZudHluaEJ3?oc=5",
-          "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbmtCRjVoWmdCNXZlcXBNZ1l5X05kcWpUYkdUemtKYmFYNGY2bk5sN2xwVk1UZzRhQ1ZyMFJhT001dThDTE9NWFpCQVd5ZVZoMlBvbVdKUEY3LUlReEdDSjhYbWQycFFvYWNpT1JNV3VUbV83TWlNa0k3NXpsVVVuZ2lSQ0w2aURMNmxxNDFSR3pzazJlbHVZS0hVVkdWOWswaVU0aTg0MnhFdlhYaW8yYlhhYXBmZGt2NGZrRmFFWlpEcjFrcnZGeElHTnBDTmlsUDBQVEhoMU80alpvdVdKMXFDX0hSSllCMkthNXozQnNJZEFiendrUkkyMUp1Zi1pbS1GU1lQWEhtODBxLXlTNnNNaWQta3BrQTc3dXVnSHR1MkZfcWZQclBpeFlVek5aZGcwTVliZWQxcXU5XzdBMGFVUEtzakZObWZnV1BxSThfdVdkRkUtUXYxYTZ6UEpCY0lTTVJR?oc=5",
-          "published": "Tue, 22 Dec 2026 22:30:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
-          "published": "Thu, 24 Dec 2026 14:07:00 GMT",
-          "source": "TradingView"
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 5,
+      "count": 3,
       "items": [
         {
           "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc - TradingView",
@@ -73,18 +23,6 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNckJ1c0x0allYakwwX2tZUTM4VzV0akd4ZGtZWC1pdG1lamVQekdCdUlFOVlzZjhKUkk3Z1NZYi1iengxaWlvLTJ2Uk1iazBmUUVzZ3BuVWc1MnRWdFI0RzlNOWdRR3I4S0ZBcmxfSTRSV1BQVnFENkdqTW0zT0t3MWNZSXg4UFV1R2FLZUt6UWZmMVRRSXF0S3ZIT2JwNkgyVVEtbHJLMXNlWW9MLTVrMWtiUFZacV9UQnB6VlhtY2xlNGVEeVB4bDdmNA?oc=5",
           "published": "Wed, 23 Dec 2026 05:30:46 GMT",
           "source": "The Globe and Mail"
-        },
-        {
-          "title": "Eloro Resources Ltd. Announces Acquisition of Shares of Cartier Silver Corporation - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0lOWGVVRzJNRGgzQWc3S0owakZ6MjN5cEtfYTFmc3BtXzgxbXg5WFdwM2Q2bWhVOUZVS0pfaWxuWW5zQkN4TWpUVnluVWJBU3haaEVCTGJncGRPbDNCLXFrR3phX05nZm8yNHFiUnFRRFVheE1nUDdMVldpM04tc3BfY2dZV25aYTJnVGNIaXQwY041U3FGdkcwdE5NY2t2VlFfaDJNRkc3ZllGakg5VlVvaDZHQzg3Q2VBRkJBU0ZzM2dJTUtjdlZMTnRsb2pMX0I2Y1dXaXFseFps?oc=5",
-          "published": "Tue, 22 Dec 2026 22:35:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Wendt Partners Secures SOC 2 Type 2 and ISO 27001 for Third Straight Year - FinancialContent",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdUZreFN5U0dROWJnZ3VUeGk1YTN4ZHA4cERfcXR2ZWtINE14TW1EdkxiX1VUU1JRcUJQLUhldnY5dWFoalltWHU3TlFhNDVWa0JuMm13QlcwZDkxa2hobXcwaHYyRmJqWHVHQjV3ZFR5M1dqenNDUTRKaE1pbl9mMVJRdG4zc2p1RWJhZ2szcVNFSmVadWgwMXhvSFpsWDFiWWlNRi1Td19veURNenRLb1hUSDByZFlxVDVEeDBORnpRX2JXQkRuaGFibVBDTm9VbFNjRENLTWJVNUk?oc=5",
-          "published": "Tue, 22 Dec 2026 22:13:00 GMT",
-          "source": "FinancialContent"
         },
         {
           "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
@@ -97,14 +35,8 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "items": [
-        {
-          "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbmtCRjVoWmdCNXZlcXBNZ1l5X05kcWpUYkdUemtKYmFYNGY2bk5sN2xwVk1UZzRhQ1ZyMFJhT001dThDTE9NWFpCQVd5ZVZoMlBvbVdKUEY3LUlReEdDSjhYbWQycFFvYWNpT1JNV3VUbV83TWlNa0k3NXpsVVVuZ2lSQ0w2aURMNmxxNDFSR3pzazJlbHVZS0hVVkdWOWswaVU0aTg0MnhFdlhYaW8yYlhhYXBmZGt2NGZrRmFFWlpEcjFrcnZGeElHTnBDTmlsUDBQVEhoMU80alpvdVdKMXFDX0hSSllCMkthNXozQnNJZEFiendrUkkyMUp1Zi1pbS1GU1lQWEhtODBxLXlTNnNNaWQta3BrQTc3dXVnSHR1MkZfcWZQclBpeFlVek5aZGcwTVliZWQxcXU5XzdBMGFVUEtzakZObWZnV1BxSThfdVdkRkUtUXYxYTZ6UEpCY0lTTVJR?oc=5",
-          "published": "Tue, 22 Dec 2026 22:30:00 GMT",
-          "source": "TradingView"
-        },
         {
           "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
