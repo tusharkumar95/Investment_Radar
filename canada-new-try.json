@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-30T20:04:44.023105+00:00",
+  "updated": "2026-12-30T22:44:01.020668+00:00",
   "day": "2026-12-30",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
@@ -445,9 +445,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.08,
+      "lastPrice": 3.05,
       "lastPriceDate": "2026-12-30",
-      "priceChangePct": -7.78,
+      "priceChangePct": -8.68,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.205,
+      "lastPrice": 3.13,
       "lastPriceDate": "2026-12-30",
-      "priceChangePct": 2.07,
+      "priceChangePct": -0.32,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": null
         }
       ],
-      "lastPrice": 4.51,
+      "lastPrice": 4.57,
       "lastPriceDate": "2026-12-30",
-      "priceChangePct": -2.38,
+      "priceChangePct": -1.08,
       "quoteStatus": "Available"
     },
     {
@@ -753,9 +753,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.46,
-      "lastPriceDate": "2026-12-29",
-      "priceChangePct": -8.0,
+      "lastPrice": 0.425,
+      "lastPriceDate": "2026-12-30",
+      "priceChangePct": -15.0,
       "quoteStatus": "Available"
     },
     {
@@ -1712,7 +1712,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 9,
+      "items": 10,
       "relevant": 4
     },
     {
@@ -1736,7 +1736,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 10,
+      "items": 11,
       "relevant": 4
     },
     {
