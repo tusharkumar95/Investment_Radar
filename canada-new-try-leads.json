@@ -1,8 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T20:25:23.213156+00:00",
+  "updated": "2026-12-31T22:34:55.313053+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
+    {
+      "id": "lead:7881c2c27125cab653",
+      "title": "BEACN Closes Second and Final Tranche of Non-Brokered Private Placement - TradingView",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONFZEQVoxM1NFZ2ZUSklsS2xxcS1MMDdkLVl2azd0OG5iYkJmTDh5ZEw0VHR4TWtiTG5JMTdRbFZ3YjRZMEY3dXNlOElyai1wT0RFMmtoZHhJbmZrbE1TWVo0RmtGT3RkWU1yZ1A2X3hLaGlxcjZ1VGd2Ti1BSTBPaF9YMy1xVTFCcl8zNG9BeE5Ub2ZUTWJLeUEyM1ZjVnZaamdsLUdSQXJtaElUS3dkTjYyMWtZd1hjYWZycjZfNWF1aHpMSDNTX0FJOA",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " BEACN Closes Second and Final Tranche of Non-Brokered Private Placement    TradingView "
+    },
     {
       "id": "lead:220cda53117eb474d1",
       "title": "IAN ROGERS FILES EARLY WARNING REPORT IN RESPECT OF LINCOLN GOLD MINING INC. - PR Newswire Canada",
@@ -653,7 +664,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 12,
+      "items": 13,
       "relevant": 4
     },
     {
@@ -715,9 +726,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 55,
+    "leadCount": 56,
     "usFilingCount": 0,
-    "needsReview": 55
+    "needsReview": 56
   },
   "officialSources": [
     {
