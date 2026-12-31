@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-30T20:51:43.141032+00:00",
+  "testedAt": "2026-12-31T01:49:37.010425+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
@@ -14,22 +14,10 @@
           "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
-          "published": "Thu, 24 Dec 2026 00:48:00 GMT",
-          "source": "TradingView"
-        },
-        {
           "title": "Tribe Property Technologies Announces Closing of Shares-for-Debt Transaction - PR Newswire Canada",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTXJvaGdPeU9IbmxWWDBra2oyUndxVEN1V3JGQk51ajdORVVJXzMtWkViZUkxM01Ddm9TSnhCZkNDdUV2TjFtaE0zcVpBWm15TXJHQU9OQzhmb25BMlF5SzdWQldTeEtYUzgzZDNxS1FTakRYeTYzLXFOZy12Mm9PSmJUWUtEWkozSVRiVVIyZjBCcTctTVEtSFdfZE5HMmgtRFpJbDZCZnZTSTB1Nkd4TUhBSmFDYnpvblBNaVBtMndoVF8wOFBPZA?oc=5",
           "published": "Tue, 29 Dec 2026 21:01:00 GMT",
           "source": "PR Newswire Canada"
-        },
-        {
-          "title": "Lincoln Gold Mining (TSXV: LMG) says Ian Rogers will file early-warnin\u2026 - Rich Picks Daily",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzVSTkxfQ0FhWDA5cmoyLURVN000dnIyTEd5WFA2YkpNS0JpQVlzcHQ2MThoSFQ3UHBPQTB1MmdJWTJFWUIxM0pwaFAyUkFYbVhQU3pIaG1IbGtfS3pyUXpiTHdaem9FYTR5cUNNYnZ1Ymd5WXV5NWZPaXUwdm5vT19hQml3WkJKQTRMRGJMVUJaMDZ2OXFIU0hNdmNBSFE?oc=5",
-          "published": "Tue, 29 Dec 2026 12:00:00 GMT",
-          "source": "Rich Picks Daily"
         },
         {
           "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - TradingView",
@@ -38,10 +26,16 @@
           "source": "TradingView"
         },
         {
-          "title": "Fairfax Financial Holdings Limited Increases Stake in Helios Fairfax Partners Corporation (TSX:FFH) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMF9TMmg5eEZWb2cyOWtGZU9ZQWdRM0FHYU9QTVhST1RyYVp4QjI0UDN3OXlhcnRnXzFCWDI2MGJrWlFxZ1YybjlrSFdVakdGSHdTVDZ2R0pySE8zYTNUNXpZd1lyZngtemJ5Xy1DZ1pFejMwSDNTTURISlRsMVpHMWxpWDViTWVNdHpSZXN4QXJsb04zV2R0YWVyVlNic2d3S1B2Y3JubEpvRjBQNnc?oc=5",
-          "published": "Tue, 29 Dec 2026 22:02:05 GMT",
+          "title": "Austin Gold Announces Closing of Private Placement - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdDhtQkYzdU9UeTdFbm9oNWZZX2VJamU1N3BtelVoQkRrMi12QXZyYmx1WGFMUENHcVplaTkwQmpFVWtPQTEwbTJTZ1d1RUxPNU44b2RWU2pfX2ZLSGZCakliUnItYkd2TDQwb284MURZZHdsbF9XUjhUWVJLOTJZNEZ5d1JEc0JKSHlTT0VqdXAtRDhOaTR6UW41OGxLNFY0WVI5Ug?oc=5",
+          "published": "Wed, 30 Dec 2026 21:33:00 GMT",
           "source": "Yahoo Finance"
+        },
+        {
+          "title": "Lincoln Gold Mining (TSXV: LMG) says Ian Rogers will file early-warnin\u2026 - Rich Picks Daily",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzVSTkxfQ0FhWDA5cmoyLURVN000dnIyTEd5WFA2YkpNS0JpQVlzcHQ2MThoSFQ3UHBPQTB1MmdJWTJFWUIxM0pwaFAyUkFYbVhQU3pIaG1IbGtfS3pyUXpiTHdaem9FYTR5cUNNYnZ1Ymd5WXV5NWZPaXUwdm5vT19hQml3WkJKQTRMRGJMVUJaMDZ2OXFIU0hNdmNBSFE?oc=5",
+          "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+          "source": "Rich Picks Daily"
         },
         {
           "title": "Fairfax Announces Acquisition of Additional Helios Fairfax Shares - The Manila Times",
@@ -54,21 +48,20 @@
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
           "published": "Thu, 24 Dec 2026 14:07:00 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Fairfax Financial Holdings Limited Increases Stake in Helios Fairfax Partners Corporation (TSX:FFH) - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMF9TMmg5eEZWb2cyOWtGZU9ZQWdRM0FHYU9QTVhST1RyYVp4QjI0UDN3OXlhcnRnXzFCWDI2MGJrWlFxZ1YybjlrSFdVakdGSHdTVDZ2R0pySE8zYTNUNXpZd1lyZngtemJ5Xy1DZ1pFejMwSDNTTURISlRsMVpHMWxpWDViTWVNdHpSZXN4QXJsb04zV2R0YWVyVlNic2d3S1B2Y3JubEpvRjBQNnc?oc=5",
+          "published": "Tue, 29 Dec 2026 22:02:05 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
       "ok": true,
-      "count": 1,
-      "items": [
-        {
-          "title": "BEACN Closes First Tranche of Non-Brokered Private Placement - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGowaEtqQ2V3T0p5MkoyQmlEelJRYUpKa2hFdU5UT0xvUm5OMERINjROWElNSkN2YTZHYVRLTERGbjhfQzZXWjhKQXB0azBWV1hrMVM3eTNMdy0tNWJVMWNBWXE2TGxPVm1nMkIycDJ6NzFNa2hrR1NEUXdaalA3SEs1LVNwSDh5cGxVbmRLZU16aUZwVklpSV9LUzdiWHRaLTdkVEttNFVvanBJQ3NDVEkzLWxIZmhEbGt4Sg?oc=5",
-          "published": "Thu, 24 Dec 2026 00:48:00 GMT",
-          "source": "TradingView"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
