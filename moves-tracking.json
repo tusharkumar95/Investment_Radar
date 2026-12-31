@@ -4219,7 +4219,7 @@
       "2026-12-28": 239.07,
       "2026-12-29": 237.14,
       "2026-12-30": 234.54,
-      "2026-12-31": 246.71
+      "2026-12-31": 245.22
     },
     "India:PAYTM": {
       "2026-12-02": 1747.0,
@@ -4694,7 +4694,7 @@
       "2026-12-31": 439.6
     }
   },
-  "updatedAt": "2026-12-31T20:01:49.739407+00:00",
+  "updatedAt": "2026-12-31T21:00:35.654580+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -4775,7 +4775,7 @@
     "India:UJINPHARMA": "UJINPHARMA.NS",
     "India:KLBRENG-B": "KLBRENG-B.NS"
   },
-  "quotesUpdatedAt": "2026-12-31T20:02:07.293128+00:00",
+  "quotesUpdatedAt": "2026-12-31T21:00:45.624403+00:00",
   "quoteFailures": [
     "India:ACOL",
     "India:ADD",

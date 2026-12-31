@@ -1,61 +1,21 @@
 {
-  "testedAt": "2026-12-31T20:01:48.458855+00:00",
+  "testedAt": "2026-12-31T21:00:34.258562+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
-      "ok": true,
-      "count": 6,
-      "items": [
-        {
-          "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzktb2p4TnpkUEF6eDIxQ0I1OFFJTUpTSUp6ZGF4TDN6SzZWX1h1MndVQ1FDVXFPUTlWUkFzc1A1SVNkNGVNVWxGWWpRbEVWRXhfYW9abEVvV3ZhRVlOalAxQ1BQTko3YVZrYjNVZUV3VWlnamtwVnJJcUpZSWRfVjhvNHZHLXNaM3JGSEtoQkwwb3M?oc=5",
-          "published": "Thu, 24 Dec 2026 21:00:00 GMT",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Tribe Property Technologies Announces Closing of Shares-for-Debt Transaction - PR Newswire Canada",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTXJvaGdPeU9IbmxWWDBra2oyUndxVEN1V3JGQk51ajdORVVJXzMtWkViZUkxM01Ddm9TSnhCZkNDdUV2TjFtaE0zcVpBWm15TXJHQU9OQzhmb25BMlF5SzdWQldTeEtYUzgzZDNxS1FTakRYeTYzLXFOZy12Mm9PSmJUWUtEWkozSVRiVVIyZjBCcTctTVEtSFdfZE5HMmgtRFpJbDZCZnZTSTB1Nkd4TUhBSmFDYnpvblBNaVBtMndoVF8wOFBPZA?oc=5",
-          "published": "Tue, 29 Dec 2026 21:01:00 GMT",
-          "source": "PR Newswire Canada"
-        },
-        {
-          "title": "Austin Gold Announces Closing of Private Placement - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdDhtQkYzdU9UeTdFbm9oNWZZX2VJamU1N3BtelVoQkRrMi12QXZyYmx1WGFMUENHcVplaTkwQmpFVWtPQTEwbTJTZ1d1RUxPNU44b2RWU2pfX2ZLSGZCakliUnItYkd2TDQwb284MURZZHdsbF9XUjhUWVJLOTJZNEZ5d1JEc0JKSHlTT0VqdXAtRDhOaTR6UW41OGxLNFY0WVI5Ug?oc=5",
-          "published": "Wed, 30 Dec 2026 21:33:00 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Fairfax Announces Acquisition of Additional Helios Fairfax Shares - The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlBzeGh6X2J4UFNuUUVRaUNWYVdaSElWY0g3cTdKU2NWWWNhVWhzTi14eFdlNVFMd1pTMWRJN2pic2tmVnpZbGpadXdDT25iejhzeTNqQ183UDZ2LVZYYzhDQVlLNVl1WHc4Y2g2YjlYeFZmbG4wdldScU5rdF95U09SbGVObjhaWDZXVkhBQjlVdHJ3dGJYZEpLOGFuYXA1VHVFeHNiRW9LSDNfbUhhVWZ2SjZDYXk1MXJEWi1yT04yMDFKZmpwSTBFRlpzaGVkMHd0eTRn0gHbAUFVX3lxTE1HMllDVHRybFIxMm1Wcm14bjJQVWFPTW81YnhuTU1sd2s3Q3lXSWhCMmszblJncjg2NTRWbXY2UkdFWVNfck9EajlKVGxmM3lsSm5mcWZ6eDRYRGYweXNRelNqRE1UZDJ6Qmo3ZFYtY2JBeEE3Nzg3cHV2X2IwTmxjVmFoVGZWWFVGeWxaM1dEOVZuVndlYkRrbHpoMGZtTEsyWHlEYmZ2ZzVfWGdaRTZraS11QkZMZHlFMkdQZS1hTnlGRWNuM0owc1pSOEZvdmRlaVpKbkdxblg3Yw?oc=5",
-          "published": "Tue, 29 Dec 2026 22:08:07 GMT",
-          "source": "The Manila Times"
-        },
-        {
-          "title": "Lincoln Gold Mining (TSXV: LMG) says Ian Rogers will file early-warnin\u2026 - Rich Picks Daily",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzVSTkxfQ0FhWDA5cmoyLURVN000dnIyTEd5WFA2YkpNS0JpQVlzcHQ2MThoSFQ3UHBPQTB1MmdJWTJFWUIxM0pwaFAyUkFYbVhQU3pIaG1IbGtfS3pyUXpiTHdaem9FYTR5cUNNYnZ1Ymd5WXV5NWZPaXUwdm5vT19hQml3WkJKQTRMRGJMVUJaMDZ2OXFIU0hNdmNBSFE?oc=5",
-          "published": "Tue, 29 Dec 2026 12:00:00 GMT",
-          "source": "Rich Picks Daily"
-        },
-        {
-          "title": "Fairfax Financial Holdings Limited Increases Stake in Helios Fairfax Partners Corporation (TSX:FFH) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMF9TMmg5eEZWb2cyOWtGZU9ZQWdRM0FHYU9QTVhST1RyYVp4QjI0UDN3OXlhcnRnXzFCWDI2MGJrWlFxZ1YybjlrSFdVakdGSHdTVDZ2R0pySE8zYTNUNXpZd1lyZngtemJ5Xy1DZ1pFejMwSDNTTURISlRsMVpHMWxpWDViTWVNdHpSZXN4QXJsb04zV2R0YWVyVlNic2d3S1B2Y3JubEpvRjBQNnc?oc=5",
-          "published": "Tue, 29 Dec 2026 22:02:05 GMT",
-          "source": "Yahoo Finance"
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "query": "\"early warning\" \"acquiror\" \"acquired\" TSX when:7d",
-      "ok": true,
-      "count": 0,
-      "items": []
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
-      "ok": true,
-      "count": 0,
-      "items": []
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ]
 }
