@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2026-12-31T03:17:14.445671+00:00",
-  "day": "2026-12-30",
+  "updated": "2026-12-31T20:25:30.908080+00:00",
+  "day": "2026-12-31",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -445,9 +445,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.05,
-      "lastPriceDate": "2026-12-30",
-      "priceChangePct": -8.68,
+      "lastPrice": 3.36,
+      "lastPriceDate": "2026-12-31",
+      "priceChangePct": 0.6,
       "quoteStatus": "Available"
     },
     {
@@ -489,9 +489,9 @@
           "price": null
         }
       ],
-      "lastPrice": 3.13,
-      "lastPriceDate": "2026-12-30",
-      "priceChangePct": -0.32,
+      "lastPrice": 3.47,
+      "lastPriceDate": "2026-12-31",
+      "priceChangePct": 10.51,
       "quoteStatus": "Available"
     },
     {
@@ -533,9 +533,9 @@
           "price": null
         }
       ],
-      "lastPrice": 4.57,
-      "lastPriceDate": "2026-12-30",
-      "priceChangePct": -1.08,
+      "lastPrice": 4.7,
+      "lastPriceDate": "2026-12-31",
+      "priceChangePct": 1.73,
       "quoteStatus": "Available"
     },
     {
@@ -622,7 +622,7 @@
         }
       ],
       "lastPrice": 0.005,
-      "lastPriceDate": "2026-12-30",
+      "lastPriceDate": "2026-12-31",
       "priceChangePct": -50.0,
       "quoteStatus": "Available"
     },
@@ -666,7 +666,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-30",
+      "lastPriceDate": "2026-12-31",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -710,7 +710,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-30",
+      "lastPriceDate": "2026-12-31",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -753,9 +753,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.425,
-      "lastPriceDate": "2026-12-30",
-      "priceChangePct": -15.0,
+      "lastPrice": 0.46,
+      "lastPriceDate": "2026-12-31",
+      "priceChangePct": -8.0,
       "quoteStatus": "Available"
     },
     {
@@ -798,7 +798,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-30",
+      "lastPriceDate": "2026-12-31",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -842,7 +842,7 @@
         }
       ],
       "lastPrice": 0.045,
-      "lastPriceDate": "2026-12-30",
+      "lastPriceDate": "2026-12-31",
       "priceChangePct": -10.0,
       "quoteStatus": "Available"
     },
@@ -1686,13 +1686,13 @@
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
       "ok": true,
-      "items": 1,
-      "relevant": 1
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 11,
+      "items": 12,
       "relevant": 4
     },
     {

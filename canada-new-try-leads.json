@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T03:17:07.256298+00:00",
+  "updated": "2026-12-31T20:25:23.213156+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -647,13 +647,13 @@
     {
       "name": "News search: \"institutional investor\" \"shares\" \"private placement\" \"",
       "ok": true,
-      "items": 1,
-      "relevant": 1
+      "items": 0,
+      "relevant": 0
     },
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 11,
+      "items": 12,
       "relevant": 4
     },
     {
