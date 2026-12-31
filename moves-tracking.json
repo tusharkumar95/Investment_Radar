@@ -2,6 +2,67 @@
   "schema": 1,
   "tracks": [
     {
+      "id": "2026-12-31:India:SHALPAINTS",
+      "day": "2026-12-31",
+      "market": "India",
+      "symbol": "SHALPAINTS",
+      "company": "Shalimar Paints Ltd",
+      "buyers": 3,
+      "investors": [
+        "FIELDKRAFT TRADING PRIVATE LIMITED",
+        "L7 HITECH PRIVATE LIMITED",
+        "SEJALBEN RAKESHKUMAR RATHOD"
+      ],
+      "value": 214400366.04,
+      "currency": "INR",
+      "disclosedAvgPrice": 112.5033,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-31T20:01:49.739407+00:00",
+      "firstBuyerCount": 3,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-31:India:SHADOWFAX",
+      "day": "2026-12-31",
+      "market": "India",
+      "symbol": "SHADOWFAX",
+      "company": "Shadowfax Technologies L",
+      "buyers": 2,
+      "investors": [
+        "AXIS MAX LIFE INSURANCE LIMITED",
+        "HELIOS MUTUAL FUND"
+      ],
+      "value": 520080000.0,
+      "currency": "INR",
+      "disclosedAvgPrice": 325.05,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-31T20:01:49.739407+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
+      "id": "2026-12-31:India:KLBRENG-B",
+      "day": "2026-12-31",
+      "market": "India",
+      "symbol": "KLBRENG-B",
+      "company": "Kilburn Engineering Ltd.",
+      "buyers": 2,
+      "investors": [
+        "CARNELIAN ASSET MANAGEMENT & ADVISORS PRIVATE LIMITED A/C CARNELIAN BESPOKE PORTFOLIO",
+        "CARNELIAN MUTUAL FUND"
+      ],
+      "value": 817182764.01,
+      "currency": "INR",
+      "disclosedAvgPrice": 404.595,
+      "source": "Verified exchange/public disclosures",
+      "status": "Multiple buyers disclosed; not an investment recommendation",
+      "firstDetectedAt": "2026-12-31T20:01:49.739407+00:00",
+      "firstBuyerCount": 2,
+      "trackingSource": "Daily market closing prices (unadjusted)"
+    },
+    {
       "id": "2026-12-30:India:UJINPHARMA",
       "day": "2026-12-30",
       "market": "India",
@@ -4264,7 +4325,7 @@
       "2026-12-28": 145.9,
       "2026-12-29": 140.13,
       "2026-12-30": 132.45,
-      "2026-12-31": 129.46
+      "2026-12-31": 129.6
     },
     "India:SHILPAMED": {
       "2026-12-08": 919.2,
@@ -4346,7 +4407,7 @@
       "2026-12-28": 166.97,
       "2026-12-29": 165.45,
       "2026-12-30": 158.38,
-      "2026-12-31": 165.29
+      "2026-12-31": 164.55
     },
     "India:IEML": {
       "2026-12-14": 30.8,
@@ -4418,7 +4479,7 @@
       "2026-12-28": 34.39,
       "2026-12-29": 37.04,
       "2026-12-30": 36.08,
-      "2026-12-31": 37.8
+      "2026-12-31": 38.42
     },
     "India:BAJAJHCARE": {
       "2026-12-15": 414.05,
@@ -4446,7 +4507,7 @@
       "2026-12-28": 237.78,
       "2026-12-29": 239.82,
       "2026-12-30": 224.66,
-      "2026-12-31": 233.85
+      "2026-12-31": 232.87
     },
     "India:YATRA": {
       "2026-12-15": 102.07,
@@ -4473,7 +4534,7 @@
       "2026-12-28": 146.69,
       "2026-12-29": 143.15,
       "2026-12-30": 149.18,
-      "2026-12-31": 147.79
+      "2026-12-31": 148.37
     },
     "India:SANSERA": {
       "2026-12-16": 5271.7002,
@@ -4510,7 +4571,7 @@
       "2026-12-28": 201.72,
       "2026-12-29": 203.79,
       "2026-12-30": 206.94,
-      "2026-12-31": 224.0
+      "2026-12-31": 220.86
     },
     "India:HONASA": {
       "2026-12-17": 558.85,
@@ -4591,7 +4652,7 @@
       "2026-12-28": 70.02,
       "2026-12-29": 68.71,
       "2026-12-30": 68.35,
-      "2026-12-31": 67.0
+      "2026-12-31": 67.01
     },
     "India:SVATANTRA": {
       "2026-12-23": 112.45,
@@ -4599,14 +4660,14 @@
       "2026-12-28": 111.36,
       "2026-12-29": 108.01,
       "2026-12-30": 108.55,
-      "2026-12-31": 107.04
+      "2026-12-31": 106.93
     },
     "India:APPLCONTNR": {
       "2026-12-24": 974.0,
       "2026-12-28": 881.55,
       "2026-12-29": 868.95,
       "2026-12-30": 859.7,
-      "2026-12-31": 858.0
+      "2026-12-31": 856.95
     },
     "India:MOTISONS": {
       "2026-12-24": 7.07,
@@ -4627,10 +4688,13 @@
       "2026-12-28": 164.29,
       "2026-12-29": 170.68,
       "2026-12-30": 203.66,
-      "2026-12-31": 190.39
+      "2026-12-31": 190.45
+    },
+    "India:KLBRENG-B": {
+      "2026-12-31": 439.6
     }
   },
-  "updatedAt": "2026-12-31T09:41:45.899802+00:00",
+  "updatedAt": "2026-12-31T20:01:49.739407+00:00",
   "quoteSymbols": {
     "India:BONFIG": "BONFIG.NS",
     "India:INDOTECH": "INDOTECH.NS",
@@ -4708,9 +4772,10 @@
     "India:APPLCONTNR": "APPLCONTNR.NS",
     "India:MOTISONS": "MOTISONS.NS",
     "India:SHALPAINTS": "SHALPAINTS.NS",
-    "India:UJINPHARMA": "UJINPHARMA.NS"
+    "India:UJINPHARMA": "UJINPHARMA.NS",
+    "India:KLBRENG-B": "KLBRENG-B.NS"
   },
-  "quotesUpdatedAt": "2026-12-31T09:41:58.651197+00:00",
+  "quotesUpdatedAt": "2026-12-31T20:02:07.293128+00:00",
   "quoteFailures": [
     "India:ACOL",
     "India:ADD",

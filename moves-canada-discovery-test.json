@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-31T09:41:44.625848+00:00",
+  "testedAt": "2026-12-31T20:01:48.458855+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 8,
+      "count": 6,
       "items": [
         {
           "title": "EARLY WARNING REPORT REGARDING GORILLEAO ADVISERS LTD. - Yahoo! Finance Canada",
@@ -20,22 +20,10 @@
           "source": "PR Newswire Canada"
         },
         {
-          "title": "STAR DIAMOND CORPORATION ANNOUNCES CLOSING OF FIRST TRANCHE OF PRIVATE PLACEMENT WITH SPIRIT RESOURCES s.a.r.l. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPLWM4anp1ZmJVRTBMckJHUEVEUUpTajhKd1FXemdNc3g2TlV5NTM3ck9vZ1QzRXB2clRGbFFyejVvTk8xVVp3OXpTM2tLOFg1TDRXTTJ6OExnR3BJZ09DdXVTSHd1NHg0Q3dJbUdVRmhydU1RaUxqczR4Znl5b0NYb0NtcF85OHcwNFQ4QlFOQnJ4ejIyZFItN2k2YkU3SHV6QVhPTk51eWVLQnd5MHNKa2wzZ1NPMGhiQWhpVjRLaV92MVhXYVFqc3RhWXBseDg1TFEyN3JtOWxJMURzb1JxSGRROXFfVmFHRHh1UlRvcGdYc0Z0WjRQblZudHluaEJ3?oc=5",
-          "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-          "source": "TradingView"
-        },
-        {
           "title": "Austin Gold Announces Closing of Private Placement - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdDhtQkYzdU9UeTdFbm9oNWZZX2VJamU1N3BtelVoQkRrMi12QXZyYmx1WGFMUENHcVplaTkwQmpFVWtPQTEwbTJTZ1d1RUxPNU44b2RWU2pfX2ZLSGZCakliUnItYkd2TDQwb284MURZZHdsbF9XUjhUWVJLOTJZNEZ5d1JEc0JKSHlTT0VqdXAtRDhOaTR6UW41OGxLNFY0WVI5Ug?oc=5",
           "published": "Wed, 30 Dec 2026 21:33:00 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Lincoln Gold Mining (TSXV: LMG) says Ian Rogers will file early-warnin\u2026 - Rich Picks Daily",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzVSTkxfQ0FhWDA5cmoyLURVN000dnIyTEd5WFA2YkpNS0JpQVlzcHQ2MThoSFQ3UHBPQTB1MmdJWTJFWUIxM0pwaFAyUkFYbVhQU3pIaG1IbGtfS3pyUXpiTHdaem9FYTR5cUNNYnZ1Ymd5WXV5NWZPaXUwdm5vT19hQml3WkJKQTRMRGJMVUJaMDZ2OXFIU0hNdmNBSFE?oc=5",
-          "published": "Tue, 29 Dec 2026 12:00:00 GMT",
-          "source": "Rich Picks Daily"
         },
         {
           "title": "Fairfax Announces Acquisition of Additional Helios Fairfax Shares - The Manila Times",
@@ -44,10 +32,10 @@
           "source": "The Manila Times"
         },
         {
-          "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
-          "published": "Thu, 24 Dec 2026 14:07:00 GMT",
-          "source": "TradingView"
+          "title": "Lincoln Gold Mining (TSXV: LMG) says Ian Rogers will file early-warnin\u2026 - Rich Picks Daily",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzVSTkxfQ0FhWDA5cmoyLURVN000dnIyTEd5WFA2YkpNS0JpQVlzcHQ2MThoSFQ3UHBPQTB1MmdJWTJFWUIxM0pwaFAyUkFYbVhQU3pIaG1IbGtfS3pyUXpiTHdaem9FYTR5cUNNYnZ1Ymd5WXV5NWZPaXUwdm5vT19hQml3WkJKQTRMRGJMVUJaMDZ2OXFIU0hNdmNBSFE?oc=5",
+          "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+          "source": "Rich Picks Daily"
         },
         {
           "title": "Fairfax Financial Holdings Limited Increases Stake in Helios Fairfax Partners Corporation (TSX:FFH) - Yahoo Finance",
@@ -66,15 +54,8 @@
     {
       "query": "\"early warning report\" \"purchase\" \"shares\" CSE when:7d",
       "ok": true,
-      "count": 1,
-      "items": [
-        {
-          "title": "Visionary Copper and Gold Mines Inc. Closes First Tranche of Private Placement Financing - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVkUHh2cnF1MlRvc2NOR04zQmVJQjBHTmdWRDRqMkxZZ3FwODRiQzBlZjdnRzk4RWEzaVpUZGVUQnBHSU5TbWxrRlVOVE5pTEpRU1VudDhFVVFUREtNaHJuWU43U0t6TEhZaWNhMklKVWtQSzBsTW53cXo3WE1YLTlhWEczLVF5NFdPVHNCd21KYmhaVXRFdGpIR1Y2Zzk5V2dYQ3lqVUZaR2RxWVl3OVgyZzYzVDBRQUlXVmlPdDVULUw3RWdYSmpXU3dKbWltUHJNTkt2NGlWYU9NTXU1bkhNVlo?oc=5",
-          "published": "Thu, 24 Dec 2026 14:07:00 GMT",
-          "source": "TradingView"
-        }
-      ]
+      "count": 0,
+      "items": []
     }
   ]
 }
