@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated": "2027-01-01T03:26:52.679514+00:00",
-  "day": "2026-12-31",
+  "updated": "2027-01-01T20:41:27.424259+00:00",
+  "day": "2027-01-01",
   "name": "Canada New Try — named institutional & corporate purchases",
   "policy": "Verified buys: manually reviewed buyer-specific original disclosures and SEDI confirmations only. Separate headline leads and SEC filings are NOT buy signals. Joint actors count as one independent group. No volume screening; U.S. CAD-hedged CDRs excluded without evidence of purchases of the CDR itself.",
   "purchases": [
@@ -621,9 +621,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.005,
+      "lastPrice": 0.01,
       "lastPriceDate": "2026-12-31",
-      "priceChangePct": -50.0,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -665,9 +665,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
+      "lastPrice": 0.05,
       "lastPriceDate": "2026-12-31",
-      "priceChangePct": -10.0,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -709,9 +709,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
+      "lastPrice": 0.05,
       "lastPriceDate": "2026-12-31",
-      "priceChangePct": -10.0,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -797,9 +797,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
+      "lastPrice": 0.05,
       "lastPriceDate": "2026-12-31",
-      "priceChangePct": -10.0,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -841,9 +841,9 @@
           "price": null
         }
       ],
-      "lastPrice": 0.045,
+      "lastPrice": 0.05,
       "lastPriceDate": "2026-12-31",
-      "priceChangePct": -10.0,
+      "priceChangePct": 0.0,
       "quoteStatus": "Available"
     },
     {
@@ -1613,7 +1613,7 @@
     {
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
-      "items": 9,
+      "items": 7,
       "relevant": 4
     },
     {
@@ -1637,7 +1637,7 @@
     {
       "name": "News search: \"early warning report\" \"completed\" site:newswire.ca whe",
       "ok": true,
-      "items": 13,
+      "items": 10,
       "relevant": 4
     },
     {
@@ -1654,9 +1654,8 @@
     },
     {
       "name": "News search: \"Altius\" \"acquired shares\" when:30d",
-      "ok": true,
-      "items": 0,
-      "relevant": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News search: \"Brookfield\" \"share acquisition\" when:30d",
@@ -1722,7 +1721,7 @@
     "quoteErrors": [],
     "disclosureLeads": 50,
     "usFilingNotices": 0,
-    "sourcesOnline": 10,
+    "sourcesOnline": 9,
     "sourcesChecked": 18,
     "quotePurpose": "Price tracking for verified purchases only"
   },
