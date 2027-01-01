@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T22:34:55.313053+00:00",
+  "updated": "2027-01-01T03:26:45.969837+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -552,72 +552,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Mundoro Closes Equity Investment by Centerra Gold    Yahoo Finance "
-    },
-    {
-      "id": "lead:b25a667e9529a61849",
-      "title": "Major Shareholder Announcement",
-      "date": "2026-11-26",
-      "url": "https://www.globenewswire.com/news-release/2026/11/26/3410667/0/en/major-shareholder-announcement.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Ownership disclosure — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Bang & Olufsen A/S has, pursuant to the Danish Capital Markets Act, received a major shareholder notification from UBS Group AG.   "
-    },
-    {
-      "id": "lead:b0c015e6ce8e5490fa",
-      "title": "AKVA group ASA: Notification of major holdings",
-      "date": "2026-11-26",
-      "url": "https://www.globenewswire.com/news-release/2026/11/26/3410733/0/en/akva-group-asa-notification-of-major-holdings.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Reference is made to the announcement by Pontos Bidco AS on ­26 November 2026 regarding the satisfaction of the 'Regulatory Approvals' closing condition of the recommended voluntary offer (the \"Offer\") to acquire all issued and outstanding shares in AKVA group ASA (\"AKVA\" or the \"Company\"). "
-    },
-    {
-      "id": "lead:ac78767de5c0412657",
-      "title": "AKVA group ASA: Disclosure of large shareholdings",
-      "date": "2026-11-26",
-      "url": "https://www.globenewswire.com/news-release/2026/11/26/3410729/0/en/akva-group-asa-disclosure-of-large-shareholdings.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Reference is made to the recommended voluntary cash offer to acquire all issued and outstanding shares in AKVA group ASA (the \"Company\" or \"AKVA\") by Pontos Bidco AS (the \"Offeror\"), a Norwegian private limited liability company indirectly owned by Yanmar Holdings Co., Ltd. (\"Yanmar\"), at NOK 161 p"
-    },
-    {
-      "id": "lead:950276dd09ba63bea6",
-      "title": "ISS and Glass Lewis Endorse Umios’ C$27.00 Per Share Acquisition Offer for High Liner Foods - Kalkine Media",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUHM5M195d1NwVGd4T0VVZUd6cUowaTRSYTZoOG5ZMnV3Ti0xcjFnbmoxaDJtT0FrMC1VQ25COHFFdkNjeVU2bk1iZ3BPQjRDRVNfRXFHaG9qVVpKa01WWEJiZTlRdjVXbFFONXdWUDF1VmFLZlR0aWIyVHdRbGlfaXFPUS1mMDM4dmhuSUxaNDZxWUJEMkJtUmRfaVVmemVTcHoxY3daRGxMRWpBRjRVWG4zZE9WaldrWDE3TDZzS1VnNTBHWkxjMVVLMjB6djRt",
-      "discoveredVia": "Google News discovery — \"Brookfield\" \"share acquisition\" when:30d",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " ISS and Glass Lewis Endorse Umios’ C$27.00 Per Share Acquisition Offer for High Liner Foods    Kalkine Media "
-    },
-    {
-      "id": "lead:7d91a90739dcb734bf",
-      "title": "AKVA group ASA: Notification of major holdings",
-      "date": "2026-11-26",
-      "url": "https://www.globenewswire.com/news-release/2026/11/26/3410731/0/en/akva-group-asa-notification-of-major-holdings.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Reference is made to the announcement by Pontos Bidco AS on ­26 November 2026 regarding the satisfaction of the 'Regulatory Approvals' closing condition of the recommended voluntary offer (the \"Offer\") to acquire all issued and outstanding shares in AKVA group ASA (\"AKVA\" or the \"Company\"). "
-    },
-    {
-      "id": "lead:7cad4e7858d1530f2c",
-      "title": "AKVA group ASA: Notification of major holdings",
-      "date": "2026-11-26",
-      "url": "https://www.globenewswire.com/news-release/2026/11/26/3410732/0/en/akva-group-asa-notification-of-major-holdings.html",
-      "discoveredVia": "GlobeNewswire / Major Shareholders",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Reference is made to the announcement by Pontos Bidco AS on ­26 November 2026 regarding the satisfaction of the 'Regulatory Approvals' closing condition of the recommended voluntary offer (the \"Offer\") to acquire all issued and outstanding shares in AKVA group ASA (\"AKVA\" or the \"Company\"). "
     }
   ],
   "usFilings": [],
@@ -726,9 +660,9 @@
   "status": {
     "sources": 18,
     "available": 10,
-    "leadCount": 56,
+    "leadCount": 50,
     "usFilingCount": 0,
-    "needsReview": 56
+    "needsReview": 50
   },
   "officialSources": [
     {
