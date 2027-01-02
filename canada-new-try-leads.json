@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T22:38:44.039925+00:00",
+  "updated": "2027-01-02T03:00:32.758072+00:00",
   "policy": "All leads are unverified. No headline, RSS item or SEC filing becomes a BUY without original transaction verification. SEDAR+ is not scraped.",
   "leads": [
     {
@@ -35,6 +35,17 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " IAN ROGERS FILES EARLY WARNING REPORT IN RESPECT OF LINCOLN GOLD MINING INC.    PR Newswire Canada "
+    },
+    {
+      "id": "lead:ce972a26dc92d123a4",
+      "title": "Off-market insider buying at New Zealand Energy (NZ) - The Globe and Mail",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZG1sY1JncTZONHRFYmdkUFE2aEpTcnJkVUwtT2Jjd0hhYXVJNnlFcUNQS3VHTjN4bXE3OXNVR0xXUXN3SVc2WFZyaFZjVTloN3o4MDVBVDBoYmhpZWptWTh2dWlDUHpCb2Q4MTN6NnlOOVNKN2JqM1BpNHFtd2lIcFBuMlBsNkZhOVhtU2hmY21hQjdDOEJnUFBtUzlscHRfUGF5Qm9fLVdpbzB3SWQ4TU9GcEJEaE1jQmtFeExjYzNPR2wzUlpxdnFTbzlfbS1Ua0E",
+      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
+      "type": "Possible capital investment — review source",
+      "reviewStatus": "Needs source verification",
+      "verifiedPurchase": false,
+      "summary": " Off-market insider buying at New Zealand Energy (NZ)    The Globe and Mail "
     },
     {
       "id": "lead:771a0ec75bbde1837f",
@@ -552,17 +563,6 @@
       "reviewStatus": "Needs source verification",
       "verifiedPurchase": false,
       "summary": " Seymour Schulich Files Early Warning Reports    The Globe and Mail "
-    },
-    {
-      "id": "lead:b68226d4ed7c10e192",
-      "title": "Mundoro Closes Equity Investment by Centerra Gold - Yahoo Finance",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQkVrcVlyWHgyM0hfdk5FTGdMY3JZaVhybFdhbFlONTdic3d6UGlYZkl4MzdsSm1JNHdQZDdROURzeFF5QVV3N2hKUnVaWWxGZ2JiRVljc1ZaYjk5RWc3VVRCTHZXMUxLdTJCb2lPTWZWaDR6OXRLNUhVMXpvYzFsLVJDRlZ6OFRrdDdzT19KbGFoXzgyNDlMa01Jb0NpN3dMMGstOFA2cV8yUQ",
-      "discoveredVia": "Google News discovery — \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:14d",
-      "type": "Possible capital investment — review source",
-      "reviewStatus": "Needs source verification",
-      "verifiedPurchase": false,
-      "summary": " Mundoro Closes Equity Investment by Centerra Gold    Yahoo Finance "
     }
   ],
   "usFilings": [],
@@ -586,7 +586,7 @@
       "name": "News search: \"early warning\" \"acquired\" \"shares\" (TSX OR TSXV) when:",
       "ok": true,
       "items": 7,
-      "relevant": 3
+      "relevant": 4
     },
     {
       "name": "News search: \"early warning\" \"acquires shares\" site:globenewswire.co",
