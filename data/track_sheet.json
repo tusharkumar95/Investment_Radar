@@ -1,7 +1,132 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T03:45:46.409Z",
+  "updatedAt": "2027-01-02T03:24:38.303Z",
   "cohorts": [
+    {
+      "date": "2027-01-01",
+      "markets": {
+        "Canada": {
+          "sourceUpdatedAt": "2027-01-01T19:00:04.384227+00:00",
+          "stocks": [
+            {
+              "rank": 1,
+              "ticker": "BHC.TO",
+              "name": "BAUSCH HEALTH COMPANIES INC",
+              "score": 89,
+              "verdict": "STRONG BUY",
+              "priceZone": "Exceptional",
+              "currency": "CAD",
+              "recordedPrice": 12.15,
+              "recordedAt": "2027-01-01T19:00:04.384227+00:00"
+            },
+            {
+              "rank": 2,
+              "ticker": "QSR.TO",
+              "name": "RESTAURANT BRANDS INTERNATIONAL",
+              "score": 84,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "CAD",
+              "recordedPrice": 115.25,
+              "recordedAt": "2027-01-01T19:00:04.384227+00:00"
+            },
+            {
+              "rank": 3,
+              "ticker": "AAV.TO",
+              "name": "ADVANTAGE ENERGY LTD",
+              "score": 82,
+              "verdict": "BUY",
+              "priceZone": "Fair",
+              "currency": "CAD",
+              "recordedPrice": 13.51,
+              "recordedAt": "2027-01-01T19:00:04.384227+00:00"
+            },
+            {
+              "rank": 4,
+              "ticker": "HLF.TO",
+              "name": "HIGH LINER",
+              "score": 82,
+              "verdict": "BUY",
+              "priceZone": "Attractive",
+              "currency": "CAD",
+              "recordedPrice": 26.92,
+              "recordedAt": "2027-01-01T19:00:04.384227+00:00"
+            },
+            {
+              "rank": 5,
+              "ticker": "SU.TO",
+              "name": "SUNCOR ENERGY INC.",
+              "score": 81,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "CAD",
+              "recordedPrice": 99.62,
+              "recordedAt": "2027-01-01T19:00:04.384227+00:00"
+            }
+          ]
+        },
+        "India": {
+          "sourceUpdatedAt": "2027-01-01T19:02:38.782433+00:00",
+          "stocks": [
+            {
+              "rank": 1,
+              "ticker": "PNB.NS",
+              "name": "PUNJAB NATIONAL BANK",
+              "score": 88,
+              "verdict": "STRONG BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 141.2,
+              "recordedAt": "2027-01-01T19:02:38.782433+00:00"
+            },
+            {
+              "rank": 2,
+              "ticker": "BANKINDIA.NS",
+              "name": "BANK OF INDIA",
+              "score": 86,
+              "verdict": "STRONG BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 160.55,
+              "recordedAt": "2027-01-01T19:02:38.782433+00:00"
+            },
+            {
+              "rank": 3,
+              "ticker": "BANKBARODA.NS",
+              "name": "BANK OF BARODA",
+              "score": 84,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 286.8,
+              "recordedAt": "2027-01-01T19:02:38.782433+00:00"
+            },
+            {
+              "rank": 4,
+              "ticker": "AXISBANK.NS",
+              "name": "AXIS BANK LIMITED",
+              "score": 82,
+              "verdict": "BUY",
+              "priceZone": "Exceptional",
+              "currency": "INR",
+              "recordedPrice": 1423.2,
+              "recordedAt": "2027-01-01T19:02:38.782433+00:00"
+            },
+            {
+              "rank": 5,
+              "ticker": "AUROPHARMA.NS",
+              "name": "AUROBINDO PHARMA LTD",
+              "score": 80,
+              "verdict": "BUY",
+              "priceZone": "Below Fair Value",
+              "currency": "INR",
+              "recordedPrice": 1913.2,
+              "recordedAt": "2027-01-01T19:02:38.782433+00:00"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-31",
       "markets": {
@@ -5376,7 +5501,8 @@
       "2026-12-24": 196.44,
       "2026-12-28": 196.9,
       "2026-12-29": 196.03,
-      "2026-12-30": 198.46
+      "2026-12-30": 198.46,
+      "2026-12-31": 197.15
     },
     "Canada:MFC.TO": {
       "2026-11-02": 62.68,
@@ -5450,7 +5576,7 @@
       "2026-12-24": 1928.5,
       "2026-12-28": 1931.1,
       "2026-12-29": 1950.1,
-      "2026-12-30": 1948.0,
+      "2026-12-30": 1948,
       "2026-12-31": 1922.6
     },
     "India:SMCGLOBAL.NS": {
@@ -5833,7 +5959,8 @@
       "2026-12-24": 311.65,
       "2026-12-28": 312.35,
       "2026-12-29": 316.7,
-      "2026-12-30": 311.9
+      "2026-12-30": 311.9,
+      "2026-12-31": 314.65
     },
     "Canada:LBS.TO": {
       "2026-11-10": 12.05,
@@ -6025,7 +6152,8 @@
       "2026-12-24": 1555.9,
       "2026-12-28": 1579.1,
       "2026-12-29": 1560,
-      "2026-12-30": 1516.8
+      "2026-12-30": 1516.8,
+      "2026-12-31": 1510.6
     },
     "Canada:HLF.TO": {
       "2026-11-18": 26.93,
@@ -6118,7 +6246,7 @@
       "2026-12-28": 562.5,
       "2026-12-29": 560.05,
       "2026-12-30": 545.05,
-      "2026-12-31": 558.0
+      "2026-12-31": 558
     },
     "India:TEXRAIL.NS": {
       "2026-11-25": 112.58,
@@ -6145,7 +6273,8 @@
       "2026-12-24": 111.05,
       "2026-12-28": 108.81,
       "2026-12-29": 110.72,
-      "2026-12-30": 112.63
+      "2026-12-30": 112.63,
+      "2026-12-31": 115.45
     },
     "Canada:PMZ-UN.TO": {
       "2026-11-27": 23.82,
@@ -6236,7 +6365,7 @@
       "2026-12-28": 1101.8,
       "2026-12-29": 1085.1,
       "2026-12-30": 1071.7,
-      "2026-12-31": 1083.0
+      "2026-12-31": 1083
     },
     "India:HDFCBANK.NS": {
       "2026-12-16": 879,
@@ -6291,7 +6420,7 @@
       "2026-12-28": 2765,
       "2026-12-29": 2800,
       "2026-12-30": 2805,
-      "2026-12-31": 2855.0
+      "2026-12-31": 2855
     },
     "Canada:SU.TO": {
       "2026-12-29": 99.65,
@@ -6299,6 +6428,6 @@
       "2026-12-31": 99.62
     }
   },
-  "quotesUpdatedAt": "2027-01-01T03:46:07.974483+00:00",
+  "quotesUpdatedAt": "2027-01-02T03:24:55.182302+00:00",
   "quoteFailures": []
 }
