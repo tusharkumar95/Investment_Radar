@@ -1,22 +1,16 @@
 {
-  "testedAt": "2027-01-01T21:26:22.753584+00:00",
+  "testedAt": "2027-01-02T02:06:36.278021+00:00",
   "note": "Discovery candidates only; not verified investor purchases",
   "queries": [
     {
       "query": "\"early warning report\" \"acquired\" \"shares\" Canada when:7d",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "items": [
         {
-          "title": "Austin Gold Announces Closing of Private Placement - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdDhtQkYzdU9UeTdFbm9oNWZZX2VJamU1N3BtelVoQkRrMi12QXZyYmx1WGFMUENHcVplaTkwQmpFVWtPQTEwbTJTZ1d1RUxPNU44b2RWU2pfX2ZLSGZCakliUnItYkd2TDQwb284MURZZHdsbF9XUjhUWVJLOTJZNEZ5d1JEc0JKSHlTT0VqdXAtRDhOaTR6UW41OGxLNFY0WVI5Ug?oc=5",
-          "published": "Wed, 30 Dec 2026 21:33:00 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Tribe Property Technologies Announces Closing of Shares-for-Debt Transaction - PR Newswire Canada",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWRSd0Fkd3NWcWpYWEZJZjd6T2ZSUGRxLU9PTWw1emotbTVlc0xMRWkzNnEwOVgyQkJmTFhxNFlZQkVMOS1VUnhhQWtmN185czFFeTJkTEJEYzg4WEtTNGJTVHdVdGNZRnFfVGZLaHk5Q1FWOTVzWHhGOWo3RVdwbGNBemVCd2FpNEk0cWJ2Wk1kWHB4bFkxSExRdU5LcE9wM3NUYnpCTFhFWGpHdHk0cG4xeGJfc3ZIYzc1bXBPMFhUSG5IRUx0clUyakc?oc=5",
-          "published": "Tue, 29 Dec 2026 21:49:10 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTXJvaGdPeU9IbmxWWDBra2oyUndxVEN1V3JGQk51ajdORVVJXzMtWkViZUkxM01Ddm9TSnhCZkNDdUV2TjFtaE0zcVpBWm15TXJHQU9OQzhmb25BMlF5SzdWQldTeEtYUzgzZDNxS1FTakRYeTYzLXFOZy12Mm9PSmJUWUtEWkozSVRiVVIyZjBCcTctTVEtSFdfZE5HMmgtRFpJbDZCZnZTSTB1Nkd4TUhBSmFDYnpvblBNaVBtMndoVF8wOFBPZA?oc=5",
+          "published": "Tue, 29 Dec 2026 21:01:00 GMT",
           "source": "PR Newswire Canada"
         },
         {
